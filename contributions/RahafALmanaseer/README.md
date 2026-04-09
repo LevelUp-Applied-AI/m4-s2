@@ -1,0 +1,3 @@
+# Monthly Revenue Chart — Jan to Jun 2025
+
+This chart shows how revenue changes month by month for the Amman Digital Market. I noticed some fluctuations, but the overall trend is rising. March and June show the highest revenue, which might be due to seasonal campaigns, bulk purchases, or increased customer activity. Lower revenue in some months could indicate slower periods. Understanding these patterns is important because it helps identify peak business periods and opportunities for growth. Overall, the chart indicates that the market is expanding steadily, even if revenue varies slightly from month to month.

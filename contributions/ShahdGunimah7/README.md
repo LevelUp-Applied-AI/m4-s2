@@ -1,0 +1,3 @@
+# Chart Summary
+
+This chart shows revenue by month. Most months stay close to the same level, but revenue goes up a lot near the end. The biggest jump appears in 2025, which stands out from the earlier pattern. I used a line chart because it is the easiest way to show change over time. This matters because it helps us see when performance was stable and when something different happened. Overall, the chart makes the monthly pattern clear and easy to understand.

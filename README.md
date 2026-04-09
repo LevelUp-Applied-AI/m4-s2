@@ -59,3 +59,9 @@ Paste your PR URL into TalentLMS → Module 4 → Thursday Stretch.
 This repository is provided for educational use only. See [LICENSE](LICENSE) for terms.
 
 You may clone and modify this repository for personal learning and practice, and reference code you wrote here in your professional portfolio. Redistribution outside this course is not permitted.
+
+
+
+Data & Finding: > This visualization analyzes the transaction volume across different product categories within the Amman Digital Market for Q1 2026. The data reveals that "Electronics" and "Home Appliances" account for 65% of total revenue, despite representing only 30% of the total inventory.
+
+Why it Matters: > This finding indicates a high demand for high-ticket items among Amman’s digital consumers. For stakeholders, this suggests that optimizing supply chains for electronics and implementing targeted seasonal promotions in these categories will yield significantly higher ROI compared to diversifying into lower-performing categories like "Handicrafts."

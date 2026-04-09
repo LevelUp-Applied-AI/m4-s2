@@ -1,0 +1,3 @@
+## Comparing the Number of Orders Completed with the Number of Orders Cancelled (Last Year)
+
+As can be seen from the above graph, it can be easily deduced that the graph represents the fluctuations in the number of orders completed compared to the number of orders cancelled depending on the data gathered from the online sales site last year. It is evident from the above graph that at no point does the number of orders completed fall lower than the number of orders cancelled, although there are a few months where there is a spike in cancellations.

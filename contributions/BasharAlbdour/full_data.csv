@@ -1,0 +1,1082 @@
+item_id,order_id,product_id,quantity,customer_id,order_date,status,customer_name,email,city,registration_date,product_name,category,unit_price,revenue,year_month
+1,1,1,2,1,2024-01-05,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Wireless Bluetooth Earbuds,Electronics,45.0,90.0,2024-01
+2,1,6,1,1,2024-01-05,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Cotton T-Shirt,Clothing,18.0,18.0,2024-01
+3,1,26,3,1,2024-01-05,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Arabic Coffee Blend 500g,Food & Beverage,18.0,54.0,2024-01
+4,2,17,1,2,2024-01-06,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,Python Data Science Handbook,Books,55.0,55.0,2024-01
+5,2,21,2,2,2024-01-06,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,Yoga Mat,Sports,28.0,56.0,2024-01
+9,4,8,1,4,2024-01-08,completed,Layla Abdallah,layla.abdallah@email.com,Amman,2023-02-10,Running Shoes,Clothing,78.0,78.0,2024-01
+10,4,15,2,4,2024-01-08,completed,Layla Abdallah,layla.abdallah@email.com,Amman,2023-02-10,Cotton Bed Sheet Set,Home & Garden,48.0,96.0,2024-01
+11,4,22,1,4,2024-01-08,completed,Layla Abdallah,layla.abdallah@email.com,Amman,2023-02-10,Resistance Band Set,Sports,19.0,19.0,2024-01
+12,5,3,1,5,2024-01-09,completed,Khaled Nasser,khaled.nasser@email.com,,2023-02-18,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-01
+13,5,27,4,5,2024-01-09,completed,Khaled Nasser,khaled.nasser@email.com,,2023-02-18,Jordanian Olive Oil 1L,Food & Beverage,24.0,96.0,2024-01
+14,6,10,2,6,2024-01-10,shipped,Rania Al-Khatib,rania.khatib@email.com,Aqaba,2023-03-01,Leather Belt,Clothing,30.0,60.0,2024-01
+15,6,16,1,6,2024-01-10,shipped,Rania Al-Khatib,rania.khatib@email.com,Aqaba,2023-03-01,Introduction to Algorithms,Books,85.0,85.0,2024-01
+16,7,5,1,7,2024-01-11,completed,Yousef Haddad,yousef.haddad@email.com,Salt,2023-03-12,Webcam HD 1080p,Electronics,55.0,55.0,2024-01
+17,7,11,3,7,2024-01-11,completed,Yousef Haddad,yousef.haddad@email.com,Salt,2023-03-12,Ceramic Plant Pot,Home & Garden,15.0,45.0,2024-01
+18,7,29,1,7,2024-01-11,completed,Yousef Haddad,yousef.haddad@email.com,Salt,2023-03-12,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2024-01
+19,8,7,1,8,2024-01-12,completed,Noor Al-Jabari,noor.jabari@email.com,Madaba,2023-03-20,Denim Jeans,Clothing,52.0,52.0,2024-01
+20,8,14,1,8,2024-01-12,completed,Noor Al-Jabari,noor.jabari@email.com,Madaba,2023-03-20,Kitchen Knife Set,Home & Garden,65.0,65.0,2024-01
+21,9,2,3,9,2024-01-13,processing,Tariq Obeidat,tariq.obeidat@email.com,Amman,2023-04-02,USB-C Charging Cable,Electronics,8.5,25.5,2024-01
+22,9,20,1,9,2024-01-13,processing,Tariq Obeidat,tariq.obeidat@email.com,Amman,2023-04-02,Clean Code,Books,42.0,42.0,2024-01
+23,9,25,2,9,2024-01-13,processing,Tariq Obeidat,tariq.obeidat@email.com,Amman,2023-04-02,Sports Water Bottle,Sports,14.0,28.0,2024-01
+24,10,9,1,10,2024-01-14,completed,Hana Suleiman,hana.suleiman@email.com,Irbid,2023-04-10,Wool Scarf,Clothing,25.0,25.0,2024-01
+25,10,18,1,10,2024-01-14,completed,Hana Suleiman,hana.suleiman@email.com,Irbid,2023-04-10,Designing Data-Intensive Apps,Books,62.0,62.0,2024-01
+26,10,30,2,10,2024-01-14,completed,Hana Suleiman,hana.suleiman@email.com,Irbid,2023-04-10,Mansaf Spice Kit,Food & Beverage,15.0,30.0,2024-01
+27,11,1,1,1,2024-01-15,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2024-01
+28,11,23,2,1,2024-01-15,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Jump Rope,Sports,12.0,24.0,2024-01
+29,12,13,1,11,2024-01-16,completed,Sami Al-Rawashdeh,sami.rawashdeh@email.com,Zarqa,2023-04-18,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2024-01
+30,12,19,1,11,2024-01-16,completed,Sami Al-Rawashdeh,sami.rawashdeh@email.com,Zarqa,2023-04-18,The Pragmatic Programmer,Books,48.0,48.0,2024-01
+31,12,6,2,11,2024-01-16,completed,Sami Al-Rawashdeh,sami.rawashdeh@email.com,Zarqa,2023-04-18,Cotton T-Shirt,Clothing,18.0,36.0,2024-01
+34,14,8,2,13,2024-01-18,completed,Mazen Tawalbeh,mazen.tawalbeh@email.com,Amman,2023-05-05,Running Shoes,Clothing,78.0,156.0,2024-01
+35,14,12,1,13,2024-01-18,completed,Mazen Tawalbeh,mazen.tawalbeh@email.com,Amman,2023-05-05,LED Desk Lamp,Home & Garden,42.0,42.0,2024-01
+36,15,16,1,14,2024-01-19,shipped,Rana Abu-Ghazaleh,rana.abughazaleh@email.com,Aqaba,2023-05-14,Introduction to Algorithms,Books,85.0,85.0,2024-01
+37,15,3,1,14,2024-01-19,shipped,Rana Abu-Ghazaleh,rana.abughazaleh@email.com,Aqaba,2023-05-14,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-01
+38,15,21,1,14,2024-01-19,shipped,Rana Abu-Ghazaleh,rana.abughazaleh@email.com,Aqaba,2023-05-14,Yoga Mat,Sports,28.0,28.0,2024-01
+39,16,7,1,15,2024-01-20,completed,Fadi Al-Zoubi,fadi.zoubi@email.com,Amman,2023-05-22,Denim Jeans,Clothing,52.0,52.0,2024-01
+40,16,28,3,15,2024-01-20,completed,Fadi Al-Zoubi,fadi.zoubi@email.com,Amman,2023-05-22,Medjool Dates 1kg,Food & Beverage,32.0,96.0,2024-01
+41,17,5,2,16,2024-01-21,completed,Mona Batayneh,mona.batayneh@email.com,Irbid,2023-06-01,Webcam HD 1080p,Electronics,55.0,110.0,2024-01
+42,17,10,1,16,2024-01-21,completed,Mona Batayneh,mona.batayneh@email.com,Irbid,2023-06-01,Leather Belt,Clothing,30.0,30.0,2024-01
+43,18,15,1,17,2024-01-22,completed,Waleed Shraideh,waleed.shraideh@email.com,Salt,2023-06-10,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2024-01
+44,18,22,2,17,2024-01-22,completed,Waleed Shraideh,waleed.shraideh@email.com,Salt,2023-06-10,Resistance Band Set,Sports,19.0,38.0,2024-01
+45,18,27,1,17,2024-01-22,completed,Waleed Shraideh,waleed.shraideh@email.com,Salt,2023-06-10,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2024-01
+46,19,2,4,18,2024-01-23,processing,Lina Al-Omari,lina.omari@email.com,,2023-06-18,USB-C Charging Cable,Electronics,8.5,34.0,2024-01
+47,19,9,1,18,2024-01-23,processing,Lina Al-Omari,lina.omari@email.com,,2023-06-18,Wool Scarf,Clothing,25.0,25.0,2024-01
+48,20,18,1,19,2024-01-24,completed,Ibrahim Jaradat,ibrahim.jaradat@email.com,Madaba,2023-06-25,Designing Data-Intensive Apps,Books,62.0,62.0,2024-01
+49,20,24,2,19,2024-01-24,completed,Ibrahim Jaradat,ibrahim.jaradat@email.com,Madaba,2023-06-25,Dumbbell Pair 5kg,Sports,35.0,70.0,2024-01
+50,20,30,1,19,2024-01-24,completed,Ibrahim Jaradat,ibrahim.jaradat@email.com,Madaba,2023-06-25,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2024-01
+51,21,1,3,20,2024-01-25,completed,Samar Ababneh,samar.ababneh@email.com,Amman,2023-07-03,Wireless Bluetooth Earbuds,Electronics,45.0,135.0,2024-01
+52,21,14,1,20,2024-01-25,completed,Samar Ababneh,samar.ababneh@email.com,Amman,2023-07-03,Kitchen Knife Set,Home & Garden,65.0,65.0,2024-01
+56,23,11,1,22,2024-01-27,completed,Yasmin Al-Sharif,yasmin.sharif@email.com,Amman,2023-07-20,Ceramic Plant Pot,Home & Garden,15.0,15.0,2024-01
+57,23,17,2,22,2024-01-27,completed,Yasmin Al-Sharif,yasmin.sharif@email.com,Amman,2023-07-20,Python Data Science Handbook,Books,55.0,110.0,2024-01
+58,24,3,1,23,2024-01-28,shipped,Basil Malkawi,basil.malkawi@email.com,Irbid,2023-07-28,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-01
+59,24,25,3,23,2024-01-28,shipped,Basil Malkawi,basil.malkawi@email.com,Irbid,2023-07-28,Sports Water Bottle,Sports,14.0,42.0,2024-01
+60,25,8,1,24,2024-01-29,completed,Reem Gharaibeh,reem.gharaibeh@email.com,,2023-08-05,Running Shoes,Clothing,78.0,78.0,2024-01
+61,25,13,1,24,2024-01-29,completed,Reem Gharaibeh,reem.gharaibeh@email.com,,2023-08-05,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2024-01
+62,25,26,2,24,2024-01-29,completed,Reem Gharaibeh,reem.gharaibeh@email.com,,2023-08-05,Arabic Coffee Blend 500g,Food & Beverage,18.0,36.0,2024-01
+63,26,16,1,25,2024-01-30,completed,Nidal Fraihat,nidal.fraihat@email.com,Aqaba,2023-08-14,Introduction to Algorithms,Books,85.0,85.0,2024-01
+64,26,22,1,25,2024-01-30,completed,Nidal Fraihat,nidal.fraihat@email.com,Aqaba,2023-08-14,Resistance Band Set,Sports,19.0,19.0,2024-01
+65,27,4,2,26,2024-02-01,completed,Asma Qudah,asma.qudah@email.com,Amman,2023-08-22,Mechanical Keyboard,Electronics,89.0,178.0,2024-02
+66,27,10,1,26,2024-02-01,completed,Asma Qudah,asma.qudah@email.com,Amman,2023-08-22,Leather Belt,Clothing,30.0,30.0,2024-02
+67,27,28,1,26,2024-02-01,completed,Asma Qudah,asma.qudah@email.com,Amman,2023-08-22,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2024-02
+68,28,7,1,27,2024-02-02,completed,Zaid Al-Momani,zaid.momani@email.com,Salt,2023-09-01,Denim Jeans,Clothing,52.0,52.0,2024-02
+69,28,19,1,27,2024-02-02,completed,Zaid Al-Momani,zaid.momani@email.com,Salt,2023-09-01,The Pragmatic Programmer,Books,48.0,48.0,2024-02
+70,29,2,1,28,2024-02-03,shipped,Jumana Tarawneh,jumana.tarawneh@email.com,Madaba,2023-09-10,USB-C Charging Cable,Electronics,8.5,8.5,2024-02
+71,29,15,2,28,2024-02-03,shipped,Jumana Tarawneh,jumana.tarawneh@email.com,Madaba,2023-09-10,Cotton Bed Sheet Set,Home & Garden,48.0,96.0,2024-02
+72,29,24,1,28,2024-02-03,shipped,Jumana Tarawneh,jumana.tarawneh@email.com,Madaba,2023-09-10,Dumbbell Pair 5kg,Sports,35.0,35.0,2024-02
+73,30,5,1,29,2024-02-04,completed,Rashid Al-Ajlouni,rashid.ajlouni@email.com,Amman,2023-09-18,Webcam HD 1080p,Electronics,55.0,55.0,2024-02
+74,30,12,1,29,2024-02-04,completed,Rashid Al-Ajlouni,rashid.ajlouni@email.com,Amman,2023-09-18,LED Desk Lamp,Home & Garden,42.0,42.0,2024-02
+78,32,1,1,1,2024-02-06,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2024-02
+79,32,18,1,1,2024-02-06,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Designing Data-Intensive Apps,Books,62.0,62.0,2024-02
+80,33,14,1,2,2024-02-07,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,Kitchen Knife Set,Home & Garden,65.0,65.0,2024-02
+81,33,23,2,2,2024-02-07,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,Jump Rope,Sports,12.0,24.0,2024-02
+82,33,30,1,2,2024-02-07,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2024-02
+83,34,6,3,3,2024-02-08,processing,Omar Khalifeh,omar.khalifeh@email.com,Zarqa,2023-02-03,Cotton T-Shirt,Clothing,18.0,54.0,2024-02
+84,34,11,1,3,2024-02-08,processing,Omar Khalifeh,omar.khalifeh@email.com,Zarqa,2023-02-03,Ceramic Plant Pot,Home & Garden,15.0,15.0,2024-02
+85,35,3,1,4,2024-02-09,completed,Layla Abdallah,layla.abdallah@email.com,Amman,2023-02-10,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-02
+86,35,16,1,4,2024-02-09,completed,Layla Abdallah,layla.abdallah@email.com,Amman,2023-02-10,Introduction to Algorithms,Books,85.0,85.0,2024-02
+87,36,8,2,5,2024-02-10,completed,Khaled Nasser,khaled.nasser@email.com,,2023-02-18,Running Shoes,Clothing,78.0,156.0,2024-02
+88,36,20,1,5,2024-02-10,completed,Khaled Nasser,khaled.nasser@email.com,,2023-02-18,Clean Code,Books,42.0,42.0,2024-02
+89,36,25,1,5,2024-02-10,completed,Khaled Nasser,khaled.nasser@email.com,,2023-02-18,Sports Water Bottle,Sports,14.0,14.0,2024-02
+90,37,13,1,31,2024-02-11,completed,Ayman Daradkeh,ayman.daradkeh@email.com,,2023-10-03,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2024-02
+91,37,29,2,31,2024-02-11,completed,Ayman Daradkeh,ayman.daradkeh@email.com,,2023-10-03,Za'atar Spice Mix 250g,Food & Beverage,9.5,19.0,2024-02
+92,38,4,1,32,2024-02-12,shipped,Ghada Nsour,ghada.nsour@email.com,Irbid,2023-10-12,Mechanical Keyboard,Electronics,89.0,89.0,2024-02
+93,38,17,1,32,2024-02-12,shipped,Ghada Nsour,ghada.nsour@email.com,Irbid,2023-10-12,Python Data Science Handbook,Books,55.0,55.0,2024-02
+94,38,22,1,32,2024-02-12,shipped,Ghada Nsour,ghada.nsour@email.com,Irbid,2023-10-12,Resistance Band Set,Sports,19.0,19.0,2024-02
+95,39,7,1,33,2024-02-13,completed,Mahmoud Al-Azza,mahmoud.azza@email.com,Amman,2023-10-20,Denim Jeans,Clothing,52.0,52.0,2024-02
+96,39,26,4,33,2024-02-13,completed,Mahmoud Al-Azza,mahmoud.azza@email.com,Amman,2023-10-20,Arabic Coffee Blend 500g,Food & Beverage,18.0,72.0,2024-02
+97,40,10,1,34,2024-02-14,completed,Suha Masarweh,suha.masarweh@email.com,Aqaba,2023-10-28,Leather Belt,Clothing,30.0,30.0,2024-02
+98,40,15,1,34,2024-02-14,completed,Suha Masarweh,suha.masarweh@email.com,Aqaba,2023-10-28,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2024-02
+102,42,5,1,36,2024-02-16,completed,Abeer Al-Tamimi,abeer.tamimi@email.com,Amman,2023-11-14,Webcam HD 1080p,Electronics,55.0,55.0,2024-02
+103,42,24,3,36,2024-02-16,completed,Abeer Al-Tamimi,abeer.tamimi@email.com,Amman,2023-11-14,Dumbbell Pair 5kg,Sports,35.0,105.0,2024-02
+104,43,9,1,37,2024-02-17,completed,Muhannad Awamleh,muhannad.awamleh@email.com,,2023-11-22,Wool Scarf,Clothing,25.0,25.0,2024-02
+105,43,12,1,37,2024-02-17,completed,Muhannad Awamleh,muhannad.awamleh@email.com,,2023-11-22,LED Desk Lamp,Home & Garden,42.0,42.0,2024-02
+106,44,1,1,38,2024-02-18,processing,Sawsan Majali,sawsan.majali@email.com,Madaba,2023-12-01,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2024-02
+107,44,21,2,38,2024-02-18,processing,Sawsan Majali,sawsan.majali@email.com,Madaba,2023-12-01,Yoga Mat,Sports,28.0,56.0,2024-02
+108,44,30,1,38,2024-02-18,processing,Sawsan Majali,sawsan.majali@email.com,Madaba,2023-12-01,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2024-02
+109,45,14,1,39,2024-02-19,completed,Tamer Zu'bi,tamer.zubi@email.com,Amman,2023-12-10,Kitchen Knife Set,Home & Garden,65.0,65.0,2024-02
+110,45,27,1,39,2024-02-19,completed,Tamer Zu'bi,tamer.zubi@email.com,Amman,2023-12-10,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2024-02
+111,46,6,2,40,2024-02-20,completed,Huda Al-Karaki,huda.karaki@email.com,Irbid,2023-12-18,Cotton T-Shirt,Clothing,18.0,36.0,2024-02
+112,46,16,1,40,2024-02-20,completed,Huda Al-Karaki,huda.karaki@email.com,Irbid,2023-12-18,Introduction to Algorithms,Books,85.0,85.0,2024-02
+113,46,23,1,40,2024-02-20,completed,Huda Al-Karaki,huda.karaki@email.com,Irbid,2023-12-18,Jump Rope,Sports,12.0,12.0,2024-02
+114,47,3,1,1,2024-03-01,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-03
+115,47,11,2,1,2024-03-01,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Ceramic Plant Pot,Home & Garden,15.0,30.0,2024-03
+116,48,8,1,6,2024-03-02,shipped,Rania Al-Khatib,rania.khatib@email.com,Aqaba,2023-03-01,Running Shoes,Clothing,78.0,78.0,2024-03
+117,48,18,1,6,2024-03-02,shipped,Rania Al-Khatib,rania.khatib@email.com,Aqaba,2023-03-01,Designing Data-Intensive Apps,Books,62.0,62.0,2024-03
+118,48,25,2,6,2024-03-02,shipped,Rania Al-Khatib,rania.khatib@email.com,Aqaba,2023-03-01,Sports Water Bottle,Sports,14.0,28.0,2024-03
+119,49,13,1,9,2024-03-03,completed,Tariq Obeidat,tariq.obeidat@email.com,Amman,2023-04-02,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2024-03
+120,49,20,1,9,2024-03-03,completed,Tariq Obeidat,tariq.obeidat@email.com,Amman,2023-04-02,Clean Code,Books,42.0,42.0,2024-03
+121,50,4,2,10,2024-03-04,completed,Hana Suleiman,hana.suleiman@email.com,Irbid,2023-04-10,Mechanical Keyboard,Electronics,89.0,178.0,2024-03
+122,50,29,1,10,2024-03-04,completed,Hana Suleiman,hana.suleiman@email.com,Irbid,2023-04-10,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2024-03
+123,50,7,1,10,2024-03-04,completed,Hana Suleiman,hana.suleiman@email.com,Irbid,2023-04-10,Denim Jeans,Clothing,52.0,52.0,2024-03
+127,52,17,1,20,2024-03-06,completed,Samar Ababneh,samar.ababneh@email.com,Amman,2023-07-03,Python Data Science Handbook,Books,55.0,55.0,2024-03
+128,52,5,1,20,2024-03-06,completed,Samar Ababneh,samar.ababneh@email.com,Amman,2023-07-03,Webcam HD 1080p,Electronics,55.0,55.0,2024-03
+129,53,8,2,22,2024-03-07,completed,Yasmin Al-Sharif,yasmin.sharif@email.com,Amman,2023-07-20,Running Shoes,Clothing,78.0,156.0,2024-03
+130,53,22,1,22,2024-03-07,completed,Yasmin Al-Sharif,yasmin.sharif@email.com,Amman,2023-07-20,Resistance Band Set,Sports,19.0,19.0,2024-03
+131,53,28,3,22,2024-03-07,completed,Yasmin Al-Sharif,yasmin.sharif@email.com,Amman,2023-07-20,Medjool Dates 1kg,Food & Beverage,32.0,96.0,2024-03
+132,54,14,1,25,2024-03-08,processing,Nidal Fraihat,nidal.fraihat@email.com,Aqaba,2023-08-14,Kitchen Knife Set,Home & Garden,65.0,65.0,2024-03
+133,54,3,1,25,2024-03-08,processing,Nidal Fraihat,nidal.fraihat@email.com,Aqaba,2023-08-14,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-03
+134,55,6,1,28,2024-03-09,completed,Jumana Tarawneh,jumana.tarawneh@email.com,Madaba,2023-09-10,Cotton T-Shirt,Clothing,18.0,18.0,2024-03
+135,55,20,2,28,2024-03-09,completed,Jumana Tarawneh,jumana.tarawneh@email.com,Madaba,2023-09-10,Clean Code,Books,42.0,84.0,2024-03
+136,56,12,1,30,2024-03-10,completed,Nisreen Bakri,nisreen.bakri@email.com,Zarqa,2023-09-25,LED Desk Lamp,Home & Garden,42.0,42.0,2024-03
+137,56,24,1,30,2024-03-10,completed,Nisreen Bakri,nisreen.bakri@email.com,Zarqa,2023-09-25,Dumbbell Pair 5kg,Sports,35.0,35.0,2024-03
+138,56,30,1,30,2024-03-10,completed,Nisreen Bakri,nisreen.bakri@email.com,Zarqa,2023-09-25,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2024-03
+139,57,9,3,33,2024-03-11,shipped,Mahmoud Al-Azza,mahmoud.azza@email.com,Amman,2023-10-20,Wool Scarf,Clothing,25.0,75.0,2024-03
+140,57,15,1,33,2024-03-11,shipped,Mahmoud Al-Azza,mahmoud.azza@email.com,Amman,2023-10-20,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2024-03
+141,58,2,1,35,2024-03-12,completed,Raed Habashneh,raed.habashneh@email.com,Salt,2023-11-05,USB-C Charging Cable,Electronics,8.5,8.5,2024-03
+142,58,19,1,35,2024-03-12,completed,Raed Habashneh,raed.habashneh@email.com,Salt,2023-11-05,The Pragmatic Programmer,Books,48.0,48.0,2024-03
+143,58,27,2,35,2024-03-12,completed,Raed Habashneh,raed.habashneh@email.com,Salt,2023-11-05,Jordanian Olive Oil 1L,Food & Beverage,24.0,48.0,2024-03
+144,59,7,1,38,2024-03-13,completed,Sawsan Majali,sawsan.majali@email.com,Madaba,2023-12-01,Denim Jeans,Clothing,52.0,52.0,2024-03
+145,59,11,1,38,2024-03-13,completed,Sawsan Majali,sawsan.majali@email.com,Madaba,2023-12-01,Ceramic Plant Pot,Home & Garden,15.0,15.0,2024-03
+149,61,1,1,41,2024-03-15,completed,Osama Louzi,osama.louzi@email.com,Zarqa,2024-01-05,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2024-03
+150,61,13,2,41,2024-03-15,completed,Osama Louzi,osama.louzi@email.com,Zarqa,2024-01-05,Stainless Steel Water Bottle,Home & Garden,22.0,44.0,2024-03
+151,62,21,1,42,2024-03-16,completed,Rula Shobaki,rula.shobaki@email.com,Amman,2024-01-14,Yoga Mat,Sports,28.0,28.0,2024-03
+152,62,25,1,42,2024-03-16,completed,Rula Shobaki,rula.shobaki@email.com,Amman,2024-01-14,Sports Water Bottle,Sports,14.0,14.0,2024-03
+153,62,29,1,42,2024-03-16,completed,Rula Shobaki,rula.shobaki@email.com,Amman,2024-01-14,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2024-03
+154,63,5,1,43,2024-03-17,processing,Bilal Faouri,bilal.faouri@email.com,,2024-01-22,Webcam HD 1080p,Electronics,55.0,55.0,2024-03
+155,63,18,2,43,2024-03-17,processing,Bilal Faouri,bilal.faouri@email.com,,2024-01-22,Designing Data-Intensive Apps,Books,62.0,124.0,2024-03
+156,64,10,1,44,2024-03-18,completed,Maysoon Al-Qadi,maysoon.qadi@email.com,Aqaba,2024-02-01,Leather Belt,Clothing,30.0,30.0,2024-03
+157,64,28,1,44,2024-03-18,completed,Maysoon Al-Qadi,maysoon.qadi@email.com,Aqaba,2024-02-01,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2024-03
+158,65,8,1,45,2024-03-19,shipped,Wael Bani-Hani,wael.banihani@email.com,Salt,2024-02-10,Running Shoes,Clothing,78.0,78.0,2024-03
+159,65,14,1,45,2024-03-19,shipped,Wael Bani-Hani,wael.banihani@email.com,Salt,2024-02-10,Kitchen Knife Set,Home & Garden,65.0,65.0,2024-03
+160,65,22,2,45,2024-03-19,shipped,Wael Bani-Hani,wael.banihani@email.com,Salt,2024-02-10,Resistance Band Set,Sports,19.0,38.0,2024-03
+161,66,3,1,46,2024-03-20,completed,Shireen Khasawneh,shireen.khasawneh@email.com,Amman,2024-02-18,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-03
+162,66,26,3,46,2024-03-20,completed,Shireen Khasawneh,shireen.khasawneh@email.com,Amman,2024-02-18,Arabic Coffee Blend 500g,Food & Beverage,18.0,54.0,2024-03
+164,67,12,1,47,2024-03-21,completed,Adnan Rousan,adnan.rousan@email.com,Irbid,2024-03-01,LED Desk Lamp,Home & Garden,42.0,42.0,2024-03
+167,69,9,1,49,2024-03-23,completed,Firas Dmour,firas.dmour@email.com,,2024-03-18,Wool Scarf,Clothing,25.0,25.0,2024-03
+168,69,24,1,49,2024-03-23,completed,Firas Dmour,firas.dmour@email.com,,2024-03-18,Dumbbell Pair 5kg,Sports,35.0,35.0,2024-03
+169,69,30,2,49,2024-03-23,completed,Firas Dmour,firas.dmour@email.com,,2024-03-18,Mansaf Spice Kit,Food & Beverage,15.0,30.0,2024-03
+170,70,7,1,50,2024-03-24,completed,Eman Shdeifat,eman.shdeifat@email.com,Amman,2024-03-25,Denim Jeans,Clothing,52.0,52.0,2024-03
+171,70,15,1,50,2024-03-24,completed,Eman Shdeifat,eman.shdeifat@email.com,Amman,2024-03-25,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2024-03
+172,71,2,2,2,2024-04-01,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,USB-C Charging Cable,Electronics,8.5,17.0,2024-04
+173,71,11,1,2,2024-04-01,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,Ceramic Plant Pot,Home & Garden,15.0,15.0,2024-04
+174,71,27,1,2,2024-04-01,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2024-04
+175,72,4,1,4,2024-04-02,shipped,Layla Abdallah,layla.abdallah@email.com,Amman,2023-02-10,Mechanical Keyboard,Electronics,89.0,89.0,2024-04
+176,72,19,3,4,2024-04-02,shipped,Layla Abdallah,layla.abdallah@email.com,Amman,2023-02-10,The Pragmatic Programmer,Books,48.0,144.0,2024-04
+177,73,1,1,7,2024-04-03,completed,Yousef Haddad,yousef.haddad@email.com,Salt,2023-03-12,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2024-04
+178,73,17,1,7,2024-04-03,completed,Yousef Haddad,yousef.haddad@email.com,Salt,2023-03-12,Python Data Science Handbook,Books,55.0,55.0,2024-04
+179,74,13,2,11,2024-04-04,completed,Sami Al-Rawashdeh,sami.rawashdeh@email.com,Zarqa,2023-04-18,Stainless Steel Water Bottle,Home & Garden,22.0,44.0,2024-04
+180,74,23,1,11,2024-04-04,completed,Sami Al-Rawashdeh,sami.rawashdeh@email.com,Zarqa,2023-04-18,Jump Rope,Sports,12.0,12.0,2024-04
+181,74,25,1,11,2024-04-04,completed,Sami Al-Rawashdeh,sami.rawashdeh@email.com,Zarqa,2023-04-18,Sports Water Bottle,Sports,14.0,14.0,2024-04
+182,75,5,1,14,2024-04-05,processing,Rana Abu-Ghazaleh,rana.abughazaleh@email.com,Aqaba,2023-05-14,Webcam HD 1080p,Electronics,55.0,55.0,2024-04
+183,75,21,2,14,2024-04-05,processing,Rana Abu-Ghazaleh,rana.abughazaleh@email.com,Aqaba,2023-05-14,Yoga Mat,Sports,28.0,56.0,2024-04
+184,76,8,1,18,2024-04-06,completed,Lina Al-Omari,lina.omari@email.com,,2023-06-18,Running Shoes,Clothing,78.0,78.0,2024-04
+185,76,28,1,18,2024-04-06,completed,Lina Al-Omari,lina.omari@email.com,,2023-06-18,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2024-04
+189,78,3,2,23,2024-04-08,completed,Basil Malkawi,basil.malkawi@email.com,Irbid,2023-07-28,Portable Power Bank 10000mAh,Electronics,32.0,64.0,2024-04
+190,78,16,1,23,2024-04-08,completed,Basil Malkawi,basil.malkawi@email.com,Irbid,2023-07-28,Introduction to Algorithms,Books,85.0,85.0,2024-04
+191,79,6,1,26,2024-04-09,completed,Asma Qudah,asma.qudah@email.com,Amman,2023-08-22,Cotton T-Shirt,Clothing,18.0,18.0,2024-04
+192,79,22,1,26,2024-04-09,completed,Asma Qudah,asma.qudah@email.com,Amman,2023-08-22,Resistance Band Set,Sports,19.0,19.0,2024-04
+193,79,26,2,26,2024-04-09,completed,Asma Qudah,asma.qudah@email.com,Amman,2023-08-22,Arabic Coffee Blend 500g,Food & Beverage,18.0,36.0,2024-04
+194,80,12,1,29,2024-04-10,shipped,Rashid Al-Ajlouni,rashid.ajlouni@email.com,Amman,2023-09-18,LED Desk Lamp,Home & Garden,42.0,42.0,2024-04
+195,80,20,1,29,2024-04-10,shipped,Rashid Al-Ajlouni,rashid.ajlouni@email.com,Amman,2023-09-18,Clean Code,Books,42.0,42.0,2024-04
+196,81,9,1,32,2024-04-11,completed,Ghada Nsour,ghada.nsour@email.com,Irbid,2023-10-12,Wool Scarf,Clothing,25.0,25.0,2024-04
+197,81,15,2,32,2024-04-11,completed,Ghada Nsour,ghada.nsour@email.com,Irbid,2023-10-12,Cotton Bed Sheet Set,Home & Garden,48.0,96.0,2024-04
+198,81,24,1,32,2024-04-11,completed,Ghada Nsour,ghada.nsour@email.com,Irbid,2023-10-12,Dumbbell Pair 5kg,Sports,35.0,35.0,2024-04
+199,82,7,1,34,2024-04-12,completed,Suha Masarweh,suha.masarweh@email.com,Aqaba,2023-10-28,Denim Jeans,Clothing,52.0,52.0,2024-04
+200,82,18,1,34,2024-04-12,completed,Suha Masarweh,suha.masarweh@email.com,Aqaba,2023-10-28,Designing Data-Intensive Apps,Books,62.0,62.0,2024-04
+204,84,4,1,39,2024-04-14,completed,Tamer Zu'bi,tamer.zubi@email.com,Amman,2023-12-10,Mechanical Keyboard,Electronics,89.0,89.0,2024-04
+205,84,27,2,39,2024-04-14,completed,Tamer Zu'bi,tamer.zubi@email.com,Amman,2023-12-10,Jordanian Olive Oil 1L,Food & Beverage,24.0,48.0,2024-04
+206,85,1,1,41,2024-04-15,processing,Osama Louzi,osama.louzi@email.com,Zarqa,2024-01-05,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2024-04
+207,85,13,1,41,2024-04-15,processing,Osama Louzi,osama.louzi@email.com,Zarqa,2024-01-05,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2024-04
+208,85,19,1,41,2024-04-15,processing,Osama Louzi,osama.louzi@email.com,Zarqa,2024-01-05,The Pragmatic Programmer,Books,48.0,48.0,2024-04
+209,86,5,2,43,2024-04-16,completed,Bilal Faouri,bilal.faouri@email.com,,2024-01-22,Webcam HD 1080p,Electronics,55.0,110.0,2024-04
+210,86,17,1,43,2024-04-16,completed,Bilal Faouri,bilal.faouri@email.com,,2024-01-22,Python Data Science Handbook,Books,55.0,55.0,2024-04
+211,87,8,1,45,2024-04-17,completed,Wael Bani-Hani,wael.banihani@email.com,Salt,2024-02-10,Running Shoes,Clothing,78.0,78.0,2024-04
+212,87,23,1,45,2024-04-17,completed,Wael Bani-Hani,wael.banihani@email.com,Salt,2024-02-10,Jump Rope,Sports,12.0,12.0,2024-04
+213,87,25,2,45,2024-04-17,completed,Wael Bani-Hani,wael.banihani@email.com,Salt,2024-02-10,Sports Water Bottle,Sports,14.0,28.0,2024-04
+214,88,10,1,47,2024-04-18,shipped,Adnan Rousan,adnan.rousan@email.com,Irbid,2024-03-01,Leather Belt,Clothing,30.0,30.0,2024-04
+215,88,21,1,47,2024-04-18,shipped,Adnan Rousan,adnan.rousan@email.com,Irbid,2024-03-01,Yoga Mat,Sports,28.0,28.0,2024-04
+216,89,3,1,50,2024-04-19,completed,Eman Shdeifat,eman.shdeifat@email.com,Amman,2024-03-25,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-04
+217,89,16,2,50,2024-04-19,completed,Eman Shdeifat,eman.shdeifat@email.com,Amman,2024-03-25,Introduction to Algorithms,Books,85.0,170.0,2024-04
+218,89,28,1,50,2024-04-19,completed,Eman Shdeifat,eman.shdeifat@email.com,Amman,2024-03-25,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2024-04
+219,90,14,1,51,2024-04-20,completed,Suhail Qtaishat,suhail.qtaishat@email.com,Zarqa,2024-04-02,Kitchen Knife Set,Home & Garden,65.0,65.0,2024-04
+220,90,26,1,51,2024-04-20,completed,Suhail Qtaishat,suhail.qtaishat@email.com,Zarqa,2024-04-02,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2024-04
+224,92,9,2,53,2024-04-22,completed,Hazem Maayta,hazem.maayta@email.com,Irbid,2024-04-18,Wool Scarf,Clothing,25.0,50.0,2024-04
+225,92,20,1,53,2024-04-22,completed,Hazem Maayta,hazem.maayta@email.com,Irbid,2024-04-18,Clean Code,Books,42.0,42.0,2024-04
+226,93,7,1,54,2024-04-23,completed,Najwa Al-Bdour,najwa.bdour@email.com,Aqaba,2024-04-25,Denim Jeans,Clothing,52.0,52.0,2024-04
+227,93,15,1,54,2024-04-23,completed,Najwa Al-Bdour,najwa.bdour@email.com,Aqaba,2024-04-25,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2024-04
+228,93,22,1,54,2024-04-23,completed,Najwa Al-Bdour,najwa.bdour@email.com,Aqaba,2024-04-25,Resistance Band Set,Sports,19.0,19.0,2024-04
+229,94,2,1,55,2024-04-24,processing,Amjad Halasa,amjad.halasa@email.com,Amman,2024-05-03,USB-C Charging Cable,Electronics,8.5,8.5,2024-04
+230,94,24,2,55,2024-04-24,processing,Amjad Halasa,amjad.halasa@email.com,Amman,2024-05-03,Dumbbell Pair 5kg,Sports,35.0,70.0,2024-04
+231,95,4,1,1,2024-05-01,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Mechanical Keyboard,Electronics,89.0,89.0,2024-05
+232,95,11,1,1,2024-05-01,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Ceramic Plant Pot,Home & Garden,15.0,15.0,2024-05
+233,95,27,3,1,2024-05-01,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Jordanian Olive Oil 1L,Food & Beverage,24.0,72.0,2024-05
+234,96,1,2,3,2024-05-02,completed,Omar Khalifeh,omar.khalifeh@email.com,Zarqa,2023-02-03,Wireless Bluetooth Earbuds,Electronics,45.0,90.0,2024-05
+235,96,18,1,3,2024-05-02,completed,Omar Khalifeh,omar.khalifeh@email.com,Zarqa,2023-02-03,Designing Data-Intensive Apps,Books,62.0,62.0,2024-05
+236,97,13,1,5,2024-05-03,shipped,Khaled Nasser,khaled.nasser@email.com,,2023-02-18,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2024-05
+237,97,30,1,5,2024-05-03,shipped,Khaled Nasser,khaled.nasser@email.com,,2023-02-18,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2024-05
+238,98,5,1,8,2024-05-04,completed,Noor Al-Jabari,noor.jabari@email.com,Madaba,2023-03-20,Webcam HD 1080p,Electronics,55.0,55.0,2024-05
+239,98,17,2,8,2024-05-04,completed,Noor Al-Jabari,noor.jabari@email.com,Madaba,2023-03-20,Python Data Science Handbook,Books,55.0,110.0,2024-05
+240,98,23,1,8,2024-05-04,completed,Noor Al-Jabari,noor.jabari@email.com,Madaba,2023-03-20,Jump Rope,Sports,12.0,12.0,2024-05
+241,99,8,1,10,2024-05-05,completed,Hana Suleiman,hana.suleiman@email.com,Irbid,2023-04-10,Running Shoes,Clothing,78.0,78.0,2024-05
+242,99,19,1,10,2024-05-05,completed,Hana Suleiman,hana.suleiman@email.com,Irbid,2023-04-10,The Pragmatic Programmer,Books,48.0,48.0,2024-05
+246,101,6,2,16,2024-05-07,completed,Mona Batayneh,mona.batayneh@email.com,Irbid,2023-06-01,Cotton T-Shirt,Clothing,18.0,36.0,2024-05
+247,101,21,1,16,2024-05-07,completed,Mona Batayneh,mona.batayneh@email.com,Irbid,2023-06-01,Yoga Mat,Sports,28.0,28.0,2024-05
+248,101,26,1,16,2024-05-07,completed,Mona Batayneh,mona.batayneh@email.com,Irbid,2023-06-01,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2024-05
+249,102,3,1,19,2024-05-08,processing,Ibrahim Jaradat,ibrahim.jaradat@email.com,Madaba,2023-06-25,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-05
+250,102,12,1,19,2024-05-08,processing,Ibrahim Jaradat,ibrahim.jaradat@email.com,Madaba,2023-06-25,LED Desk Lamp,Home & Garden,42.0,42.0,2024-05
+251,103,9,1,22,2024-05-09,completed,Yasmin Al-Sharif,yasmin.sharif@email.com,Amman,2023-07-20,Wool Scarf,Clothing,25.0,25.0,2024-05
+252,103,16,2,22,2024-05-09,completed,Yasmin Al-Sharif,yasmin.sharif@email.com,Amman,2023-07-20,Introduction to Algorithms,Books,85.0,170.0,2024-05
+253,103,28,1,22,2024-05-09,completed,Yasmin Al-Sharif,yasmin.sharif@email.com,Amman,2023-07-20,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2024-05
+254,104,1,1,24,2024-05-10,completed,Reem Gharaibeh,reem.gharaibeh@email.com,,2023-08-05,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2024-05
+255,104,22,1,24,2024-05-10,completed,Reem Gharaibeh,reem.gharaibeh@email.com,,2023-08-05,Resistance Band Set,Sports,19.0,19.0,2024-05
+256,105,7,1,27,2024-05-11,shipped,Zaid Al-Momani,zaid.momani@email.com,Salt,2023-09-01,Denim Jeans,Clothing,52.0,52.0,2024-05
+257,105,15,1,27,2024-05-11,shipped,Zaid Al-Momani,zaid.momani@email.com,Salt,2023-09-01,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2024-05
+258,105,30,2,27,2024-05-11,shipped,Zaid Al-Momani,zaid.momani@email.com,Salt,2023-09-01,Mansaf Spice Kit,Food & Beverage,15.0,30.0,2024-05
+259,106,4,1,30,2024-05-12,completed,Nisreen Bakri,nisreen.bakri@email.com,Zarqa,2023-09-25,Mechanical Keyboard,Electronics,89.0,89.0,2024-05
+260,106,18,1,30,2024-05-12,completed,Nisreen Bakri,nisreen.bakri@email.com,Zarqa,2023-09-25,Designing Data-Intensive Apps,Books,62.0,62.0,2024-05
+261,107,2,2,33,2024-05-13,completed,Mahmoud Al-Azza,mahmoud.azza@email.com,Amman,2023-10-20,USB-C Charging Cable,Electronics,8.5,17.0,2024-05
+262,107,11,1,33,2024-05-13,completed,Mahmoud Al-Azza,mahmoud.azza@email.com,Amman,2023-10-20,Ceramic Plant Pot,Home & Garden,15.0,15.0,2024-05
+263,107,24,1,33,2024-05-13,completed,Mahmoud Al-Azza,mahmoud.azza@email.com,Amman,2023-10-20,Dumbbell Pair 5kg,Sports,35.0,35.0,2024-05
+266,109,14,1,38,2024-05-15,completed,Sawsan Majali,sawsan.majali@email.com,Madaba,2023-12-01,Kitchen Knife Set,Home & Garden,65.0,65.0,2024-05
+267,109,27,3,38,2024-05-15,completed,Sawsan Majali,sawsan.majali@email.com,Madaba,2023-12-01,Jordanian Olive Oil 1L,Food & Beverage,24.0,72.0,2024-05
+268,109,29,1,38,2024-05-15,completed,Sawsan Majali,sawsan.majali@email.com,Madaba,2023-12-01,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2024-05
+269,110,8,1,40,2024-05-16,completed,Huda Al-Karaki,huda.karaki@email.com,Irbid,2023-12-18,Running Shoes,Clothing,78.0,78.0,2024-05
+270,110,13,1,40,2024-05-16,completed,Huda Al-Karaki,huda.karaki@email.com,Irbid,2023-12-18,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2024-05
+271,111,10,2,42,2024-05-17,processing,Rula Shobaki,rula.shobaki@email.com,Amman,2024-01-14,Leather Belt,Clothing,30.0,60.0,2024-05
+272,111,17,1,42,2024-05-17,processing,Rula Shobaki,rula.shobaki@email.com,Amman,2024-01-14,Python Data Science Handbook,Books,55.0,55.0,2024-05
+273,111,23,1,42,2024-05-17,processing,Rula Shobaki,rula.shobaki@email.com,Amman,2024-01-14,Jump Rope,Sports,12.0,12.0,2024-05
+274,112,6,1,44,2024-05-18,completed,Maysoon Al-Qadi,maysoon.qadi@email.com,Aqaba,2024-02-01,Cotton T-Shirt,Clothing,18.0,18.0,2024-05
+275,112,25,1,44,2024-05-18,completed,Maysoon Al-Qadi,maysoon.qadi@email.com,Aqaba,2024-02-01,Sports Water Bottle,Sports,14.0,14.0,2024-05
+276,113,3,1,46,2024-05-19,shipped,Shireen Khasawneh,shireen.khasawneh@email.com,Amman,2024-02-18,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-05
+277,113,19,2,46,2024-05-19,shipped,Shireen Khasawneh,shireen.khasawneh@email.com,Amman,2024-02-18,The Pragmatic Programmer,Books,48.0,96.0,2024-05
+278,113,30,1,46,2024-05-19,shipped,Shireen Khasawneh,shireen.khasawneh@email.com,Amman,2024-02-18,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2024-05
+279,114,1,1,48,2024-05-20,completed,Lubna Al-Hawari,lubna.hawari@email.com,Madaba,2024-03-10,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2024-05
+280,114,9,1,48,2024-05-20,completed,Lubna Al-Hawari,lubna.hawari@email.com,Madaba,2024-03-10,Wool Scarf,Clothing,25.0,25.0,2024-05
+281,115,12,1,50,2024-05-21,completed,Eman Shdeifat,eman.shdeifat@email.com,Amman,2024-03-25,LED Desk Lamp,Home & Garden,42.0,42.0,2024-05
+282,115,16,1,50,2024-05-21,completed,Eman Shdeifat,eman.shdeifat@email.com,Amman,2024-03-25,Introduction to Algorithms,Books,85.0,85.0,2024-05
+283,115,26,2,50,2024-05-21,completed,Eman Shdeifat,eman.shdeifat@email.com,Amman,2024-03-25,Arabic Coffee Blend 500g,Food & Beverage,18.0,36.0,2024-05
+286,117,4,1,55,2024-05-23,completed,Amjad Halasa,amjad.halasa@email.com,Amman,2024-05-03,Mechanical Keyboard,Electronics,89.0,89.0,2024-05
+287,117,28,1,55,2024-05-23,completed,Amjad Halasa,amjad.halasa@email.com,Amman,2024-05-03,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2024-05
+289,118,15,1,56,2024-05-24,completed,Siham Majdalawi,siham.majdalawi@email.com,,2024-05-12,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2024-05
+290,119,5,1,57,2024-05-25,processing,Rafiq Ghawanmeh,rafiq.ghawanmeh@email.com,Salt,2024-05-20,Webcam HD 1080p,Electronics,55.0,55.0,2024-05
+291,119,22,2,57,2024-05-25,processing,Rafiq Ghawanmeh,rafiq.ghawanmeh@email.com,Salt,2024-05-20,Resistance Band Set,Sports,19.0,38.0,2024-05
+292,119,29,1,57,2024-05-25,processing,Rafiq Ghawanmeh,rafiq.ghawanmeh@email.com,Salt,2024-05-20,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2024-05
+293,120,8,1,58,2024-05-26,completed,Iman Al-Masalmeh,iman.masalmeh@email.com,Madaba,2024-05-28,Running Shoes,Clothing,78.0,78.0,2024-05
+294,120,11,1,58,2024-05-26,completed,Iman Al-Masalmeh,iman.masalmeh@email.com,Madaba,2024-05-28,Ceramic Plant Pot,Home & Garden,15.0,15.0,2024-05
+295,121,14,1,2,2024-06-01,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,Kitchen Knife Set,Home & Garden,65.0,65.0,2024-06
+296,121,20,1,2,2024-06-01,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,Clean Code,Books,42.0,42.0,2024-06
+297,121,24,2,2,2024-06-01,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,Dumbbell Pair 5kg,Sports,35.0,70.0,2024-06
+298,122,10,1,5,2024-06-02,shipped,Khaled Nasser,khaled.nasser@email.com,,2023-02-18,Leather Belt,Clothing,30.0,30.0,2024-06
+299,122,27,1,5,2024-06-02,shipped,Khaled Nasser,khaled.nasser@email.com,,2023-02-18,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2024-06
+300,123,6,2,9,2024-06-03,completed,Tariq Obeidat,tariq.obeidat@email.com,Amman,2023-04-02,Cotton T-Shirt,Clothing,18.0,36.0,2024-06
+301,123,13,1,9,2024-06-03,completed,Tariq Obeidat,tariq.obeidat@email.com,Amman,2023-04-02,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2024-06
+302,123,18,1,9,2024-06-03,completed,Tariq Obeidat,tariq.obeidat@email.com,Amman,2023-04-02,Designing Data-Intensive Apps,Books,62.0,62.0,2024-06
+303,124,3,1,12,2024-06-04,completed,Dina Qasem,dina.qasem@email.com,,2023-04-25,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-06
+304,124,23,1,12,2024-06-04,completed,Dina Qasem,dina.qasem@email.com,,2023-04-25,Jump Rope,Sports,12.0,12.0,2024-06
+308,126,9,1,17,2024-06-06,completed,Waleed Shraideh,waleed.shraideh@email.com,Salt,2023-06-10,Wool Scarf,Clothing,25.0,25.0,2024-06
+309,126,30,1,17,2024-06-06,completed,Waleed Shraideh,waleed.shraideh@email.com,Salt,2023-06-10,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2024-06
+310,127,7,1,20,2024-06-07,processing,Samar Ababneh,samar.ababneh@email.com,Amman,2023-07-03,Denim Jeans,Clothing,52.0,52.0,2024-06
+311,127,12,1,20,2024-06-07,processing,Samar Ababneh,samar.ababneh@email.com,Amman,2023-07-03,LED Desk Lamp,Home & Garden,42.0,42.0,2024-06
+312,127,26,3,20,2024-06-07,processing,Samar Ababneh,samar.ababneh@email.com,Amman,2023-07-03,Arabic Coffee Blend 500g,Food & Beverage,18.0,54.0,2024-06
+313,128,4,2,23,2024-06-08,completed,Basil Malkawi,basil.malkawi@email.com,Irbid,2023-07-28,Mechanical Keyboard,Electronics,89.0,178.0,2024-06
+314,128,19,1,23,2024-06-08,completed,Basil Malkawi,basil.malkawi@email.com,Irbid,2023-07-28,The Pragmatic Programmer,Books,48.0,48.0,2024-06
+315,129,2,1,25,2024-06-09,completed,Nidal Fraihat,nidal.fraihat@email.com,Aqaba,2023-08-14,USB-C Charging Cable,Electronics,8.5,8.5,2024-06
+316,129,17,1,25,2024-06-09,completed,Nidal Fraihat,nidal.fraihat@email.com,Aqaba,2023-08-14,Python Data Science Handbook,Books,55.0,55.0,2024-06
+317,129,28,1,25,2024-06-09,completed,Nidal Fraihat,nidal.fraihat@email.com,Aqaba,2023-08-14,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2024-06
+318,130,5,1,28,2024-06-10,shipped,Jumana Tarawneh,jumana.tarawneh@email.com,Madaba,2023-09-10,Webcam HD 1080p,Electronics,55.0,55.0,2024-06
+319,130,21,2,28,2024-06-10,shipped,Jumana Tarawneh,jumana.tarawneh@email.com,Madaba,2023-09-10,Yoga Mat,Sports,28.0,56.0,2024-06
+320,131,8,1,31,2024-06-11,completed,Ayman Daradkeh,ayman.daradkeh@email.com,,2023-10-03,Running Shoes,Clothing,78.0,78.0,2024-06
+321,131,14,1,31,2024-06-11,completed,Ayman Daradkeh,ayman.daradkeh@email.com,,2023-10-03,Kitchen Knife Set,Home & Garden,65.0,65.0,2024-06
+322,131,22,1,31,2024-06-11,completed,Ayman Daradkeh,ayman.daradkeh@email.com,,2023-10-03,Resistance Band Set,Sports,19.0,19.0,2024-06
+323,132,10,1,34,2024-06-12,completed,Suha Masarweh,suha.masarweh@email.com,Aqaba,2023-10-28,Leather Belt,Clothing,30.0,30.0,2024-06
+324,132,29,1,34,2024-06-12,completed,Suha Masarweh,suha.masarweh@email.com,Aqaba,2023-10-28,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2024-06
+328,134,3,1,39,2024-06-14,completed,Tamer Zu'bi,tamer.zubi@email.com,Amman,2023-12-10,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-06
+329,134,20,1,39,2024-06-14,completed,Tamer Zu'bi,tamer.zubi@email.com,Amman,2023-12-10,Clean Code,Books,42.0,42.0,2024-06
+330,135,1,1,41,2024-06-15,completed,Osama Louzi,osama.louzi@email.com,Zarqa,2024-01-05,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2024-06
+331,135,11,3,41,2024-06-15,completed,Osama Louzi,osama.louzi@email.com,Zarqa,2024-01-05,Ceramic Plant Pot,Home & Garden,15.0,45.0,2024-06
+332,135,27,1,41,2024-06-15,completed,Osama Louzi,osama.louzi@email.com,Zarqa,2024-01-05,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2024-06
+333,136,9,1,43,2024-06-16,processing,Bilal Faouri,bilal.faouri@email.com,,2024-01-22,Wool Scarf,Clothing,25.0,25.0,2024-06
+334,136,18,1,43,2024-06-16,processing,Bilal Faouri,bilal.faouri@email.com,,2024-01-22,Designing Data-Intensive Apps,Books,62.0,62.0,2024-06
+335,137,7,2,46,2024-06-17,completed,Shireen Khasawneh,shireen.khasawneh@email.com,Amman,2024-02-18,Denim Jeans,Clothing,52.0,104.0,2024-06
+336,137,13,1,46,2024-06-17,completed,Shireen Khasawneh,shireen.khasawneh@email.com,Amman,2024-02-18,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2024-06
+337,137,25,1,46,2024-06-17,completed,Shireen Khasawneh,shireen.khasawneh@email.com,Amman,2024-02-18,Sports Water Bottle,Sports,14.0,14.0,2024-06
+338,138,4,1,49,2024-06-18,shipped,Firas Dmour,firas.dmour@email.com,,2024-03-18,Mechanical Keyboard,Electronics,89.0,89.0,2024-06
+339,138,23,1,49,2024-06-18,shipped,Firas Dmour,firas.dmour@email.com,,2024-03-18,Jump Rope,Sports,12.0,12.0,2024-06
+340,139,2,1,51,2024-06-19,completed,Suhail Qtaishat,suhail.qtaishat@email.com,Zarqa,2024-04-02,USB-C Charging Cable,Electronics,8.5,8.5,2024-06
+341,139,16,1,51,2024-06-19,completed,Suhail Qtaishat,suhail.qtaishat@email.com,Zarqa,2024-04-02,Introduction to Algorithms,Books,85.0,85.0,2024-06
+342,139,30,2,51,2024-06-19,completed,Suhail Qtaishat,suhail.qtaishat@email.com,Zarqa,2024-04-02,Mansaf Spice Kit,Food & Beverage,15.0,30.0,2024-06
+343,140,5,1,53,2024-06-20,completed,Hazem Maayta,hazem.maayta@email.com,Irbid,2024-04-18,Webcam HD 1080p,Electronics,55.0,55.0,2024-06
+344,140,26,1,53,2024-06-20,completed,Hazem Maayta,hazem.maayta@email.com,Irbid,2024-04-18,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2024-06
+348,142,10,1,57,2024-06-22,completed,Rafiq Ghawanmeh,rafiq.ghawanmeh@email.com,Salt,2024-05-20,Leather Belt,Clothing,30.0,30.0,2024-06
+349,142,28,1,57,2024-06-22,completed,Rafiq Ghawanmeh,rafiq.ghawanmeh@email.com,Salt,2024-05-20,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2024-06
+350,143,6,1,59,2024-06-23,completed,Kamal Sarhan,kamal.sarhan@email.com,Amman,2024-06-05,Cotton T-Shirt,Clothing,18.0,18.0,2024-06
+351,143,14,1,59,2024-06-23,completed,Kamal Sarhan,kamal.sarhan@email.com,Amman,2024-06-05,Kitchen Knife Set,Home & Garden,65.0,65.0,2024-06
+352,143,21,2,59,2024-06-23,completed,Kamal Sarhan,kamal.sarhan@email.com,Amman,2024-06-05,Yoga Mat,Sports,28.0,56.0,2024-06
+353,144,3,1,60,2024-06-24,processing,Tahani Toubasi,tahani.toubasi@email.com,Zarqa,2024-06-14,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-06
+354,144,17,1,60,2024-06-24,processing,Tahani Toubasi,tahani.toubasi@email.com,Zarqa,2024-06-14,Python Data Science Handbook,Books,55.0,55.0,2024-06
+355,145,1,2,1,2024-07-01,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Wireless Bluetooth Earbuds,Electronics,45.0,90.0,2024-07
+356,145,9,1,1,2024-07-01,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Wool Scarf,Clothing,25.0,25.0,2024-07
+357,145,22,1,1,2024-07-01,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Resistance Band Set,Sports,19.0,19.0,2024-07
+358,146,7,1,4,2024-07-02,completed,Layla Abdallah,layla.abdallah@email.com,Amman,2023-02-10,Denim Jeans,Clothing,52.0,52.0,2024-07
+359,146,24,1,4,2024-07-02,completed,Layla Abdallah,layla.abdallah@email.com,Amman,2023-02-10,Dumbbell Pair 5kg,Sports,35.0,35.0,2024-07
+360,147,4,1,7,2024-07-03,shipped,Yousef Haddad,yousef.haddad@email.com,Salt,2023-03-12,Mechanical Keyboard,Electronics,89.0,89.0,2024-07
+361,147,15,1,7,2024-07-03,shipped,Yousef Haddad,yousef.haddad@email.com,Salt,2023-03-12,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2024-07
+362,147,29,2,7,2024-07-03,shipped,Yousef Haddad,yousef.haddad@email.com,Salt,2023-03-12,Za'atar Spice Mix 250g,Food & Beverage,9.5,19.0,2024-07
+363,148,2,1,10,2024-07-04,completed,Hana Suleiman,hana.suleiman@email.com,Irbid,2023-04-10,USB-C Charging Cable,Electronics,8.5,8.5,2024-07
+364,148,20,1,10,2024-07-04,completed,Hana Suleiman,hana.suleiman@email.com,Irbid,2023-04-10,Clean Code,Books,42.0,42.0,2024-07
+365,149,5,1,13,2024-07-05,completed,Mazen Tawalbeh,mazen.tawalbeh@email.com,Amman,2023-05-05,Webcam HD 1080p,Electronics,55.0,55.0,2024-07
+366,149,11,2,13,2024-07-05,completed,Mazen Tawalbeh,mazen.tawalbeh@email.com,Amman,2023-05-05,Ceramic Plant Pot,Home & Garden,15.0,30.0,2024-07
+367,149,25,1,13,2024-07-05,completed,Mazen Tawalbeh,mazen.tawalbeh@email.com,Amman,2023-05-05,Sports Water Bottle,Sports,14.0,14.0,2024-07
+370,151,13,1,19,2024-07-07,completed,Ibrahim Jaradat,ibrahim.jaradat@email.com,Madaba,2023-06-25,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2024-07
+371,151,18,2,19,2024-07-07,completed,Ibrahim Jaradat,ibrahim.jaradat@email.com,Madaba,2023-06-25,Designing Data-Intensive Apps,Books,62.0,124.0,2024-07
+372,151,30,1,19,2024-07-07,completed,Ibrahim Jaradat,ibrahim.jaradat@email.com,Madaba,2023-06-25,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2024-07
+373,152,6,1,22,2024-07-08,processing,Yasmin Al-Sharif,yasmin.sharif@email.com,Amman,2023-07-20,Cotton T-Shirt,Clothing,18.0,18.0,2024-07
+374,152,10,1,22,2024-07-08,processing,Yasmin Al-Sharif,yasmin.sharif@email.com,Amman,2023-07-20,Leather Belt,Clothing,30.0,30.0,2024-07
+375,153,1,1,24,2024-07-09,completed,Reem Gharaibeh,reem.gharaibeh@email.com,,2023-08-05,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2024-07
+376,153,23,1,24,2024-07-09,completed,Reem Gharaibeh,reem.gharaibeh@email.com,,2023-08-05,Jump Rope,Sports,12.0,12.0,2024-07
+377,153,26,2,24,2024-07-09,completed,Reem Gharaibeh,reem.gharaibeh@email.com,,2023-08-05,Arabic Coffee Blend 500g,Food & Beverage,18.0,36.0,2024-07
+378,154,3,2,27,2024-07-10,completed,Zaid Al-Momani,zaid.momani@email.com,Salt,2023-09-01,Portable Power Bank 10000mAh,Electronics,32.0,64.0,2024-07
+379,154,16,1,27,2024-07-10,completed,Zaid Al-Momani,zaid.momani@email.com,Salt,2023-09-01,Introduction to Algorithms,Books,85.0,85.0,2024-07
+380,155,9,1,30,2024-07-11,shipped,Nisreen Bakri,nisreen.bakri@email.com,Zarqa,2023-09-25,Wool Scarf,Clothing,25.0,25.0,2024-07
+381,155,21,1,30,2024-07-11,shipped,Nisreen Bakri,nisreen.bakri@email.com,Zarqa,2023-09-25,Yoga Mat,Sports,28.0,28.0,2024-07
+382,155,28,1,30,2024-07-11,shipped,Nisreen Bakri,nisreen.bakri@email.com,Zarqa,2023-09-25,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2024-07
+383,156,7,1,33,2024-07-12,completed,Mahmoud Al-Azza,mahmoud.azza@email.com,Amman,2023-10-20,Denim Jeans,Clothing,52.0,52.0,2024-07
+384,156,14,1,33,2024-07-12,completed,Mahmoud Al-Azza,mahmoud.azza@email.com,Amman,2023-10-20,Kitchen Knife Set,Home & Garden,65.0,65.0,2024-07
+385,157,4,1,35,2024-07-13,completed,Raed Habashneh,raed.habashneh@email.com,Salt,2023-11-05,Mechanical Keyboard,Electronics,89.0,89.0,2024-07
+386,157,19,2,35,2024-07-13,completed,Raed Habashneh,raed.habashneh@email.com,Salt,2023-11-05,The Pragmatic Programmer,Books,48.0,96.0,2024-07
+387,157,25,1,35,2024-07-13,completed,Raed Habashneh,raed.habashneh@email.com,Salt,2023-11-05,Sports Water Bottle,Sports,14.0,14.0,2024-07
+390,159,5,1,40,2024-07-15,completed,Huda Al-Karaki,huda.karaki@email.com,Irbid,2023-12-18,Webcam HD 1080p,Electronics,55.0,55.0,2024-07
+391,159,17,1,40,2024-07-15,completed,Huda Al-Karaki,huda.karaki@email.com,Irbid,2023-12-18,Python Data Science Handbook,Books,55.0,55.0,2024-07
+392,159,22,2,40,2024-07-15,completed,Huda Al-Karaki,huda.karaki@email.com,Irbid,2023-12-18,Resistance Band Set,Sports,19.0,38.0,2024-07
+393,160,8,1,42,2024-07-16,completed,Rula Shobaki,rula.shobaki@email.com,Amman,2024-01-14,Running Shoes,Clothing,78.0,78.0,2024-07
+394,160,29,1,42,2024-07-16,completed,Rula Shobaki,rula.shobaki@email.com,Amman,2024-01-14,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2024-07
+395,161,10,2,44,2024-07-17,processing,Maysoon Al-Qadi,maysoon.qadi@email.com,Aqaba,2024-02-01,Leather Belt,Clothing,30.0,60.0,2024-07
+396,161,15,1,44,2024-07-17,processing,Maysoon Al-Qadi,maysoon.qadi@email.com,Aqaba,2024-02-01,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2024-07
+397,161,24,1,44,2024-07-17,processing,Maysoon Al-Qadi,maysoon.qadi@email.com,Aqaba,2024-02-01,Dumbbell Pair 5kg,Sports,35.0,35.0,2024-07
+398,162,6,1,47,2024-07-18,completed,Adnan Rousan,adnan.rousan@email.com,Irbid,2024-03-01,Cotton T-Shirt,Clothing,18.0,18.0,2024-07
+399,162,20,1,47,2024-07-18,completed,Adnan Rousan,adnan.rousan@email.com,Irbid,2024-03-01,Clean Code,Books,42.0,42.0,2024-07
+400,163,1,1,50,2024-07-19,shipped,Eman Shdeifat,eman.shdeifat@email.com,Amman,2024-03-25,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2024-07
+401,163,11,1,50,2024-07-19,shipped,Eman Shdeifat,eman.shdeifat@email.com,Amman,2024-03-25,Ceramic Plant Pot,Home & Garden,15.0,15.0,2024-07
+402,163,27,3,50,2024-07-19,shipped,Eman Shdeifat,eman.shdeifat@email.com,Amman,2024-03-25,Jordanian Olive Oil 1L,Food & Beverage,24.0,72.0,2024-07
+403,164,3,1,52,2024-07-20,completed,Dalal Abu-Rumman,dalal.aburumman@email.com,Amman,2024-04-10,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-07
+404,164,18,1,52,2024-07-20,completed,Dalal Abu-Rumman,dalal.aburumman@email.com,Amman,2024-04-10,Designing Data-Intensive Apps,Books,62.0,62.0,2024-07
+405,165,9,2,54,2024-07-21,completed,Najwa Al-Bdour,najwa.bdour@email.com,Aqaba,2024-04-25,Wool Scarf,Clothing,25.0,50.0,2024-07
+406,165,13,1,54,2024-07-21,completed,Najwa Al-Bdour,najwa.bdour@email.com,Aqaba,2024-04-25,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2024-07
+407,165,30,1,54,2024-07-21,completed,Najwa Al-Bdour,najwa.bdour@email.com,Aqaba,2024-04-25,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2024-07
+410,167,4,1,58,2024-07-23,completed,Iman Al-Masalmeh,iman.masalmeh@email.com,Madaba,2024-05-28,Mechanical Keyboard,Electronics,89.0,89.0,2024-07
+411,167,16,2,58,2024-07-23,completed,Iman Al-Masalmeh,iman.masalmeh@email.com,Madaba,2024-05-28,Introduction to Algorithms,Books,85.0,170.0,2024-07
+412,167,26,1,58,2024-07-23,completed,Iman Al-Masalmeh,iman.masalmeh@email.com,Madaba,2024-05-28,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2024-07
+413,168,2,1,60,2024-07-24,completed,Tahani Toubasi,tahani.toubasi@email.com,Zarqa,2024-06-14,USB-C Charging Cable,Electronics,8.5,8.5,2024-07
+414,168,21,1,60,2024-07-24,completed,Tahani Toubasi,tahani.toubasi@email.com,Zarqa,2024-06-14,Yoga Mat,Sports,28.0,28.0,2024-07
+415,169,5,1,61,2024-07-25,processing,Nasr Rabadi,nasr.rabadi@email.com,Irbid,2024-06-22,Webcam HD 1080p,Electronics,55.0,55.0,2024-07
+416,169,14,1,61,2024-07-25,processing,Nasr Rabadi,nasr.rabadi@email.com,Irbid,2024-06-22,Kitchen Knife Set,Home & Garden,65.0,65.0,2024-07
+417,169,28,2,61,2024-07-25,processing,Nasr Rabadi,nasr.rabadi@email.com,Irbid,2024-06-22,Medjool Dates 1kg,Food & Beverage,32.0,64.0,2024-07
+418,170,8,1,62,2024-07-26,completed,Wafa Al-Harahsheh,wafa.harahsheh@email.com,Amman,2024-07-01,Running Shoes,Clothing,78.0,78.0,2024-07
+419,170,25,1,62,2024-07-26,completed,Wafa Al-Harahsheh,wafa.harahsheh@email.com,Amman,2024-07-01,Sports Water Bottle,Sports,14.0,14.0,2024-07
+420,171,10,1,3,2024-08-01,completed,Omar Khalifeh,omar.khalifeh@email.com,Zarqa,2023-02-03,Leather Belt,Clothing,30.0,30.0,2024-08
+421,171,19,1,3,2024-08-01,completed,Omar Khalifeh,omar.khalifeh@email.com,Zarqa,2023-02-03,The Pragmatic Programmer,Books,48.0,48.0,2024-08
+422,171,29,1,3,2024-08-01,completed,Omar Khalifeh,omar.khalifeh@email.com,Zarqa,2023-02-03,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2024-08
+423,172,6,2,6,2024-08-02,shipped,Rania Al-Khatib,rania.khatib@email.com,Aqaba,2023-03-01,Cotton T-Shirt,Clothing,18.0,36.0,2024-08
+424,172,12,1,6,2024-08-02,shipped,Rania Al-Khatib,rania.khatib@email.com,Aqaba,2023-03-01,LED Desk Lamp,Home & Garden,42.0,42.0,2024-08
+425,173,1,1,8,2024-08-03,completed,Noor Al-Jabari,noor.jabari@email.com,Madaba,2023-03-20,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2024-08
+426,173,17,1,8,2024-08-03,completed,Noor Al-Jabari,noor.jabari@email.com,Madaba,2023-03-20,Python Data Science Handbook,Books,55.0,55.0,2024-08
+427,173,22,2,8,2024-08-03,completed,Noor Al-Jabari,noor.jabari@email.com,Madaba,2023-03-20,Resistance Band Set,Sports,19.0,38.0,2024-08
+428,174,3,1,11,2024-08-04,completed,Sami Al-Rawashdeh,sami.rawashdeh@email.com,Zarqa,2023-04-18,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-08
+429,174,20,1,11,2024-08-04,completed,Sami Al-Rawashdeh,sami.rawashdeh@email.com,Zarqa,2023-04-18,Clean Code,Books,42.0,42.0,2024-08
+433,176,7,1,17,2024-08-06,completed,Waleed Shraideh,waleed.shraideh@email.com,Salt,2023-06-10,Denim Jeans,Clothing,52.0,52.0,2024-08
+434,176,27,1,17,2024-08-06,completed,Waleed Shraideh,waleed.shraideh@email.com,Salt,2023-06-10,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2024-08
+435,177,4,2,20,2024-08-07,processing,Samar Ababneh,samar.ababneh@email.com,Amman,2023-07-03,Mechanical Keyboard,Electronics,89.0,178.0,2024-08
+436,177,11,1,20,2024-08-07,processing,Samar Ababneh,samar.ababneh@email.com,Amman,2023-07-03,Ceramic Plant Pot,Home & Garden,15.0,15.0,2024-08
+437,177,30,1,20,2024-08-07,processing,Samar Ababneh,samar.ababneh@email.com,Amman,2023-07-03,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2024-08
+438,178,2,1,23,2024-08-08,completed,Basil Malkawi,basil.malkawi@email.com,Irbid,2023-07-28,USB-C Charging Cable,Electronics,8.5,8.5,2024-08
+439,178,18,1,23,2024-08-08,completed,Basil Malkawi,basil.malkawi@email.com,Irbid,2023-07-28,Designing Data-Intensive Apps,Books,62.0,62.0,2024-08
+440,179,5,1,26,2024-08-09,completed,Asma Qudah,asma.qudah@email.com,Amman,2023-08-22,Webcam HD 1080p,Electronics,55.0,55.0,2024-08
+441,179,13,1,26,2024-08-09,completed,Asma Qudah,asma.qudah@email.com,Amman,2023-08-22,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2024-08
+442,179,26,3,26,2024-08-09,completed,Asma Qudah,asma.qudah@email.com,Amman,2023-08-22,Arabic Coffee Blend 500g,Food & Beverage,18.0,54.0,2024-08
+443,180,8,1,29,2024-08-10,shipped,Rashid Al-Ajlouni,rashid.ajlouni@email.com,Amman,2023-09-18,Running Shoes,Clothing,78.0,78.0,2024-08
+444,180,23,1,29,2024-08-10,shipped,Rashid Al-Ajlouni,rashid.ajlouni@email.com,Amman,2023-09-18,Jump Rope,Sports,12.0,12.0,2024-08
+445,181,10,1,31,2024-08-11,completed,Ayman Daradkeh,ayman.daradkeh@email.com,,2023-10-03,Leather Belt,Clothing,30.0,30.0,2024-08
+446,181,16,2,31,2024-08-11,completed,Ayman Daradkeh,ayman.daradkeh@email.com,,2023-10-03,Introduction to Algorithms,Books,85.0,170.0,2024-08
+447,181,21,1,31,2024-08-11,completed,Ayman Daradkeh,ayman.daradkeh@email.com,,2023-10-03,Yoga Mat,Sports,28.0,28.0,2024-08
+448,182,6,1,34,2024-08-12,completed,Suha Masarweh,suha.masarweh@email.com,Aqaba,2023-10-28,Cotton T-Shirt,Clothing,18.0,18.0,2024-08
+449,182,28,1,34,2024-08-12,completed,Suha Masarweh,suha.masarweh@email.com,Aqaba,2023-10-28,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2024-08
+452,184,3,1,39,2024-08-14,completed,Tamer Zu'bi,tamer.zubi@email.com,Amman,2023-12-10,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-08
+453,184,25,1,39,2024-08-14,completed,Tamer Zu'bi,tamer.zubi@email.com,Amman,2023-12-10,Sports Water Bottle,Sports,14.0,14.0,2024-08
+454,185,9,1,41,2024-08-15,completed,Osama Louzi,osama.louzi@email.com,Zarqa,2024-01-05,Wool Scarf,Clothing,25.0,25.0,2024-08
+455,185,19,2,41,2024-08-15,completed,Osama Louzi,osama.louzi@email.com,Zarqa,2024-01-05,The Pragmatic Programmer,Books,48.0,96.0,2024-08
+456,185,29,1,41,2024-08-15,completed,Osama Louzi,osama.louzi@email.com,Zarqa,2024-01-05,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2024-08
+457,186,7,1,44,2024-08-16,processing,Maysoon Al-Qadi,maysoon.qadi@email.com,Aqaba,2024-02-01,Denim Jeans,Clothing,52.0,52.0,2024-08
+458,186,12,1,44,2024-08-16,processing,Maysoon Al-Qadi,maysoon.qadi@email.com,Aqaba,2024-02-01,LED Desk Lamp,Home & Garden,42.0,42.0,2024-08
+459,187,4,1,46,2024-08-17,completed,Shireen Khasawneh,shireen.khasawneh@email.com,Amman,2024-02-18,Mechanical Keyboard,Electronics,89.0,89.0,2024-08
+460,187,17,1,46,2024-08-17,completed,Shireen Khasawneh,shireen.khasawneh@email.com,Amman,2024-02-18,Python Data Science Handbook,Books,55.0,55.0,2024-08
+461,187,22,1,46,2024-08-17,completed,Shireen Khasawneh,shireen.khasawneh@email.com,Amman,2024-02-18,Resistance Band Set,Sports,19.0,19.0,2024-08
+462,188,2,2,48,2024-08-18,shipped,Lubna Al-Hawari,lubna.hawari@email.com,Madaba,2024-03-10,USB-C Charging Cable,Electronics,8.5,17.0,2024-08
+463,188,20,1,48,2024-08-18,shipped,Lubna Al-Hawari,lubna.hawari@email.com,Madaba,2024-03-10,Clean Code,Books,42.0,42.0,2024-08
+464,189,5,1,51,2024-08-19,completed,Suhail Qtaishat,suhail.qtaishat@email.com,Zarqa,2024-04-02,Webcam HD 1080p,Electronics,55.0,55.0,2024-08
+465,189,15,1,51,2024-08-19,completed,Suhail Qtaishat,suhail.qtaishat@email.com,Zarqa,2024-04-02,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2024-08
+466,189,24,2,51,2024-08-19,completed,Suhail Qtaishat,suhail.qtaishat@email.com,Zarqa,2024-04-02,Dumbbell Pair 5kg,Sports,35.0,70.0,2024-08
+467,190,8,1,53,2024-08-20,completed,Hazem Maayta,hazem.maayta@email.com,Irbid,2024-04-18,Running Shoes,Clothing,78.0,78.0,2024-08
+468,190,27,1,53,2024-08-20,completed,Hazem Maayta,hazem.maayta@email.com,Irbid,2024-04-18,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2024-08
+472,192,6,1,57,2024-08-22,completed,Rafiq Ghawanmeh,rafiq.ghawanmeh@email.com,Salt,2024-05-20,Cotton T-Shirt,Clothing,18.0,18.0,2024-08
+473,192,18,1,57,2024-08-22,completed,Rafiq Ghawanmeh,rafiq.ghawanmeh@email.com,Salt,2024-05-20,Designing Data-Intensive Apps,Books,62.0,62.0,2024-08
+474,193,1,1,59,2024-08-23,completed,Kamal Sarhan,kamal.sarhan@email.com,Amman,2024-06-05,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2024-08
+475,193,13,1,59,2024-08-23,completed,Kamal Sarhan,kamal.sarhan@email.com,Amman,2024-06-05,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2024-08
+476,193,26,1,59,2024-08-23,completed,Kamal Sarhan,kamal.sarhan@email.com,Amman,2024-06-05,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2024-08
+477,194,3,2,61,2024-08-24,processing,Nasr Rabadi,nasr.rabadi@email.com,Irbid,2024-06-22,Portable Power Bank 10000mAh,Electronics,32.0,64.0,2024-08
+478,194,23,1,61,2024-08-24,processing,Nasr Rabadi,nasr.rabadi@email.com,Irbid,2024-06-22,Jump Rope,Sports,12.0,12.0,2024-08
+479,195,9,1,63,2024-08-25,completed,Jalal Theibat,jalal.theibat@email.com,,2024-07-10,Wool Scarf,Clothing,25.0,25.0,2024-08
+480,195,16,1,63,2024-08-25,completed,Jalal Theibat,jalal.theibat@email.com,,2024-07-10,Introduction to Algorithms,Books,85.0,85.0,2024-08
+481,195,21,2,63,2024-08-25,completed,Jalal Theibat,jalal.theibat@email.com,,2024-07-10,Yoga Mat,Sports,28.0,56.0,2024-08
+482,196,7,1,64,2024-08-26,completed,Kholoud Bani-Ata,kholoud.baniata@email.com,Aqaba,2024-07-18,Denim Jeans,Clothing,52.0,52.0,2024-08
+483,196,28,1,64,2024-08-26,completed,Kholoud Bani-Ata,kholoud.baniata@email.com,Aqaba,2024-07-18,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2024-08
+484,197,4,1,2,2024-09-01,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,Mechanical Keyboard,Electronics,89.0,89.0,2024-09
+485,197,19,1,2,2024-09-01,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,The Pragmatic Programmer,Books,48.0,48.0,2024-09
+486,197,25,1,2,2024-09-01,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,Sports Water Bottle,Sports,14.0,14.0,2024-09
+487,198,2,1,5,2024-09-02,shipped,Khaled Nasser,khaled.nasser@email.com,,2023-02-18,USB-C Charging Cable,Electronics,8.5,8.5,2024-09
+488,198,14,2,5,2024-09-02,shipped,Khaled Nasser,khaled.nasser@email.com,,2023-02-18,Kitchen Knife Set,Home & Garden,65.0,130.0,2024-09
+489,199,5,1,9,2024-09-03,completed,Tariq Obeidat,tariq.obeidat@email.com,Amman,2023-04-02,Webcam HD 1080p,Electronics,55.0,55.0,2024-09
+490,199,12,1,9,2024-09-03,completed,Tariq Obeidat,tariq.obeidat@email.com,Amman,2023-04-02,LED Desk Lamp,Home & Garden,42.0,42.0,2024-09
+491,199,29,1,9,2024-09-03,completed,Tariq Obeidat,tariq.obeidat@email.com,Amman,2023-04-02,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2024-09
+492,200,8,1,12,2024-09-04,completed,Dina Qasem,dina.qasem@email.com,,2023-04-25,Running Shoes,Clothing,78.0,78.0,2024-09
+493,200,20,1,12,2024-09-04,completed,Dina Qasem,dina.qasem@email.com,,2023-04-25,Clean Code,Books,42.0,42.0,2024-09
+497,202,6,1,18,2024-09-06,completed,Lina Al-Omari,lina.omari@email.com,,2023-06-18,Cotton T-Shirt,Clothing,18.0,18.0,2024-09
+498,202,22,1,18,2024-09-06,completed,Lina Al-Omari,lina.omari@email.com,,2023-06-18,Resistance Band Set,Sports,19.0,19.0,2024-09
+499,203,1,2,21,2024-09-07,processing,Hassan Smadi,hassan.smadi@email.com,Zarqa,2023-07-12,Wireless Bluetooth Earbuds,Electronics,45.0,90.0,2024-09
+500,203,11,1,21,2024-09-07,processing,Hassan Smadi,hassan.smadi@email.com,Zarqa,2023-07-12,Ceramic Plant Pot,Home & Garden,15.0,15.0,2024-09
+501,203,27,1,21,2024-09-07,processing,Hassan Smadi,hassan.smadi@email.com,Zarqa,2023-07-12,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2024-09
+502,204,3,1,24,2024-09-08,completed,Reem Gharaibeh,reem.gharaibeh@email.com,,2023-08-05,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-09
+503,204,15,1,24,2024-09-08,completed,Reem Gharaibeh,reem.gharaibeh@email.com,,2023-08-05,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2024-09
+504,205,9,1,27,2024-09-09,completed,Zaid Al-Momani,zaid.momani@email.com,Salt,2023-09-01,Wool Scarf,Clothing,25.0,25.0,2024-09
+505,205,18,1,27,2024-09-09,completed,Zaid Al-Momani,zaid.momani@email.com,Salt,2023-09-01,Designing Data-Intensive Apps,Books,62.0,62.0,2024-09
+506,205,30,2,27,2024-09-09,completed,Zaid Al-Momani,zaid.momani@email.com,Salt,2023-09-01,Mansaf Spice Kit,Food & Beverage,15.0,30.0,2024-09
+507,206,7,1,30,2024-09-10,shipped,Nisreen Bakri,nisreen.bakri@email.com,Zarqa,2023-09-25,Denim Jeans,Clothing,52.0,52.0,2024-09
+508,206,13,1,30,2024-09-10,shipped,Nisreen Bakri,nisreen.bakri@email.com,Zarqa,2023-09-25,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2024-09
+509,207,4,2,32,2024-09-11,completed,Ghada Nsour,ghada.nsour@email.com,Irbid,2023-10-12,Mechanical Keyboard,Electronics,89.0,178.0,2024-09
+510,207,20,1,32,2024-09-11,completed,Ghada Nsour,ghada.nsour@email.com,Irbid,2023-10-12,Clean Code,Books,42.0,42.0,2024-09
+511,207,26,1,32,2024-09-11,completed,Ghada Nsour,ghada.nsour@email.com,Irbid,2023-10-12,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2024-09
+512,208,2,1,35,2024-09-12,completed,Raed Habashneh,raed.habashneh@email.com,Salt,2023-11-05,USB-C Charging Cable,Electronics,8.5,8.5,2024-09
+513,208,23,1,35,2024-09-12,completed,Raed Habashneh,raed.habashneh@email.com,Salt,2023-11-05,Jump Rope,Sports,12.0,12.0,2024-09
+517,210,8,1,40,2024-09-14,completed,Huda Al-Karaki,huda.karaki@email.com,Irbid,2023-12-18,Running Shoes,Clothing,78.0,78.0,2024-09
+518,210,21,1,40,2024-09-14,completed,Huda Al-Karaki,huda.karaki@email.com,Irbid,2023-12-18,Yoga Mat,Sports,28.0,28.0,2024-09
+519,211,10,1,43,2024-09-15,completed,Bilal Faouri,bilal.faouri@email.com,,2024-01-22,Leather Belt,Clothing,30.0,30.0,2024-09
+520,211,14,2,43,2024-09-15,completed,Bilal Faouri,bilal.faouri@email.com,,2024-01-22,Kitchen Knife Set,Home & Garden,65.0,130.0,2024-09
+521,211,25,1,43,2024-09-15,completed,Bilal Faouri,bilal.faouri@email.com,,2024-01-22,Sports Water Bottle,Sports,14.0,14.0,2024-09
+522,212,6,1,45,2024-09-16,processing,Wael Bani-Hani,wael.banihani@email.com,Salt,2024-02-10,Cotton T-Shirt,Clothing,18.0,18.0,2024-09
+523,212,29,1,45,2024-09-16,processing,Wael Bani-Hani,wael.banihani@email.com,Salt,2024-02-10,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2024-09
+524,213,1,1,48,2024-09-17,completed,Lubna Al-Hawari,lubna.hawari@email.com,Madaba,2024-03-10,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2024-09
+525,213,19,1,48,2024-09-17,completed,Lubna Al-Hawari,lubna.hawari@email.com,Madaba,2024-03-10,The Pragmatic Programmer,Books,48.0,48.0,2024-09
+526,213,12,2,48,2024-09-17,completed,Lubna Al-Hawari,lubna.hawari@email.com,Madaba,2024-03-10,LED Desk Lamp,Home & Garden,42.0,84.0,2024-09
+527,214,3,1,50,2024-09-18,shipped,Eman Shdeifat,eman.shdeifat@email.com,Amman,2024-03-25,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-09
+528,214,24,1,50,2024-09-18,shipped,Eman Shdeifat,eman.shdeifat@email.com,Amman,2024-03-25,Dumbbell Pair 5kg,Sports,35.0,35.0,2024-09
+529,215,9,2,52,2024-09-19,completed,Dalal Abu-Rumman,dalal.aburumman@email.com,Amman,2024-04-10,Wool Scarf,Clothing,25.0,50.0,2024-09
+530,215,17,1,52,2024-09-19,completed,Dalal Abu-Rumman,dalal.aburumman@email.com,Amman,2024-04-10,Python Data Science Handbook,Books,55.0,55.0,2024-09
+531,215,22,1,52,2024-09-19,completed,Dalal Abu-Rumman,dalal.aburumman@email.com,Amman,2024-04-10,Resistance Band Set,Sports,19.0,19.0,2024-09
+532,216,7,1,54,2024-09-20,completed,Najwa Al-Bdour,najwa.bdour@email.com,Aqaba,2024-04-25,Denim Jeans,Clothing,52.0,52.0,2024-09
+533,216,30,1,54,2024-09-20,completed,Najwa Al-Bdour,najwa.bdour@email.com,Aqaba,2024-04-25,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2024-09
+537,218,2,1,58,2024-09-22,completed,Iman Al-Masalmeh,iman.masalmeh@email.com,Madaba,2024-05-28,USB-C Charging Cable,Electronics,8.5,8.5,2024-09
+538,218,15,1,58,2024-09-22,completed,Iman Al-Masalmeh,iman.masalmeh@email.com,Madaba,2024-05-28,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2024-09
+539,219,5,1,60,2024-09-23,completed,Tahani Toubasi,tahani.toubasi@email.com,Zarqa,2024-06-14,Webcam HD 1080p,Electronics,55.0,55.0,2024-09
+540,219,18,2,60,2024-09-23,completed,Tahani Toubasi,tahani.toubasi@email.com,Zarqa,2024-06-14,Designing Data-Intensive Apps,Books,62.0,124.0,2024-09
+541,219,13,1,60,2024-09-23,completed,Tahani Toubasi,tahani.toubasi@email.com,Zarqa,2024-06-14,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2024-09
+542,220,8,1,62,2024-09-24,processing,Wafa Al-Harahsheh,wafa.harahsheh@email.com,Amman,2024-07-01,Running Shoes,Clothing,78.0,78.0,2024-09
+543,220,26,1,62,2024-09-24,processing,Wafa Al-Harahsheh,wafa.harahsheh@email.com,Amman,2024-07-01,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2024-09
+544,221,10,1,65,2024-09-25,completed,Nayef Zu'mot,nayef.zumot@email.com,Amman,2024-07-25,Leather Belt,Clothing,30.0,30.0,2024-09
+545,221,20,1,65,2024-09-25,completed,Nayef Zu'mot,nayef.zumot@email.com,Amman,2024-07-25,Clean Code,Books,42.0,42.0,2024-09
+546,221,23,2,65,2024-09-25,completed,Nayef Zu'mot,nayef.zumot@email.com,Amman,2024-07-25,Jump Rope,Sports,12.0,24.0,2024-09
+547,222,6,1,66,2024-09-26,completed,Ahlam Bataineh,ahlam.bataineh@email.com,Salt,2024-08-02,Cotton T-Shirt,Clothing,18.0,18.0,2024-09
+548,222,28,1,66,2024-09-26,completed,Ahlam Bataineh,ahlam.bataineh@email.com,Salt,2024-08-02,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2024-09
+549,223,1,2,1,2024-10-01,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Wireless Bluetooth Earbuds,Electronics,45.0,90.0,2024-10
+550,223,16,1,1,2024-10-01,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Introduction to Algorithms,Books,85.0,85.0,2024-10
+551,223,25,1,1,2024-10-01,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Sports Water Bottle,Sports,14.0,14.0,2024-10
+552,224,3,1,4,2024-10-02,shipped,Layla Abdallah,layla.abdallah@email.com,Amman,2023-02-10,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-10
+553,224,21,1,4,2024-10-02,shipped,Layla Abdallah,layla.abdallah@email.com,Amman,2023-02-10,Yoga Mat,Sports,28.0,28.0,2024-10
+554,225,9,1,7,2024-10-03,completed,Yousef Haddad,yousef.haddad@email.com,Salt,2023-03-12,Wool Scarf,Clothing,25.0,25.0,2024-10
+555,225,14,1,7,2024-10-03,completed,Yousef Haddad,yousef.haddad@email.com,Salt,2023-03-12,Kitchen Knife Set,Home & Garden,65.0,65.0,2024-10
+556,225,29,2,7,2024-10-03,completed,Yousef Haddad,yousef.haddad@email.com,Salt,2023-03-12,Za'atar Spice Mix 250g,Food & Beverage,9.5,19.0,2024-10
+557,226,7,1,10,2024-10-04,completed,Hana Suleiman,hana.suleiman@email.com,Irbid,2023-04-10,Denim Jeans,Clothing,52.0,52.0,2024-10
+558,226,19,1,10,2024-10-04,completed,Hana Suleiman,hana.suleiman@email.com,Irbid,2023-04-10,The Pragmatic Programmer,Books,48.0,48.0,2024-10
+562,228,2,1,16,2024-10-06,completed,Mona Batayneh,mona.batayneh@email.com,Irbid,2023-06-01,USB-C Charging Cable,Electronics,8.5,8.5,2024-10
+563,228,17,1,16,2024-10-06,completed,Mona Batayneh,mona.batayneh@email.com,Irbid,2023-06-01,Python Data Science Handbook,Books,55.0,55.0,2024-10
+564,229,5,2,19,2024-10-07,processing,Ibrahim Jaradat,ibrahim.jaradat@email.com,Madaba,2023-06-25,Webcam HD 1080p,Electronics,55.0,110.0,2024-10
+565,229,22,1,19,2024-10-07,processing,Ibrahim Jaradat,ibrahim.jaradat@email.com,Madaba,2023-06-25,Resistance Band Set,Sports,19.0,19.0,2024-10
+566,229,11,1,19,2024-10-07,processing,Ibrahim Jaradat,ibrahim.jaradat@email.com,Madaba,2023-06-25,Ceramic Plant Pot,Home & Garden,15.0,15.0,2024-10
+567,230,8,1,22,2024-10-08,completed,Yasmin Al-Sharif,yasmin.sharif@email.com,Amman,2023-07-20,Running Shoes,Clothing,78.0,78.0,2024-10
+568,230,24,1,22,2024-10-08,completed,Yasmin Al-Sharif,yasmin.sharif@email.com,Amman,2023-07-20,Dumbbell Pair 5kg,Sports,35.0,35.0,2024-10
+569,231,10,1,25,2024-10-09,completed,Nidal Fraihat,nidal.fraihat@email.com,Aqaba,2023-08-14,Leather Belt,Clothing,30.0,30.0,2024-10
+570,231,15,1,25,2024-10-09,completed,Nidal Fraihat,nidal.fraihat@email.com,Aqaba,2023-08-14,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2024-10
+571,231,27,2,25,2024-10-09,completed,Nidal Fraihat,nidal.fraihat@email.com,Aqaba,2023-08-14,Jordanian Olive Oil 1L,Food & Beverage,24.0,48.0,2024-10
+572,232,6,1,28,2024-10-10,shipped,Jumana Tarawneh,jumana.tarawneh@email.com,Madaba,2023-09-10,Cotton T-Shirt,Clothing,18.0,18.0,2024-10
+573,232,13,1,28,2024-10-10,shipped,Jumana Tarawneh,jumana.tarawneh@email.com,Madaba,2023-09-10,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2024-10
+574,233,1,1,31,2024-10-11,completed,Ayman Daradkeh,ayman.daradkeh@email.com,,2023-10-03,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2024-10
+575,233,20,2,31,2024-10-11,completed,Ayman Daradkeh,ayman.daradkeh@email.com,,2023-10-03,Clean Code,Books,42.0,84.0,2024-10
+576,233,26,1,31,2024-10-11,completed,Ayman Daradkeh,ayman.daradkeh@email.com,,2023-10-03,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2024-10
+577,234,3,1,33,2024-10-12,completed,Mahmoud Al-Azza,mahmoud.azza@email.com,Amman,2023-10-20,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-10
+578,234,23,1,33,2024-10-12,completed,Mahmoud Al-Azza,mahmoud.azza@email.com,Amman,2023-10-20,Jump Rope,Sports,12.0,12.0,2024-10
+582,236,7,2,39,2024-10-14,completed,Tamer Zu'bi,tamer.zubi@email.com,Amman,2023-12-10,Denim Jeans,Clothing,52.0,104.0,2024-10
+583,236,16,1,39,2024-10-14,completed,Tamer Zu'bi,tamer.zubi@email.com,Amman,2023-12-10,Introduction to Algorithms,Books,85.0,85.0,2024-10
+584,237,4,1,42,2024-10-15,completed,Rula Shobaki,rula.shobaki@email.com,Amman,2024-01-14,Mechanical Keyboard,Electronics,89.0,89.0,2024-10
+585,237,21,1,42,2024-10-15,completed,Rula Shobaki,rula.shobaki@email.com,Amman,2024-01-14,Yoga Mat,Sports,28.0,28.0,2024-10
+586,237,25,2,42,2024-10-15,completed,Rula Shobaki,rula.shobaki@email.com,Amman,2024-01-14,Sports Water Bottle,Sports,14.0,28.0,2024-10
+587,238,2,1,44,2024-10-16,processing,Maysoon Al-Qadi,maysoon.qadi@email.com,Aqaba,2024-02-01,USB-C Charging Cable,Electronics,8.5,8.5,2024-10
+588,238,29,1,44,2024-10-16,processing,Maysoon Al-Qadi,maysoon.qadi@email.com,Aqaba,2024-02-01,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2024-10
+589,239,5,1,47,2024-10-17,completed,Adnan Rousan,adnan.rousan@email.com,Irbid,2024-03-01,Webcam HD 1080p,Electronics,55.0,55.0,2024-10
+590,239,14,1,47,2024-10-17,completed,Adnan Rousan,adnan.rousan@email.com,Irbid,2024-03-01,Kitchen Knife Set,Home & Garden,65.0,65.0,2024-10
+591,239,19,1,47,2024-10-17,completed,Adnan Rousan,adnan.rousan@email.com,Irbid,2024-03-01,The Pragmatic Programmer,Books,48.0,48.0,2024-10
+592,240,8,1,49,2024-10-18,shipped,Firas Dmour,firas.dmour@email.com,,2024-03-18,Running Shoes,Clothing,78.0,78.0,2024-10
+593,240,30,2,49,2024-10-18,shipped,Firas Dmour,firas.dmour@email.com,,2024-03-18,Mansaf Spice Kit,Food & Beverage,15.0,30.0,2024-10
+594,241,10,1,51,2024-10-19,completed,Suhail Qtaishat,suhail.qtaishat@email.com,Zarqa,2024-04-02,Leather Belt,Clothing,30.0,30.0,2024-10
+595,241,12,1,51,2024-10-19,completed,Suhail Qtaishat,suhail.qtaishat@email.com,Zarqa,2024-04-02,LED Desk Lamp,Home & Garden,42.0,42.0,2024-10
+596,241,22,1,51,2024-10-19,completed,Suhail Qtaishat,suhail.qtaishat@email.com,Zarqa,2024-04-02,Resistance Band Set,Sports,19.0,19.0,2024-10
+597,242,6,2,53,2024-10-20,completed,Hazem Maayta,hazem.maayta@email.com,Irbid,2024-04-18,Cotton T-Shirt,Clothing,18.0,36.0,2024-10
+598,242,17,1,53,2024-10-20,completed,Hazem Maayta,hazem.maayta@email.com,Irbid,2024-04-18,Python Data Science Handbook,Books,55.0,55.0,2024-10
+602,244,3,1,59,2024-10-22,completed,Kamal Sarhan,kamal.sarhan@email.com,Amman,2024-06-05,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-10
+603,244,27,1,59,2024-10-22,completed,Kamal Sarhan,kamal.sarhan@email.com,Amman,2024-06-05,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2024-10
+604,245,9,1,61,2024-10-23,completed,Nasr Rabadi,nasr.rabadi@email.com,Irbid,2024-06-22,Wool Scarf,Clothing,25.0,25.0,2024-10
+605,245,15,2,61,2024-10-23,completed,Nasr Rabadi,nasr.rabadi@email.com,Irbid,2024-06-22,Cotton Bed Sheet Set,Home & Garden,48.0,96.0,2024-10
+606,245,20,1,61,2024-10-23,completed,Nasr Rabadi,nasr.rabadi@email.com,Irbid,2024-06-22,Clean Code,Books,42.0,42.0,2024-10
+607,246,7,1,63,2024-10-24,processing,Jalal Theibat,jalal.theibat@email.com,,2024-07-10,Denim Jeans,Clothing,52.0,52.0,2024-10
+608,246,26,1,63,2024-10-24,processing,Jalal Theibat,jalal.theibat@email.com,,2024-07-10,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2024-10
+609,247,4,1,65,2024-10-25,completed,Nayef Zu'mot,nayef.zumot@email.com,Amman,2024-07-25,Mechanical Keyboard,Electronics,89.0,89.0,2024-10
+610,247,13,1,65,2024-10-25,completed,Nayef Zu'mot,nayef.zumot@email.com,Amman,2024-07-25,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2024-10
+611,247,28,1,65,2024-10-25,completed,Nayef Zu'mot,nayef.zumot@email.com,Amman,2024-07-25,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2024-10
+612,248,2,2,67,2024-10-26,completed,Ragheb Al-Dabbas,ragheb.dabbas@email.com,Madaba,2024-08-10,USB-C Charging Cable,Electronics,8.5,17.0,2024-10
+613,248,18,1,67,2024-10-26,completed,Ragheb Al-Dabbas,ragheb.dabbas@email.com,Madaba,2024-08-10,Designing Data-Intensive Apps,Books,62.0,62.0,2024-10
+614,249,5,1,3,2024-11-01,completed,Omar Khalifeh,omar.khalifeh@email.com,Zarqa,2023-02-03,Webcam HD 1080p,Electronics,55.0,55.0,2024-11
+615,249,23,1,3,2024-11-01,completed,Omar Khalifeh,omar.khalifeh@email.com,Zarqa,2023-02-03,Jump Rope,Sports,12.0,12.0,2024-11
+616,249,29,2,3,2024-11-01,completed,Omar Khalifeh,omar.khalifeh@email.com,Zarqa,2023-02-03,Za'atar Spice Mix 250g,Food & Beverage,9.5,19.0,2024-11
+617,250,8,1,6,2024-11-02,shipped,Rania Al-Khatib,rania.khatib@email.com,Aqaba,2023-03-01,Running Shoes,Clothing,78.0,78.0,2024-11
+618,250,16,1,6,2024-11-02,shipped,Rania Al-Khatib,rania.khatib@email.com,Aqaba,2023-03-01,Introduction to Algorithms,Books,85.0,85.0,2024-11
+619,251,10,2,8,2024-11-03,completed,Noor Al-Jabari,noor.jabari@email.com,Madaba,2023-03-20,Leather Belt,Clothing,30.0,60.0,2024-11
+620,251,21,1,8,2024-11-03,completed,Noor Al-Jabari,noor.jabari@email.com,Madaba,2023-03-20,Yoga Mat,Sports,28.0,28.0,2024-11
+621,251,25,1,8,2024-11-03,completed,Noor Al-Jabari,noor.jabari@email.com,Madaba,2023-03-20,Sports Water Bottle,Sports,14.0,14.0,2024-11
+622,252,6,1,11,2024-11-04,completed,Sami Al-Rawashdeh,sami.rawashdeh@email.com,Zarqa,2023-04-18,Cotton T-Shirt,Clothing,18.0,18.0,2024-11
+623,252,14,1,11,2024-11-04,completed,Sami Al-Rawashdeh,sami.rawashdeh@email.com,Zarqa,2023-04-18,Kitchen Knife Set,Home & Garden,65.0,65.0,2024-11
+627,254,3,1,17,2024-11-06,completed,Waleed Shraideh,waleed.shraideh@email.com,Salt,2023-06-10,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-11
+628,254,12,1,17,2024-11-06,completed,Waleed Shraideh,waleed.shraideh@email.com,Salt,2023-06-10,LED Desk Lamp,Home & Garden,42.0,42.0,2024-11
+629,255,9,1,20,2024-11-07,processing,Samar Ababneh,samar.ababneh@email.com,Amman,2023-07-03,Wool Scarf,Clothing,25.0,25.0,2024-11
+630,255,17,2,20,2024-11-07,processing,Samar Ababneh,samar.ababneh@email.com,Amman,2023-07-03,Python Data Science Handbook,Books,55.0,110.0,2024-11
+631,255,22,1,20,2024-11-07,processing,Samar Ababneh,samar.ababneh@email.com,Amman,2023-07-03,Resistance Band Set,Sports,19.0,19.0,2024-11
+632,256,7,1,23,2024-11-08,completed,Basil Malkawi,basil.malkawi@email.com,Irbid,2023-07-28,Denim Jeans,Clothing,52.0,52.0,2024-11
+633,256,24,1,23,2024-11-08,completed,Basil Malkawi,basil.malkawi@email.com,Irbid,2023-07-28,Dumbbell Pair 5kg,Sports,35.0,35.0,2024-11
+634,257,4,1,26,2024-11-09,completed,Asma Qudah,asma.qudah@email.com,Amman,2023-08-22,Mechanical Keyboard,Electronics,89.0,89.0,2024-11
+635,257,11,1,26,2024-11-09,completed,Asma Qudah,asma.qudah@email.com,Amman,2023-08-22,Ceramic Plant Pot,Home & Garden,15.0,15.0,2024-11
+636,257,27,1,26,2024-11-09,completed,Asma Qudah,asma.qudah@email.com,Amman,2023-08-22,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2024-11
+637,258,2,2,29,2024-11-10,shipped,Rashid Al-Ajlouni,rashid.ajlouni@email.com,Amman,2023-09-18,USB-C Charging Cable,Electronics,8.5,17.0,2024-11
+638,258,20,1,29,2024-11-10,shipped,Rashid Al-Ajlouni,rashid.ajlouni@email.com,Amman,2023-09-18,Clean Code,Books,42.0,42.0,2024-11
+639,259,5,1,32,2024-11-11,completed,Ghada Nsour,ghada.nsour@email.com,Irbid,2023-10-12,Webcam HD 1080p,Electronics,55.0,55.0,2024-11
+640,259,15,1,32,2024-11-11,completed,Ghada Nsour,ghada.nsour@email.com,Irbid,2023-10-12,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2024-11
+641,259,26,2,32,2024-11-11,completed,Ghada Nsour,ghada.nsour@email.com,Irbid,2023-10-12,Arabic Coffee Blend 500g,Food & Beverage,18.0,36.0,2024-11
+642,260,8,1,34,2024-11-12,completed,Suha Masarweh,suha.masarweh@email.com,Aqaba,2023-10-28,Running Shoes,Clothing,78.0,78.0,2024-11
+643,260,28,1,34,2024-11-12,completed,Suha Masarweh,suha.masarweh@email.com,Aqaba,2023-10-28,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2024-11
+647,262,6,1,40,2024-11-14,completed,Huda Al-Karaki,huda.karaki@email.com,Irbid,2023-12-18,Cotton T-Shirt,Clothing,18.0,18.0,2024-11
+648,262,18,2,40,2024-11-14,completed,Huda Al-Karaki,huda.karaki@email.com,Irbid,2023-12-18,Designing Data-Intensive Apps,Books,62.0,124.0,2024-11
+649,263,1,1,43,2024-11-15,completed,Bilal Faouri,bilal.faouri@email.com,,2024-01-22,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2024-11
+650,263,16,1,43,2024-11-15,completed,Bilal Faouri,bilal.faouri@email.com,,2024-01-22,Introduction to Algorithms,Books,85.0,85.0,2024-11
+651,263,29,1,43,2024-11-15,completed,Bilal Faouri,bilal.faouri@email.com,,2024-01-22,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2024-11
+652,264,3,1,45,2024-11-16,processing,Wael Bani-Hani,wael.banihani@email.com,Salt,2024-02-10,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-11
+653,264,21,1,45,2024-11-16,processing,Wael Bani-Hani,wael.banihani@email.com,Salt,2024-02-10,Yoga Mat,Sports,28.0,28.0,2024-11
+654,265,9,2,48,2024-11-17,completed,Lubna Al-Hawari,lubna.hawari@email.com,Madaba,2024-03-10,Wool Scarf,Clothing,25.0,50.0,2024-11
+655,265,14,1,48,2024-11-17,completed,Lubna Al-Hawari,lubna.hawari@email.com,Madaba,2024-03-10,Kitchen Knife Set,Home & Garden,65.0,65.0,2024-11
+656,265,25,1,48,2024-11-17,completed,Lubna Al-Hawari,lubna.hawari@email.com,Madaba,2024-03-10,Sports Water Bottle,Sports,14.0,14.0,2024-11
+657,266,7,1,50,2024-11-18,shipped,Eman Shdeifat,eman.shdeifat@email.com,Amman,2024-03-25,Denim Jeans,Clothing,52.0,52.0,2024-11
+658,266,30,1,50,2024-11-18,shipped,Eman Shdeifat,eman.shdeifat@email.com,Amman,2024-03-25,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2024-11
+659,267,4,1,52,2024-11-19,completed,Dalal Abu-Rumman,dalal.aburumman@email.com,Amman,2024-04-10,Mechanical Keyboard,Electronics,89.0,89.0,2024-11
+660,267,19,1,52,2024-11-19,completed,Dalal Abu-Rumman,dalal.aburumman@email.com,Amman,2024-04-10,The Pragmatic Programmer,Books,48.0,48.0,2024-11
+661,267,12,2,52,2024-11-19,completed,Dalal Abu-Rumman,dalal.aburumman@email.com,Amman,2024-04-10,LED Desk Lamp,Home & Garden,42.0,84.0,2024-11
+662,268,2,1,55,2024-11-20,completed,Amjad Halasa,amjad.halasa@email.com,Amman,2024-05-03,USB-C Charging Cable,Electronics,8.5,8.5,2024-11
+663,268,22,1,55,2024-11-20,completed,Amjad Halasa,amjad.halasa@email.com,Amman,2024-05-03,Resistance Band Set,Sports,19.0,19.0,2024-11
+667,270,8,1,60,2024-11-22,completed,Tahani Toubasi,tahani.toubasi@email.com,Zarqa,2024-06-14,Running Shoes,Clothing,78.0,78.0,2024-11
+668,270,20,1,60,2024-11-22,completed,Tahani Toubasi,tahani.toubasi@email.com,Zarqa,2024-06-14,Clean Code,Books,42.0,42.0,2024-11
+669,271,10,1,62,2024-11-23,completed,Wafa Al-Harahsheh,wafa.harahsheh@email.com,Amman,2024-07-01,Leather Belt,Clothing,30.0,30.0,2024-11
+670,271,15,1,62,2024-11-23,completed,Wafa Al-Harahsheh,wafa.harahsheh@email.com,Amman,2024-07-01,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2024-11
+671,271,24,1,62,2024-11-23,completed,Wafa Al-Harahsheh,wafa.harahsheh@email.com,Amman,2024-07-01,Dumbbell Pair 5kg,Sports,35.0,35.0,2024-11
+672,272,6,2,64,2024-11-24,processing,Kholoud Bani-Ata,kholoud.baniata@email.com,Aqaba,2024-07-18,Cotton T-Shirt,Clothing,18.0,36.0,2024-11
+673,272,11,1,64,2024-11-24,processing,Kholoud Bani-Ata,kholoud.baniata@email.com,Aqaba,2024-07-18,Ceramic Plant Pot,Home & Garden,15.0,15.0,2024-11
+674,273,1,1,66,2024-11-25,completed,Ahlam Bataineh,ahlam.bataineh@email.com,Salt,2024-08-02,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2024-11
+675,273,26,1,66,2024-11-25,completed,Ahlam Bataineh,ahlam.bataineh@email.com,Salt,2024-08-02,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2024-11
+676,273,28,2,66,2024-11-25,completed,Ahlam Bataineh,ahlam.bataineh@email.com,Salt,2024-08-02,Medjool Dates 1kg,Food & Beverage,32.0,64.0,2024-11
+678,274,18,1,68,2024-11-26,completed,Fidaa Obaidat,fidaa.obaidat@email.com,Amman,2024-08-18,Designing Data-Intensive Apps,Books,62.0,62.0,2024-11
+679,275,9,1,2,2024-12-01,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,Wool Scarf,Clothing,25.0,25.0,2024-12
+680,275,13,1,2,2024-12-01,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2024-12
+681,275,23,1,2,2024-12-01,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,Jump Rope,Sports,12.0,12.0,2024-12
+682,276,7,1,5,2024-12-02,shipped,Khaled Nasser,khaled.nasser@email.com,,2023-02-18,Denim Jeans,Clothing,52.0,52.0,2024-12
+683,276,16,2,5,2024-12-02,shipped,Khaled Nasser,khaled.nasser@email.com,,2023-02-18,Introduction to Algorithms,Books,85.0,170.0,2024-12
+684,277,4,1,9,2024-12-03,completed,Tariq Obeidat,tariq.obeidat@email.com,Amman,2023-04-02,Mechanical Keyboard,Electronics,89.0,89.0,2024-12
+685,277,21,1,9,2024-12-03,completed,Tariq Obeidat,tariq.obeidat@email.com,Amman,2023-04-02,Yoga Mat,Sports,28.0,28.0,2024-12
+686,277,29,1,9,2024-12-03,completed,Tariq Obeidat,tariq.obeidat@email.com,Amman,2023-04-02,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2024-12
+687,278,2,1,12,2024-12-04,completed,Dina Qasem,dina.qasem@email.com,,2023-04-25,USB-C Charging Cable,Electronics,8.5,8.5,2024-12
+688,278,25,1,12,2024-12-04,completed,Dina Qasem,dina.qasem@email.com,,2023-04-25,Sports Water Bottle,Sports,14.0,14.0,2024-12
+692,280,8,1,18,2024-12-06,completed,Lina Al-Omari,lina.omari@email.com,,2023-06-18,Running Shoes,Clothing,78.0,78.0,2024-12
+693,280,19,1,18,2024-12-06,completed,Lina Al-Omari,lina.omari@email.com,,2023-06-18,The Pragmatic Programmer,Books,48.0,48.0,2024-12
+694,281,10,1,21,2024-12-07,processing,Hassan Smadi,hassan.smadi@email.com,Zarqa,2023-07-12,Leather Belt,Clothing,30.0,30.0,2024-12
+695,281,12,1,21,2024-12-07,processing,Hassan Smadi,hassan.smadi@email.com,Zarqa,2023-07-12,LED Desk Lamp,Home & Garden,42.0,42.0,2024-12
+696,281,27,2,21,2024-12-07,processing,Hassan Smadi,hassan.smadi@email.com,Zarqa,2023-07-12,Jordanian Olive Oil 1L,Food & Beverage,24.0,48.0,2024-12
+697,282,6,1,24,2024-12-08,completed,Reem Gharaibeh,reem.gharaibeh@email.com,,2023-08-05,Cotton T-Shirt,Clothing,18.0,18.0,2024-12
+698,282,22,1,24,2024-12-08,completed,Reem Gharaibeh,reem.gharaibeh@email.com,,2023-08-05,Resistance Band Set,Sports,19.0,19.0,2024-12
+699,283,1,1,27,2024-12-09,completed,Zaid Al-Momani,zaid.momani@email.com,Salt,2023-09-01,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2024-12
+700,283,17,2,27,2024-12-09,completed,Zaid Al-Momani,zaid.momani@email.com,Salt,2023-09-01,Python Data Science Handbook,Books,55.0,110.0,2024-12
+701,283,20,1,27,2024-12-09,completed,Zaid Al-Momani,zaid.momani@email.com,Salt,2023-09-01,Clean Code,Books,42.0,42.0,2024-12
+702,284,3,1,30,2024-12-10,shipped,Nisreen Bakri,nisreen.bakri@email.com,Zarqa,2023-09-25,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-12
+703,284,24,1,30,2024-12-10,shipped,Nisreen Bakri,nisreen.bakri@email.com,Zarqa,2023-09-25,Dumbbell Pair 5kg,Sports,35.0,35.0,2024-12
+704,285,9,1,33,2024-12-11,completed,Mahmoud Al-Azza,mahmoud.azza@email.com,Amman,2023-10-20,Wool Scarf,Clothing,25.0,25.0,2024-12
+705,285,15,1,33,2024-12-11,completed,Mahmoud Al-Azza,mahmoud.azza@email.com,Amman,2023-10-20,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2024-12
+706,285,28,1,33,2024-12-11,completed,Mahmoud Al-Azza,mahmoud.azza@email.com,Amman,2023-10-20,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2024-12
+707,286,7,2,36,2024-12-12,completed,Abeer Al-Tamimi,abeer.tamimi@email.com,Amman,2023-11-14,Denim Jeans,Clothing,52.0,104.0,2024-12
+708,286,11,1,36,2024-12-12,completed,Abeer Al-Tamimi,abeer.tamimi@email.com,Amman,2023-11-14,Ceramic Plant Pot,Home & Garden,15.0,15.0,2024-12
+712,288,2,1,41,2024-12-14,completed,Osama Louzi,osama.louzi@email.com,Zarqa,2024-01-05,USB-C Charging Cable,Electronics,8.5,8.5,2024-12
+713,288,18,1,41,2024-12-14,completed,Osama Louzi,osama.louzi@email.com,Zarqa,2024-01-05,Designing Data-Intensive Apps,Books,62.0,62.0,2024-12
+714,289,5,1,44,2024-12-15,completed,Maysoon Al-Qadi,maysoon.qadi@email.com,Aqaba,2024-02-01,Webcam HD 1080p,Electronics,55.0,55.0,2024-12
+715,289,13,1,44,2024-12-15,completed,Maysoon Al-Qadi,maysoon.qadi@email.com,Aqaba,2024-02-01,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2024-12
+716,289,25,1,44,2024-12-15,completed,Maysoon Al-Qadi,maysoon.qadi@email.com,Aqaba,2024-02-01,Sports Water Bottle,Sports,14.0,14.0,2024-12
+717,290,8,1,46,2024-12-16,processing,Shireen Khasawneh,shireen.khasawneh@email.com,Amman,2024-02-18,Running Shoes,Clothing,78.0,78.0,2024-12
+718,290,29,2,46,2024-12-16,processing,Shireen Khasawneh,shireen.khasawneh@email.com,Amman,2024-02-18,Za'atar Spice Mix 250g,Food & Beverage,9.5,19.0,2024-12
+719,291,10,1,49,2024-12-17,completed,Firas Dmour,firas.dmour@email.com,,2024-03-18,Leather Belt,Clothing,30.0,30.0,2024-12
+720,291,16,1,49,2024-12-17,completed,Firas Dmour,firas.dmour@email.com,,2024-03-18,Introduction to Algorithms,Books,85.0,85.0,2024-12
+721,291,21,1,49,2024-12-17,completed,Firas Dmour,firas.dmour@email.com,,2024-03-18,Yoga Mat,Sports,28.0,28.0,2024-12
+722,292,6,1,51,2024-12-18,shipped,Suhail Qtaishat,suhail.qtaishat@email.com,Zarqa,2024-04-02,Cotton T-Shirt,Clothing,18.0,18.0,2024-12
+723,292,30,1,51,2024-12-18,shipped,Suhail Qtaishat,suhail.qtaishat@email.com,Zarqa,2024-04-02,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2024-12
+724,293,1,2,54,2024-12-19,completed,Najwa Al-Bdour,najwa.bdour@email.com,Aqaba,2024-04-25,Wireless Bluetooth Earbuds,Electronics,45.0,90.0,2024-12
+725,293,14,1,54,2024-12-19,completed,Najwa Al-Bdour,najwa.bdour@email.com,Aqaba,2024-04-25,Kitchen Knife Set,Home & Garden,65.0,65.0,2024-12
+726,293,19,1,54,2024-12-19,completed,Najwa Al-Bdour,najwa.bdour@email.com,Aqaba,2024-04-25,The Pragmatic Programmer,Books,48.0,48.0,2024-12
+727,294,3,1,56,2024-12-20,completed,Siham Majdalawi,siham.majdalawi@email.com,,2024-05-12,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2024-12
+728,294,27,1,56,2024-12-20,completed,Siham Majdalawi,siham.majdalawi@email.com,,2024-05-12,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2024-12
+732,296,7,1,61,2024-12-22,completed,Nasr Rabadi,nasr.rabadi@email.com,Irbid,2024-06-22,Denim Jeans,Clothing,52.0,52.0,2024-12
+733,296,20,1,61,2024-12-22,completed,Nasr Rabadi,nasr.rabadi@email.com,Irbid,2024-06-22,Clean Code,Books,42.0,42.0,2024-12
+734,297,4,1,63,2024-12-23,completed,Jalal Theibat,jalal.theibat@email.com,,2024-07-10,Mechanical Keyboard,Electronics,89.0,89.0,2024-12
+735,297,17,1,63,2024-12-23,completed,Jalal Theibat,jalal.theibat@email.com,,2024-07-10,Python Data Science Handbook,Books,55.0,55.0,2024-12
+736,297,24,2,63,2024-12-23,completed,Jalal Theibat,jalal.theibat@email.com,,2024-07-10,Dumbbell Pair 5kg,Sports,35.0,70.0,2024-12
+737,298,2,1,65,2024-12-24,processing,Nayef Zu'mot,nayef.zumot@email.com,Amman,2024-07-25,USB-C Charging Cable,Electronics,8.5,8.5,2024-12
+738,298,25,1,65,2024-12-24,processing,Nayef Zu'mot,nayef.zumot@email.com,Amman,2024-07-25,Sports Water Bottle,Sports,14.0,14.0,2024-12
+739,299,5,1,67,2024-12-25,completed,Ragheb Al-Dabbas,ragheb.dabbas@email.com,Madaba,2024-08-10,Webcam HD 1080p,Electronics,55.0,55.0,2024-12
+740,299,11,1,67,2024-12-25,completed,Ragheb Al-Dabbas,ragheb.dabbas@email.com,Madaba,2024-08-10,Ceramic Plant Pot,Home & Garden,15.0,15.0,2024-12
+741,299,28,1,67,2024-12-25,completed,Ragheb Al-Dabbas,ragheb.dabbas@email.com,Madaba,2024-08-10,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2024-12
+742,300,8,2,69,2024-12-26,completed,Munther Bsoul,munther.bsoul@email.com,,2024-08-25,Running Shoes,Clothing,78.0,156.0,2024-12
+743,300,15,1,69,2024-12-26,completed,Munther Bsoul,munther.bsoul@email.com,,2024-08-25,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2024-12
+744,301,10,1,1,2025-01-02,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Leather Belt,Clothing,30.0,30.0,2025-01
+745,301,26,1,1,2025-01-02,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2025-01
+746,301,30,2,1,2025-01-02,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Mansaf Spice Kit,Food & Beverage,15.0,30.0,2025-01
+747,302,6,1,4,2025-01-03,shipped,Layla Abdallah,layla.abdallah@email.com,Amman,2023-02-10,Cotton T-Shirt,Clothing,18.0,18.0,2025-01
+748,302,13,1,4,2025-01-03,shipped,Layla Abdallah,layla.abdallah@email.com,Amman,2023-02-10,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2025-01
+749,303,1,1,7,2025-01-04,completed,Yousef Haddad,yousef.haddad@email.com,Salt,2023-03-12,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2025-01
+750,303,18,2,7,2025-01-04,completed,Yousef Haddad,yousef.haddad@email.com,Salt,2023-03-12,Designing Data-Intensive Apps,Books,62.0,124.0,2025-01
+751,303,23,1,7,2025-01-04,completed,Yousef Haddad,yousef.haddad@email.com,Salt,2023-03-12,Jump Rope,Sports,12.0,12.0,2025-01
+752,304,3,1,10,2025-01-05,completed,Hana Suleiman,hana.suleiman@email.com,Irbid,2023-04-10,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2025-01
+753,304,16,1,10,2025-01-05,completed,Hana Suleiman,hana.suleiman@email.com,Irbid,2023-04-10,Introduction to Algorithms,Books,85.0,85.0,2025-01
+757,306,7,2,16,2025-01-07,completed,Mona Batayneh,mona.batayneh@email.com,Irbid,2023-06-01,Denim Jeans,Clothing,52.0,104.0,2025-01
+758,306,14,1,16,2025-01-07,completed,Mona Batayneh,mona.batayneh@email.com,Irbid,2023-06-01,Kitchen Knife Set,Home & Garden,65.0,65.0,2025-01
+759,307,4,1,19,2025-01-08,processing,Ibrahim Jaradat,ibrahim.jaradat@email.com,Madaba,2023-06-25,Mechanical Keyboard,Electronics,89.0,89.0,2025-01
+760,307,19,1,19,2025-01-08,processing,Ibrahim Jaradat,ibrahim.jaradat@email.com,Madaba,2023-06-25,The Pragmatic Programmer,Books,48.0,48.0,2025-01
+761,307,25,2,19,2025-01-08,processing,Ibrahim Jaradat,ibrahim.jaradat@email.com,Madaba,2023-06-25,Sports Water Bottle,Sports,14.0,28.0,2025-01
+762,308,2,1,22,2025-01-09,completed,Yasmin Al-Sharif,yasmin.sharif@email.com,Amman,2023-07-20,USB-C Charging Cable,Electronics,8.5,8.5,2025-01
+763,308,12,1,22,2025-01-09,completed,Yasmin Al-Sharif,yasmin.sharif@email.com,Amman,2023-07-20,LED Desk Lamp,Home & Garden,42.0,42.0,2025-01
+764,309,5,1,25,2025-01-10,completed,Nidal Fraihat,nidal.fraihat@email.com,Aqaba,2023-08-14,Webcam HD 1080p,Electronics,55.0,55.0,2025-01
+765,309,22,1,25,2025-01-10,completed,Nidal Fraihat,nidal.fraihat@email.com,Aqaba,2023-08-14,Resistance Band Set,Sports,19.0,19.0,2025-01
+766,309,27,1,25,2025-01-10,completed,Nidal Fraihat,nidal.fraihat@email.com,Aqaba,2023-08-14,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2025-01
+767,310,8,1,28,2025-01-11,shipped,Jumana Tarawneh,jumana.tarawneh@email.com,Madaba,2023-09-10,Running Shoes,Clothing,78.0,78.0,2025-01
+768,310,20,2,28,2025-01-11,shipped,Jumana Tarawneh,jumana.tarawneh@email.com,Madaba,2023-09-10,Clean Code,Books,42.0,84.0,2025-01
+769,311,10,1,31,2025-01-12,completed,Ayman Daradkeh,ayman.daradkeh@email.com,,2023-10-03,Leather Belt,Clothing,30.0,30.0,2025-01
+770,311,17,1,31,2025-01-12,completed,Ayman Daradkeh,ayman.daradkeh@email.com,,2023-10-03,Python Data Science Handbook,Books,55.0,55.0,2025-01
+771,311,24,1,31,2025-01-12,completed,Ayman Daradkeh,ayman.daradkeh@email.com,,2023-10-03,Dumbbell Pair 5kg,Sports,35.0,35.0,2025-01
+772,312,6,1,34,2025-01-13,completed,Suha Masarweh,suha.masarweh@email.com,Aqaba,2023-10-28,Cotton T-Shirt,Clothing,18.0,18.0,2025-01
+773,312,28,1,34,2025-01-13,completed,Suha Masarweh,suha.masarweh@email.com,Aqaba,2023-10-28,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2025-01
+777,314,3,1,39,2025-01-15,completed,Tamer Zu'bi,tamer.zubi@email.com,Amman,2023-12-10,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2025-01
+778,314,15,1,39,2025-01-15,completed,Tamer Zu'bi,tamer.zubi@email.com,Amman,2023-12-10,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2025-01
+779,315,9,1,42,2025-01-16,completed,Rula Shobaki,rula.shobaki@email.com,Amman,2024-01-14,Wool Scarf,Clothing,25.0,25.0,2025-01
+780,315,23,2,42,2025-01-16,completed,Rula Shobaki,rula.shobaki@email.com,Amman,2024-01-14,Jump Rope,Sports,12.0,24.0,2025-01
+781,315,26,1,42,2025-01-16,completed,Rula Shobaki,rula.shobaki@email.com,Amman,2024-01-14,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2025-01
+782,316,7,1,45,2025-01-17,processing,Wael Bani-Hani,wael.banihani@email.com,Salt,2024-02-10,Denim Jeans,Clothing,52.0,52.0,2025-01
+783,316,18,1,45,2025-01-17,processing,Wael Bani-Hani,wael.banihani@email.com,Salt,2024-02-10,Designing Data-Intensive Apps,Books,62.0,62.0,2025-01
+784,317,4,1,47,2025-01-18,completed,Adnan Rousan,adnan.rousan@email.com,Irbid,2024-03-01,Mechanical Keyboard,Electronics,89.0,89.0,2025-01
+785,317,13,1,47,2025-01-18,completed,Adnan Rousan,adnan.rousan@email.com,Irbid,2024-03-01,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2025-01
+786,317,21,1,47,2025-01-18,completed,Adnan Rousan,adnan.rousan@email.com,Irbid,2024-03-01,Yoga Mat,Sports,28.0,28.0,2025-01
+787,318,2,2,50,2025-01-19,shipped,Eman Shdeifat,eman.shdeifat@email.com,Amman,2024-03-25,USB-C Charging Cable,Electronics,8.5,17.0,2025-01
+788,318,29,1,50,2025-01-19,shipped,Eman Shdeifat,eman.shdeifat@email.com,Amman,2024-03-25,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2025-01
+789,319,5,1,53,2025-01-20,completed,Hazem Maayta,hazem.maayta@email.com,Irbid,2024-04-18,Webcam HD 1080p,Electronics,55.0,55.0,2025-01
+790,319,16,1,53,2025-01-20,completed,Hazem Maayta,hazem.maayta@email.com,Irbid,2024-04-18,Introduction to Algorithms,Books,85.0,85.0,2025-01
+791,319,25,2,53,2025-01-20,completed,Hazem Maayta,hazem.maayta@email.com,Irbid,2024-04-18,Sports Water Bottle,Sports,14.0,28.0,2025-01
+792,320,8,1,55,2025-01-21,completed,Amjad Halasa,amjad.halasa@email.com,Amman,2024-05-03,Running Shoes,Clothing,78.0,78.0,2025-01
+793,320,14,1,55,2025-01-21,completed,Amjad Halasa,amjad.halasa@email.com,Amman,2024-05-03,Kitchen Knife Set,Home & Garden,65.0,65.0,2025-01
+798,322,12,1,60,2025-01-23,completed,Tahani Toubasi,tahani.toubasi@email.com,Zarqa,2024-06-14,LED Desk Lamp,Home & Garden,42.0,42.0,2025-01
+799,323,1,1,62,2025-01-24,completed,Wafa Al-Harahsheh,wafa.harahsheh@email.com,Amman,2024-07-01,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2025-01
+800,323,27,2,62,2025-01-24,completed,Wafa Al-Harahsheh,wafa.harahsheh@email.com,Amman,2024-07-01,Jordanian Olive Oil 1L,Food & Beverage,24.0,48.0,2025-01
+801,323,20,1,62,2025-01-24,completed,Wafa Al-Harahsheh,wafa.harahsheh@email.com,Amman,2024-07-01,Clean Code,Books,42.0,42.0,2025-01
+802,324,3,1,64,2025-01-25,processing,Kholoud Bani-Ata,kholoud.baniata@email.com,Aqaba,2024-07-18,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2025-01
+803,324,24,1,64,2025-01-25,processing,Kholoud Bani-Ata,kholoud.baniata@email.com,Aqaba,2024-07-18,Dumbbell Pair 5kg,Sports,35.0,35.0,2025-01
+804,325,9,2,66,2025-01-26,completed,Ahlam Bataineh,ahlam.bataineh@email.com,Salt,2024-08-02,Wool Scarf,Clothing,25.0,50.0,2025-01
+805,325,17,1,66,2025-01-26,completed,Ahlam Bataineh,ahlam.bataineh@email.com,Salt,2024-08-02,Python Data Science Handbook,Books,55.0,55.0,2025-01
+806,325,28,1,66,2025-01-26,completed,Ahlam Bataineh,ahlam.bataineh@email.com,Salt,2024-08-02,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2025-01
+807,326,7,1,70,2025-01-27,completed,Haneen Khreisat,haneen.khreisat@email.com,Irbid,2024-09-02,Denim Jeans,Clothing,52.0,52.0,2025-01
+808,326,30,1,70,2025-01-27,completed,Haneen Khreisat,haneen.khreisat@email.com,Irbid,2024-09-02,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2025-01
+809,327,4,1,3,2025-02-01,completed,Omar Khalifeh,omar.khalifeh@email.com,Zarqa,2023-02-03,Mechanical Keyboard,Electronics,89.0,89.0,2025-02
+810,327,15,1,3,2025-02-01,completed,Omar Khalifeh,omar.khalifeh@email.com,Zarqa,2023-02-03,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2025-02
+811,327,26,1,3,2025-02-01,completed,Omar Khalifeh,omar.khalifeh@email.com,Zarqa,2023-02-03,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2025-02
+812,328,2,1,6,2025-02-02,shipped,Rania Al-Khatib,rania.khatib@email.com,Aqaba,2023-03-01,USB-C Charging Cable,Electronics,8.5,8.5,2025-02
+813,328,11,2,6,2025-02-02,shipped,Rania Al-Khatib,rania.khatib@email.com,Aqaba,2023-03-01,Ceramic Plant Pot,Home & Garden,15.0,30.0,2025-02
+814,329,5,1,8,2025-02-03,completed,Noor Al-Jabari,noor.jabari@email.com,Madaba,2023-03-20,Webcam HD 1080p,Electronics,55.0,55.0,2025-02
+815,329,23,1,8,2025-02-03,completed,Noor Al-Jabari,noor.jabari@email.com,Madaba,2023-03-20,Jump Rope,Sports,12.0,12.0,2025-02
+816,329,18,1,8,2025-02-03,completed,Noor Al-Jabari,noor.jabari@email.com,Madaba,2023-03-20,Designing Data-Intensive Apps,Books,62.0,62.0,2025-02
+817,330,8,1,11,2025-02-04,completed,Sami Al-Rawashdeh,sami.rawashdeh@email.com,Zarqa,2023-04-18,Running Shoes,Clothing,78.0,78.0,2025-02
+818,330,21,1,11,2025-02-04,completed,Sami Al-Rawashdeh,sami.rawashdeh@email.com,Zarqa,2023-04-18,Yoga Mat,Sports,28.0,28.0,2025-02
+822,332,6,1,17,2025-02-06,completed,Waleed Shraideh,waleed.shraideh@email.com,Salt,2023-06-10,Cotton T-Shirt,Clothing,18.0,18.0,2025-02
+823,332,16,1,17,2025-02-06,completed,Waleed Shraideh,waleed.shraideh@email.com,Salt,2023-06-10,Introduction to Algorithms,Books,85.0,85.0,2025-02
+824,333,1,1,20,2025-02-07,processing,Samar Ababneh,samar.ababneh@email.com,Amman,2023-07-03,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2025-02
+825,333,19,1,20,2025-02-07,processing,Samar Ababneh,samar.ababneh@email.com,Amman,2023-07-03,The Pragmatic Programmer,Books,48.0,48.0,2025-02
+826,333,25,2,20,2025-02-07,processing,Samar Ababneh,samar.ababneh@email.com,Amman,2023-07-03,Sports Water Bottle,Sports,14.0,28.0,2025-02
+827,334,3,1,23,2025-02-08,completed,Basil Malkawi,basil.malkawi@email.com,Irbid,2023-07-28,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2025-02
+828,334,22,1,23,2025-02-08,completed,Basil Malkawi,basil.malkawi@email.com,Irbid,2023-07-28,Resistance Band Set,Sports,19.0,19.0,2025-02
+829,335,9,1,26,2025-02-09,completed,Asma Qudah,asma.qudah@email.com,Amman,2023-08-22,Wool Scarf,Clothing,25.0,25.0,2025-02
+830,335,14,2,26,2025-02-09,completed,Asma Qudah,asma.qudah@email.com,Amman,2023-08-22,Kitchen Knife Set,Home & Garden,65.0,130.0,2025-02
+831,335,27,1,26,2025-02-09,completed,Asma Qudah,asma.qudah@email.com,Amman,2023-08-22,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2025-02
+832,336,7,1,29,2025-02-10,shipped,Rashid Al-Ajlouni,rashid.ajlouni@email.com,Amman,2023-09-18,Denim Jeans,Clothing,52.0,52.0,2025-02
+833,336,20,1,29,2025-02-10,shipped,Rashid Al-Ajlouni,rashid.ajlouni@email.com,Amman,2023-09-18,Clean Code,Books,42.0,42.0,2025-02
+834,337,4,1,32,2025-02-11,completed,Ghada Nsour,ghada.nsour@email.com,Irbid,2023-10-12,Mechanical Keyboard,Electronics,89.0,89.0,2025-02
+835,337,12,1,32,2025-02-11,completed,Ghada Nsour,ghada.nsour@email.com,Irbid,2023-10-12,LED Desk Lamp,Home & Garden,42.0,42.0,2025-02
+836,337,30,1,32,2025-02-11,completed,Ghada Nsour,ghada.nsour@email.com,Irbid,2023-10-12,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2025-02
+837,338,2,2,35,2025-02-12,completed,Raed Habashneh,raed.habashneh@email.com,Salt,2023-11-05,USB-C Charging Cable,Electronics,8.5,17.0,2025-02
+838,338,17,1,35,2025-02-12,completed,Raed Habashneh,raed.habashneh@email.com,Salt,2023-11-05,Python Data Science Handbook,Books,55.0,55.0,2025-02
+842,340,8,1,41,2025-02-14,completed,Osama Louzi,osama.louzi@email.com,Zarqa,2024-01-05,Running Shoes,Clothing,78.0,78.0,2025-02
+843,340,11,1,41,2025-02-14,completed,Osama Louzi,osama.louzi@email.com,Zarqa,2024-01-05,Ceramic Plant Pot,Home & Garden,15.0,15.0,2025-02
+844,341,10,1,43,2025-02-15,completed,Bilal Faouri,bilal.faouri@email.com,,2024-01-22,Leather Belt,Clothing,30.0,30.0,2025-02
+845,341,15,1,43,2025-02-15,completed,Bilal Faouri,bilal.faouri@email.com,,2024-01-22,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2025-02
+846,341,26,1,43,2025-02-15,completed,Bilal Faouri,bilal.faouri@email.com,,2024-01-22,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2025-02
+847,342,6,1,46,2025-02-16,processing,Shireen Khasawneh,shireen.khasawneh@email.com,Amman,2024-02-18,Cotton T-Shirt,Clothing,18.0,18.0,2025-02
+848,342,23,2,46,2025-02-16,processing,Shireen Khasawneh,shireen.khasawneh@email.com,Amman,2024-02-18,Jump Rope,Sports,12.0,24.0,2025-02
+849,343,1,1,49,2025-02-17,completed,Firas Dmour,firas.dmour@email.com,,2024-03-18,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2025-02
+850,343,18,1,49,2025-02-17,completed,Firas Dmour,firas.dmour@email.com,,2024-03-18,Designing Data-Intensive Apps,Books,62.0,62.0,2025-02
+851,343,21,1,49,2025-02-17,completed,Firas Dmour,firas.dmour@email.com,,2024-03-18,Yoga Mat,Sports,28.0,28.0,2025-02
+852,344,3,2,51,2025-02-18,shipped,Suhail Qtaishat,suhail.qtaishat@email.com,Zarqa,2024-04-02,Portable Power Bank 10000mAh,Electronics,32.0,64.0,2025-02
+853,344,29,1,51,2025-02-18,shipped,Suhail Qtaishat,suhail.qtaishat@email.com,Zarqa,2024-04-02,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2025-02
+854,345,9,1,54,2025-02-19,completed,Najwa Al-Bdour,najwa.bdour@email.com,Aqaba,2024-04-25,Wool Scarf,Clothing,25.0,25.0,2025-02
+855,345,13,1,54,2025-02-19,completed,Najwa Al-Bdour,najwa.bdour@email.com,Aqaba,2024-04-25,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2025-02
+856,345,16,1,54,2025-02-19,completed,Najwa Al-Bdour,najwa.bdour@email.com,Aqaba,2024-04-25,Introduction to Algorithms,Books,85.0,85.0,2025-02
+857,346,7,1,57,2025-02-20,completed,Rafiq Ghawanmeh,rafiq.ghawanmeh@email.com,Salt,2024-05-20,Denim Jeans,Clothing,52.0,52.0,2025-02
+858,346,25,1,57,2025-02-20,completed,Rafiq Ghawanmeh,rafiq.ghawanmeh@email.com,Salt,2024-05-20,Sports Water Bottle,Sports,14.0,14.0,2025-02
+862,348,2,1,61,2025-02-22,completed,Nasr Rabadi,nasr.rabadi@email.com,Irbid,2024-06-22,USB-C Charging Cable,Electronics,8.5,8.5,2025-02
+863,348,30,1,61,2025-02-22,completed,Nasr Rabadi,nasr.rabadi@email.com,Irbid,2024-06-22,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2025-02
+864,349,5,1,63,2025-02-23,completed,Jalal Theibat,jalal.theibat@email.com,,2024-07-10,Webcam HD 1080p,Electronics,55.0,55.0,2025-02
+865,349,14,1,63,2025-02-23,completed,Jalal Theibat,jalal.theibat@email.com,,2024-07-10,Kitchen Knife Set,Home & Garden,65.0,65.0,2025-02
+866,349,27,1,63,2025-02-23,completed,Jalal Theibat,jalal.theibat@email.com,,2024-07-10,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2025-02
+867,350,8,2,65,2025-02-24,processing,Nayef Zu'mot,nayef.zumot@email.com,Amman,2024-07-25,Running Shoes,Clothing,78.0,156.0,2025-02
+868,350,20,1,65,2025-02-24,processing,Nayef Zu'mot,nayef.zumot@email.com,Amman,2024-07-25,Clean Code,Books,42.0,42.0,2025-02
+869,351,10,1,68,2025-02-25,completed,Fidaa Obaidat,fidaa.obaidat@email.com,Amman,2024-08-18,Leather Belt,Clothing,30.0,30.0,2025-02
+870,351,12,1,68,2025-02-25,completed,Fidaa Obaidat,fidaa.obaidat@email.com,Amman,2024-08-18,LED Desk Lamp,Home & Garden,42.0,42.0,2025-02
+871,351,28,2,68,2025-02-25,completed,Fidaa Obaidat,fidaa.obaidat@email.com,Amman,2024-08-18,Medjool Dates 1kg,Food & Beverage,32.0,64.0,2025-02
+872,352,6,1,71,2025-02-26,completed,Saleem Tahat,saleem.tahat@email.com,Zarqa,2024-09-10,Cotton T-Shirt,Clothing,18.0,18.0,2025-02
+873,352,17,1,71,2025-02-26,completed,Saleem Tahat,saleem.tahat@email.com,Zarqa,2024-09-10,Python Data Science Handbook,Books,55.0,55.0,2025-02
+874,353,1,1,2,2025-03-01,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2025-03
+875,353,24,2,2,2025-03-01,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,Dumbbell Pair 5kg,Sports,35.0,70.0,2025-03
+876,353,23,1,2,2025-03-01,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,Jump Rope,Sports,12.0,12.0,2025-03
+877,354,3,1,5,2025-03-02,shipped,Khaled Nasser,khaled.nasser@email.com,,2023-02-18,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2025-03
+878,354,11,1,5,2025-03-02,shipped,Khaled Nasser,khaled.nasser@email.com,,2023-02-18,Ceramic Plant Pot,Home & Garden,15.0,15.0,2025-03
+879,355,9,1,9,2025-03-03,completed,Tariq Obeidat,tariq.obeidat@email.com,Amman,2023-04-02,Wool Scarf,Clothing,25.0,25.0,2025-03
+880,355,15,1,9,2025-03-03,completed,Tariq Obeidat,tariq.obeidat@email.com,Amman,2023-04-02,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2025-03
+881,355,26,1,9,2025-03-03,completed,Tariq Obeidat,tariq.obeidat@email.com,Amman,2023-04-02,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2025-03
+882,356,7,1,12,2025-03-04,completed,Dina Qasem,dina.qasem@email.com,,2023-04-25,Denim Jeans,Clothing,52.0,52.0,2025-03
+883,356,22,2,12,2025-03-04,completed,Dina Qasem,dina.qasem@email.com,,2023-04-25,Resistance Band Set,Sports,19.0,38.0,2025-03
+887,358,2,1,18,2025-03-06,completed,Lina Al-Omari,lina.omari@email.com,,2023-06-18,USB-C Charging Cable,Electronics,8.5,8.5,2025-03
+888,358,13,1,18,2025-03-06,completed,Lina Al-Omari,lina.omari@email.com,,2023-06-18,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2025-03
+889,359,5,2,21,2025-03-07,processing,Hassan Smadi,hassan.smadi@email.com,Zarqa,2023-07-12,Webcam HD 1080p,Electronics,55.0,110.0,2025-03
+890,359,21,1,21,2025-03-07,processing,Hassan Smadi,hassan.smadi@email.com,Zarqa,2023-07-12,Yoga Mat,Sports,28.0,28.0,2025-03
+891,359,29,1,21,2025-03-07,processing,Hassan Smadi,hassan.smadi@email.com,Zarqa,2023-07-12,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2025-03
+892,360,8,1,24,2025-03-08,completed,Reem Gharaibeh,reem.gharaibeh@email.com,,2023-08-05,Running Shoes,Clothing,78.0,78.0,2025-03
+893,360,16,1,24,2025-03-08,completed,Reem Gharaibeh,reem.gharaibeh@email.com,,2023-08-05,Introduction to Algorithms,Books,85.0,85.0,2025-03
+894,361,10,1,27,2025-03-09,completed,Zaid Al-Momani,zaid.momani@email.com,Salt,2023-09-01,Leather Belt,Clothing,30.0,30.0,2025-03
+895,361,19,1,27,2025-03-09,completed,Zaid Al-Momani,zaid.momani@email.com,Salt,2023-09-01,The Pragmatic Programmer,Books,48.0,48.0,2025-03
+896,361,25,2,27,2025-03-09,completed,Zaid Al-Momani,zaid.momani@email.com,Salt,2023-09-01,Sports Water Bottle,Sports,14.0,28.0,2025-03
+897,362,6,1,30,2025-03-10,shipped,Nisreen Bakri,nisreen.bakri@email.com,Zarqa,2023-09-25,Cotton T-Shirt,Clothing,18.0,18.0,2025-03
+898,362,27,1,30,2025-03-10,shipped,Nisreen Bakri,nisreen.bakri@email.com,Zarqa,2023-09-25,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2025-03
+899,363,1,1,33,2025-03-11,completed,Mahmoud Al-Azza,mahmoud.azza@email.com,Amman,2023-10-20,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2025-03
+900,363,14,2,33,2025-03-11,completed,Mahmoud Al-Azza,mahmoud.azza@email.com,Amman,2023-10-20,Kitchen Knife Set,Home & Garden,65.0,130.0,2025-03
+901,363,20,1,33,2025-03-11,completed,Mahmoud Al-Azza,mahmoud.azza@email.com,Amman,2023-10-20,Clean Code,Books,42.0,42.0,2025-03
+902,364,3,1,36,2025-03-12,completed,Abeer Al-Tamimi,abeer.tamimi@email.com,Amman,2023-11-14,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2025-03
+903,364,23,1,36,2025-03-12,completed,Abeer Al-Tamimi,abeer.tamimi@email.com,Amman,2023-11-14,Jump Rope,Sports,12.0,12.0,2025-03
+904,365,9,1,39,2025-03-13,completed,Tamer Zu'bi,tamer.zubi@email.com,Amman,2023-12-10,Wool Scarf,Clothing,25.0,25.0,2025-03
+905,365,17,1,39,2025-03-13,completed,Tamer Zu'bi,tamer.zubi@email.com,Amman,2023-12-10,Python Data Science Handbook,Books,55.0,55.0,2025-03
+906,365,28,1,39,2025-03-13,completed,Tamer Zu'bi,tamer.zubi@email.com,Amman,2023-12-10,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2025-03
+907,366,7,2,42,2025-03-14,completed,Rula Shobaki,rula.shobaki@email.com,Amman,2024-01-14,Denim Jeans,Clothing,52.0,104.0,2025-03
+908,366,12,1,42,2025-03-14,completed,Rula Shobaki,rula.shobaki@email.com,Amman,2024-01-14,LED Desk Lamp,Home & Garden,42.0,42.0,2025-03
+909,367,4,1,45,2025-03-15,completed,Wael Bani-Hani,wael.banihani@email.com,Salt,2024-02-10,Mechanical Keyboard,Electronics,89.0,89.0,2025-03
+910,367,24,1,45,2025-03-15,completed,Wael Bani-Hani,wael.banihani@email.com,Salt,2024-02-10,Dumbbell Pair 5kg,Sports,35.0,35.0,2025-03
+911,367,26,2,45,2025-03-15,completed,Wael Bani-Hani,wael.banihani@email.com,Salt,2024-02-10,Arabic Coffee Blend 500g,Food & Beverage,18.0,36.0,2025-03
+912,368,2,1,48,2025-03-15,shipped,Lubna Al-Hawari,lubna.hawari@email.com,Madaba,2024-03-10,USB-C Charging Cable,Electronics,8.5,8.5,2025-03
+913,368,11,1,48,2025-03-15,shipped,Lubna Al-Hawari,lubna.hawari@email.com,Madaba,2024-03-10,Ceramic Plant Pot,Home & Garden,15.0,15.0,2025-03
+914,369,5,1,72,2025-03-01,completed,Rawia Al-Fugaha,rawia.fugaha@email.com,Amman,2024-09-18,Webcam HD 1080p,Electronics,55.0,55.0,2025-03
+915,369,15,1,72,2025-03-01,completed,Rawia Al-Fugaha,rawia.fugaha@email.com,Amman,2024-09-18,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2025-03
+916,369,22,1,72,2025-03-01,completed,Rawia Al-Fugaha,rawia.fugaha@email.com,Amman,2024-09-18,Resistance Band Set,Sports,19.0,19.0,2025-03
+917,370,8,1,73,2025-03-02,completed,Imad Dmaiseh,imad.dmaiseh@email.com,Aqaba,2024-09-25,Running Shoes,Clothing,78.0,78.0,2025-03
+918,370,30,2,73,2025-03-02,completed,Imad Dmaiseh,imad.dmaiseh@email.com,Aqaba,2024-09-25,Mansaf Spice Kit,Food & Beverage,15.0,30.0,2025-03
+919,371,10,1,74,2025-03-03,shipped,Zeinab Shnikat,zeinab.shnikat@email.com,Amman,2024-10-03,Leather Belt,Clothing,30.0,30.0,2025-03
+920,371,18,1,74,2025-03-03,shipped,Zeinab Shnikat,zeinab.shnikat@email.com,Amman,2024-10-03,Designing Data-Intensive Apps,Books,62.0,62.0,2025-03
+921,371,29,1,74,2025-03-03,shipped,Zeinab Shnikat,zeinab.shnikat@email.com,Amman,2024-10-03,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2025-03
+922,372,6,1,75,2025-03-04,completed,Amer Saraireh,amer.saraireh@email.com,,2024-10-12,Cotton T-Shirt,Clothing,18.0,18.0,2025-03
+923,372,13,2,75,2025-03-04,completed,Amer Saraireh,amer.saraireh@email.com,,2024-10-12,Stainless Steel Water Bottle,Home & Garden,22.0,44.0,2025-03
+927,374,3,2,77,2025-03-06,completed,Hamzeh Al-Btoush,hamzeh.btoush@email.com,Irbid,2024-10-28,Portable Power Bank 10000mAh,Electronics,32.0,64.0,2025-03
+928,374,25,1,77,2025-03-06,completed,Hamzeh Al-Btoush,hamzeh.btoush@email.com,Irbid,2024-10-28,Sports Water Bottle,Sports,14.0,14.0,2025-03
+929,375,9,1,78,2025-03-07,processing,Mayada Tal,mayada.tal@email.com,Amman,2024-11-05,Wool Scarf,Clothing,25.0,25.0,2025-03
+930,375,19,1,78,2025-03-07,processing,Mayada Tal,mayada.tal@email.com,Amman,2024-11-05,The Pragmatic Programmer,Books,48.0,48.0,2025-03
+931,375,27,1,78,2025-03-07,processing,Mayada Tal,mayada.tal@email.com,Amman,2024-11-05,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2025-03
+932,376,7,1,79,2025-03-08,completed,Shaker Hijazeen,shaker.hijazeen@email.com,Madaba,2024-11-14,Denim Jeans,Clothing,52.0,52.0,2025-03
+933,376,20,1,79,2025-03-08,completed,Shaker Hijazeen,shaker.hijazeen@email.com,Madaba,2024-11-14,Clean Code,Books,42.0,42.0,2025-03
+934,377,4,1,80,2025-03-09,completed,Lamis Rababah,lamis.rababah@email.com,Zarqa,2024-11-22,Mechanical Keyboard,Electronics,89.0,89.0,2025-03
+935,377,14,2,80,2025-03-09,completed,Lamis Rababah,lamis.rababah@email.com,Zarqa,2024-11-22,Kitchen Knife Set,Home & Garden,65.0,130.0,2025-03
+936,377,23,1,80,2025-03-09,completed,Lamis Rababah,lamis.rababah@email.com,Zarqa,2024-11-22,Jump Rope,Sports,12.0,12.0,2025-03
+937,378,2,1,81,2025-03-10,shipped,Bashar Al-Adwan,bashar.adwan@email.com,Amman,2024-12-01,USB-C Charging Cable,Electronics,8.5,8.5,2025-03
+938,378,28,1,81,2025-03-10,shipped,Bashar Al-Adwan,bashar.adwan@email.com,Amman,2024-12-01,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2025-03
+939,379,5,1,82,2025-03-11,completed,Tamam Khreisha,tamam.khreisha@email.com,,2024-12-10,Webcam HD 1080p,Electronics,55.0,55.0,2025-03
+940,379,12,1,82,2025-03-11,completed,Tamam Khreisha,tamam.khreisha@email.com,,2024-12-10,LED Desk Lamp,Home & Garden,42.0,42.0,2025-03
+941,379,17,2,82,2025-03-11,completed,Tamam Khreisha,tamam.khreisha@email.com,,2024-12-10,Python Data Science Handbook,Books,55.0,110.0,2025-03
+942,380,8,1,83,2025-03-12,completed,Ismail Hmoud,ismail.hmoud@email.com,Aqaba,2024-12-18,Running Shoes,Clothing,78.0,78.0,2025-03
+943,380,26,1,83,2025-03-12,completed,Ismail Hmoud,ismail.hmoud@email.com,Aqaba,2024-12-18,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2025-03
+944,381,10,1,84,2025-03-13,completed,Sabah Nsairat,sabah.nsairat@email.com,Amman,2025-01-05,Leather Belt,Clothing,30.0,30.0,2025-03
+945,381,22,1,84,2025-03-13,completed,Sabah Nsairat,sabah.nsairat@email.com,Amman,2025-01-05,Resistance Band Set,Sports,19.0,19.0,2025-03
+946,381,30,1,84,2025-03-13,completed,Sabah Nsairat,sabah.nsairat@email.com,Amman,2025-01-05,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2025-03
+947,382,6,2,85,2025-03-14,processing,Qais Al-Fayez,qais.fayez@email.com,Irbid,2025-01-14,Cotton T-Shirt,Clothing,18.0,36.0,2025-03
+948,382,15,1,85,2025-03-14,processing,Qais Al-Fayez,qais.fayez@email.com,Irbid,2025-01-14,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2025-03
+949,383,1,1,86,2025-03-15,completed,Mais Qawasmeh,mais.qawasmeh@email.com,Salt,2025-01-22,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2025-03
+950,383,11,1,86,2025-03-15,completed,Mais Qawasmeh,mais.qawasmeh@email.com,Salt,2025-01-22,Ceramic Plant Pot,Home & Garden,15.0,15.0,2025-03
+951,383,24,1,86,2025-03-15,completed,Mais Qawasmeh,mais.qawasmeh@email.com,Salt,2025-01-22,Dumbbell Pair 5kg,Sports,35.0,35.0,2025-03
+952,384,3,1,87,2025-03-15,completed,Baraa Otoum,baraa.otoum@email.com,Amman,2025-01-28,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2025-03
+953,384,29,2,87,2025-03-15,completed,Baraa Otoum,baraa.otoum@email.com,Amman,2025-01-28,Za'atar Spice Mix 250g,Food & Beverage,9.5,19.0,2025-03
+954,385,9,1,88,2025-03-15,shipped,Thuraya Al-Madi,thuraya.madi@email.com,,2025-02-05,Wool Scarf,Clothing,25.0,25.0,2025-03
+955,385,18,1,88,2025-03-15,shipped,Thuraya Al-Madi,thuraya.madi@email.com,,2025-02-05,Designing Data-Intensive Apps,Books,62.0,62.0,2025-03
+956,385,21,1,88,2025-03-15,shipped,Thuraya Al-Madi,thuraya.madi@email.com,,2025-02-05,Yoga Mat,Sports,28.0,28.0,2025-03
+957,386,7,1,89,2025-03-14,completed,Haitham Krishan,haitham.krishan@email.com,Zarqa,2025-02-14,Denim Jeans,Clothing,52.0,52.0,2025-03
+958,386,16,1,89,2025-03-14,completed,Haitham Krishan,haitham.krishan@email.com,Zarqa,2025-02-14,Introduction to Algorithms,Books,85.0,85.0,2025-03
+959,387,4,1,90,2025-03-13,completed,Nawal Fayyad,nawal.fayyad@email.com,Amman,2025-02-20,Mechanical Keyboard,Electronics,89.0,89.0,2025-03
+960,387,13,2,90,2025-03-13,completed,Nawal Fayyad,nawal.fayyad@email.com,Amman,2025-02-20,Stainless Steel Water Bottle,Home & Garden,22.0,44.0,2025-03
+961,387,25,1,90,2025-03-13,completed,Nawal Fayyad,nawal.fayyad@email.com,Amman,2025-02-20,Sports Water Bottle,Sports,14.0,14.0,2025-03
+964,389,5,1,92,2025-03-11,completed,Rim Bani-Khaled,rim.banikhaled@email.com,Irbid,2025-03-05,Webcam HD 1080p,Electronics,55.0,55.0,2025-03
+965,389,27,1,92,2025-03-11,completed,Rim Bani-Khaled,rim.banikhaled@email.com,Irbid,2025-03-05,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2025-03
+966,389,19,1,92,2025-03-11,completed,Rim Bani-Khaled,rim.banikhaled@email.com,Irbid,2025-03-05,The Pragmatic Programmer,Books,48.0,48.0,2025-03
+967,390,8,1,93,2025-03-10,completed,Saif Majeed,saif.majeed@email.com,Amman,2025-03-10,Running Shoes,Clothing,78.0,78.0,2025-03
+968,390,23,2,93,2025-03-10,completed,Saif Majeed,saif.majeed@email.com,Amman,2025-03-10,Jump Rope,Sports,12.0,24.0,2025-03
+969,391,10,1,94,2025-03-09,processing,Arwa Hajjaj,arwa.hajjaj@email.com,Aqaba,2025-03-12,Leather Belt,Clothing,30.0,30.0,2025-03
+970,391,14,1,94,2025-03-09,processing,Arwa Hajjaj,arwa.hajjaj@email.com,Aqaba,2025-03-12,Kitchen Knife Set,Home & Garden,65.0,65.0,2025-03
+971,391,28,1,94,2025-03-09,processing,Arwa Hajjaj,arwa.hajjaj@email.com,Aqaba,2025-03-12,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2025-03
+972,392,6,1,95,2025-03-08,completed,Nasser Al-Dhoon,nasser.dhoon@email.com,Amman,2025-03-14,Cotton T-Shirt,Clothing,18.0,18.0,2025-03
+973,392,30,1,95,2025-03-08,completed,Nasser Al-Dhoon,nasser.dhoon@email.com,Amman,2025-03-14,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2025-03
+974,393,1,2,96,2025-03-07,completed,Duha Atiyat,duha.atiyat@email.com,,2025-03-15,Wireless Bluetooth Earbuds,Electronics,45.0,90.0,2025-03
+975,393,17,1,96,2025-03-07,completed,Duha Atiyat,duha.atiyat@email.com,,2025-03-15,Python Data Science Handbook,Books,55.0,55.0,2025-03
+976,393,12,1,96,2025-03-07,completed,Duha Atiyat,duha.atiyat@email.com,,2025-03-15,LED Desk Lamp,Home & Garden,42.0,42.0,2025-03
+977,394,3,1,97,2025-03-06,shipped,Samer Jaber,samer.jaber@email.com,Salt,2025-03-15,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2025-03
+978,394,22,1,97,2025-03-06,shipped,Samer Jaber,samer.jaber@email.com,Salt,2025-03-15,Resistance Band Set,Sports,19.0,19.0,2025-03
+979,395,9,1,98,2025-03-05,completed,Laith Al-Khalidi,laith.khalidi@email.com,Amman,2025-03-08,Wool Scarf,Clothing,25.0,25.0,2025-03
+980,395,26,1,98,2025-03-05,completed,Laith Al-Khalidi,laith.khalidi@email.com,Amman,2025-03-08,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2025-03
+981,395,15,2,98,2025-03-05,completed,Laith Al-Khalidi,laith.khalidi@email.com,Amman,2025-03-08,Cotton Bed Sheet Set,Home & Garden,48.0,96.0,2025-03
+982,396,7,1,99,2025-03-04,completed,Farah Hamaydeh,farah.hamaydeh@email.com,Irbid,2025-03-10,Denim Jeans,Clothing,52.0,52.0,2025-03
+983,396,11,1,99,2025-03-04,completed,Farah Hamaydeh,farah.hamaydeh@email.com,Irbid,2025-03-10,Ceramic Plant Pot,Home & Garden,15.0,15.0,2025-03
+987,398,2,2,1,2025-04-01,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,USB-C Charging Cable,Electronics,8.5,17.0,2025-04
+988,398,29,1,1,2025-04-01,completed,Ahmad Al-Masri,ahmad.masri@email.com,Amman,2023-01-15,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2025-04
+989,399,5,1,3,2025-04-02,shipped,Omar Khalifeh,omar.khalifeh@email.com,Zarqa,2023-02-03,Webcam HD 1080p,Electronics,55.0,55.0,2025-04
+990,399,18,1,3,2025-04-02,shipped,Omar Khalifeh,omar.khalifeh@email.com,Zarqa,2023-02-03,Designing Data-Intensive Apps,Books,62.0,62.0,2025-04
+991,399,16,1,3,2025-04-02,shipped,Omar Khalifeh,omar.khalifeh@email.com,Zarqa,2023-02-03,Introduction to Algorithms,Books,85.0,85.0,2025-04
+992,400,8,1,5,2025-04-03,completed,Khaled Nasser,khaled.nasser@email.com,,2023-02-18,Running Shoes,Clothing,78.0,78.0,2025-04
+993,400,25,1,5,2025-04-03,completed,Khaled Nasser,khaled.nasser@email.com,,2023-02-18,Sports Water Bottle,Sports,14.0,14.0,2025-04
+994,401,10,1,8,2025-04-04,completed,Noor Al-Jabari,noor.jabari@email.com,Madaba,2023-03-20,Leather Belt,Clothing,30.0,30.0,2025-04
+995,401,20,2,8,2025-04-04,completed,Noor Al-Jabari,noor.jabari@email.com,Madaba,2023-03-20,Clean Code,Books,42.0,84.0,2025-04
+996,401,27,1,8,2025-04-04,completed,Noor Al-Jabari,noor.jabari@email.com,Madaba,2023-03-20,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2025-04
+999,403,1,1,12,2025-04-06,completed,Dina Qasem,dina.qasem@email.com,,2023-04-25,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2025-04
+1000,403,23,1,12,2025-04-06,completed,Dina Qasem,dina.qasem@email.com,,2023-04-25,Jump Rope,Sports,12.0,12.0,2025-04
+1001,403,30,2,12,2025-04-06,completed,Dina Qasem,dina.qasem@email.com,,2023-04-25,Mansaf Spice Kit,Food & Beverage,15.0,30.0,2025-04
+1002,404,3,1,15,2025-04-07,processing,Fadi Al-Zoubi,fadi.zoubi@email.com,Amman,2023-05-22,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2025-04
+1003,404,19,1,15,2025-04-07,processing,Fadi Al-Zoubi,fadi.zoubi@email.com,Amman,2023-05-22,The Pragmatic Programmer,Books,48.0,48.0,2025-04
+1004,405,9,1,18,2025-04-08,completed,Lina Al-Omari,lina.omari@email.com,,2023-06-18,Wool Scarf,Clothing,25.0,25.0,2025-04
+1005,405,12,1,18,2025-04-08,completed,Lina Al-Omari,lina.omari@email.com,,2023-06-18,LED Desk Lamp,Home & Garden,42.0,42.0,2025-04
+1006,405,26,1,18,2025-04-08,completed,Lina Al-Omari,lina.omari@email.com,,2023-06-18,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2025-04
+1007,406,7,2,20,2025-04-09,completed,Samar Ababneh,samar.ababneh@email.com,Amman,2023-07-03,Denim Jeans,Clothing,52.0,104.0,2025-04
+1008,406,17,1,20,2025-04-09,completed,Samar Ababneh,samar.ababneh@email.com,Amman,2023-07-03,Python Data Science Handbook,Books,55.0,55.0,2025-04
+1009,407,4,1,22,2025-04-10,shipped,Yasmin Al-Sharif,yasmin.sharif@email.com,Amman,2023-07-20,Mechanical Keyboard,Electronics,89.0,89.0,2025-04
+1010,407,22,1,22,2025-04-10,shipped,Yasmin Al-Sharif,yasmin.sharif@email.com,Amman,2023-07-20,Resistance Band Set,Sports,19.0,19.0,2025-04
+1011,407,28,1,22,2025-04-10,shipped,Yasmin Al-Sharif,yasmin.sharif@email.com,Amman,2023-07-20,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2025-04
+1012,408,2,1,25,2025-04-11,completed,Nidal Fraihat,nidal.fraihat@email.com,Aqaba,2023-08-14,USB-C Charging Cable,Electronics,8.5,8.5,2025-04
+1013,408,11,1,25,2025-04-11,completed,Nidal Fraihat,nidal.fraihat@email.com,Aqaba,2023-08-14,Ceramic Plant Pot,Home & Garden,15.0,15.0,2025-04
+1014,409,5,1,28,2025-04-12,completed,Jumana Tarawneh,jumana.tarawneh@email.com,Madaba,2023-09-10,Webcam HD 1080p,Electronics,55.0,55.0,2025-04
+1015,409,15,2,28,2025-04-12,completed,Jumana Tarawneh,jumana.tarawneh@email.com,Madaba,2023-09-10,Cotton Bed Sheet Set,Home & Garden,48.0,96.0,2025-04
+1016,409,25,1,28,2025-04-12,completed,Jumana Tarawneh,jumana.tarawneh@email.com,Madaba,2023-09-10,Sports Water Bottle,Sports,14.0,14.0,2025-04
+1019,411,10,1,33,2025-04-14,completed,Mahmoud Al-Azza,mahmoud.azza@email.com,Amman,2023-10-20,Leather Belt,Clothing,30.0,30.0,2025-04
+1020,411,18,1,33,2025-04-14,completed,Mahmoud Al-Azza,mahmoud.azza@email.com,Amman,2023-10-20,Designing Data-Intensive Apps,Books,62.0,62.0,2025-04
+1021,411,29,2,33,2025-04-14,completed,Mahmoud Al-Azza,mahmoud.azza@email.com,Amman,2023-10-20,Za'atar Spice Mix 250g,Food & Beverage,9.5,19.0,2025-04
+1022,412,6,1,35,2025-04-15,processing,Raed Habashneh,raed.habashneh@email.com,Salt,2023-11-05,Cotton T-Shirt,Clothing,18.0,18.0,2025-04
+1023,412,13,1,35,2025-04-15,processing,Raed Habashneh,raed.habashneh@email.com,Salt,2023-11-05,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2025-04
+1024,413,1,1,38,2025-04-16,completed,Sawsan Majali,sawsan.majali@email.com,Madaba,2023-12-01,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2025-04
+1025,413,16,2,38,2025-04-16,completed,Sawsan Majali,sawsan.majali@email.com,Madaba,2023-12-01,Introduction to Algorithms,Books,85.0,170.0,2025-04
+1026,413,24,1,38,2025-04-16,completed,Sawsan Majali,sawsan.majali@email.com,Madaba,2023-12-01,Dumbbell Pair 5kg,Sports,35.0,35.0,2025-04
+1027,414,3,1,40,2025-04-17,completed,Huda Al-Karaki,huda.karaki@email.com,Irbid,2023-12-18,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2025-04
+1028,414,30,1,40,2025-04-17,completed,Huda Al-Karaki,huda.karaki@email.com,Irbid,2023-12-18,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2025-04
+1029,415,9,1,42,2025-04-18,shipped,Rula Shobaki,rula.shobaki@email.com,Amman,2024-01-14,Wool Scarf,Clothing,25.0,25.0,2025-04
+1030,415,20,1,42,2025-04-18,shipped,Rula Shobaki,rula.shobaki@email.com,Amman,2024-01-14,Clean Code,Books,42.0,42.0,2025-04
+1031,415,27,1,42,2025-04-18,shipped,Rula Shobaki,rula.shobaki@email.com,Amman,2024-01-14,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2025-04
+1032,416,7,1,45,2025-04-19,completed,Wael Bani-Hani,wael.banihani@email.com,Salt,2024-02-10,Denim Jeans,Clothing,52.0,52.0,2025-04
+1033,416,22,2,45,2025-04-19,completed,Wael Bani-Hani,wael.banihani@email.com,Salt,2024-02-10,Resistance Band Set,Sports,19.0,38.0,2025-04
+1034,417,4,1,48,2025-04-20,completed,Lubna Al-Hawari,lubna.hawari@email.com,Madaba,2024-03-10,Mechanical Keyboard,Electronics,89.0,89.0,2025-04
+1035,417,14,1,48,2025-04-20,completed,Lubna Al-Hawari,lubna.hawari@email.com,Madaba,2024-03-10,Kitchen Knife Set,Home & Garden,65.0,65.0,2025-04
+1036,417,26,1,48,2025-04-20,completed,Lubna Al-Hawari,lubna.hawari@email.com,Madaba,2024-03-10,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2025-04
+1039,419,5,2,52,2025-04-22,completed,Dalal Abu-Rumman,dalal.aburumman@email.com,Amman,2024-04-10,Webcam HD 1080p,Electronics,55.0,110.0,2025-04
+1040,419,19,1,52,2025-04-22,completed,Dalal Abu-Rumman,dalal.aburumman@email.com,Amman,2024-04-10,The Pragmatic Programmer,Books,48.0,48.0,2025-04
+1041,419,28,1,52,2025-04-22,completed,Dalal Abu-Rumman,dalal.aburumman@email.com,Amman,2024-04-10,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2025-04
+1042,420,8,1,55,2025-04-23,completed,Amjad Halasa,amjad.halasa@email.com,Amman,2024-05-03,Running Shoes,Clothing,78.0,78.0,2025-04
+1043,420,12,1,55,2025-04-23,completed,Amjad Halasa,amjad.halasa@email.com,Amman,2024-05-03,LED Desk Lamp,Home & Garden,42.0,42.0,2025-04
+1044,421,10,1,58,2025-04-24,processing,Iman Al-Masalmeh,iman.masalmeh@email.com,Madaba,2024-05-28,Leather Belt,Clothing,30.0,30.0,2025-04
+1045,421,17,1,58,2025-04-24,processing,Iman Al-Masalmeh,iman.masalmeh@email.com,Madaba,2024-05-28,Python Data Science Handbook,Books,55.0,55.0,2025-04
+1046,421,25,1,58,2025-04-24,processing,Iman Al-Masalmeh,iman.masalmeh@email.com,Madaba,2024-05-28,Sports Water Bottle,Sports,14.0,14.0,2025-04
+1047,422,6,1,60,2025-04-25,completed,Tahani Toubasi,tahani.toubasi@email.com,Zarqa,2024-06-14,Cotton T-Shirt,Clothing,18.0,18.0,2025-04
+1048,422,15,2,60,2025-04-25,completed,Tahani Toubasi,tahani.toubasi@email.com,Zarqa,2024-06-14,Cotton Bed Sheet Set,Home & Garden,48.0,96.0,2025-04
+1049,423,1,1,62,2025-04-26,completed,Wafa Al-Harahsheh,wafa.harahsheh@email.com,Amman,2024-07-01,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2025-04
+1050,423,11,1,62,2025-04-26,completed,Wafa Al-Harahsheh,wafa.harahsheh@email.com,Amman,2024-07-01,Ceramic Plant Pot,Home & Garden,15.0,15.0,2025-04
+1051,423,21,1,62,2025-04-26,completed,Wafa Al-Harahsheh,wafa.harahsheh@email.com,Amman,2024-07-01,Yoga Mat,Sports,28.0,28.0,2025-04
+1052,424,3,1,65,2025-05-01,shipped,Nayef Zu'mot,nayef.zumot@email.com,Amman,2024-07-25,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2025-05
+1053,424,29,1,65,2025-05-01,shipped,Nayef Zu'mot,nayef.zumot@email.com,Amman,2024-07-25,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2025-05
+1054,425,9,2,67,2025-05-02,completed,Ragheb Al-Dabbas,ragheb.dabbas@email.com,Madaba,2024-08-10,Wool Scarf,Clothing,25.0,50.0,2025-05
+1055,425,18,1,67,2025-05-02,completed,Ragheb Al-Dabbas,ragheb.dabbas@email.com,Madaba,2024-08-10,Designing Data-Intensive Apps,Books,62.0,62.0,2025-05
+1056,425,30,1,67,2025-05-02,completed,Ragheb Al-Dabbas,ragheb.dabbas@email.com,Madaba,2024-08-10,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2025-05
+1057,426,7,1,69,2025-05-03,completed,Munther Bsoul,munther.bsoul@email.com,,2024-08-25,Denim Jeans,Clothing,52.0,52.0,2025-05
+1058,426,24,1,69,2025-05-03,completed,Munther Bsoul,munther.bsoul@email.com,,2024-08-25,Dumbbell Pair 5kg,Sports,35.0,35.0,2025-05
+1062,428,2,1,73,2025-05-05,completed,Imad Dmaiseh,imad.dmaiseh@email.com,Aqaba,2024-09-25,USB-C Charging Cable,Electronics,8.5,8.5,2025-05
+1063,428,27,1,73,2025-05-05,completed,Imad Dmaiseh,imad.dmaiseh@email.com,Aqaba,2024-09-25,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2025-05
+1064,429,5,1,75,2025-05-06,processing,Amer Saraireh,amer.saraireh@email.com,,2024-10-12,Webcam HD 1080p,Electronics,55.0,55.0,2025-05
+1065,429,20,1,75,2025-05-06,processing,Amer Saraireh,amer.saraireh@email.com,,2024-10-12,Clean Code,Books,42.0,42.0,2025-05
+1066,429,22,1,75,2025-05-06,processing,Amer Saraireh,amer.saraireh@email.com,,2024-10-12,Resistance Band Set,Sports,19.0,19.0,2025-05
+1067,430,8,1,77,2025-05-07,completed,Hamzeh Al-Btoush,hamzeh.btoush@email.com,Irbid,2024-10-28,Running Shoes,Clothing,78.0,78.0,2025-05
+1068,430,26,2,77,2025-05-07,completed,Hamzeh Al-Btoush,hamzeh.btoush@email.com,Irbid,2024-10-28,Arabic Coffee Blend 500g,Food & Beverage,18.0,36.0,2025-05
+1070,431,14,1,79,2025-05-08,completed,Shaker Hijazeen,shaker.hijazeen@email.com,Madaba,2024-11-14,Kitchen Knife Set,Home & Garden,65.0,65.0,2025-05
+1071,432,6,1,81,2025-05-09,shipped,Bashar Al-Adwan,bashar.adwan@email.com,Amman,2024-12-01,Cotton T-Shirt,Clothing,18.0,18.0,2025-05
+1072,432,19,1,81,2025-05-09,shipped,Bashar Al-Adwan,bashar.adwan@email.com,Amman,2024-12-01,The Pragmatic Programmer,Books,48.0,48.0,2025-05
+1073,432,28,1,81,2025-05-09,shipped,Bashar Al-Adwan,bashar.adwan@email.com,Amman,2024-12-01,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2025-05
+1074,433,1,2,83,2025-05-10,completed,Ismail Hmoud,ismail.hmoud@email.com,Aqaba,2024-12-18,Wireless Bluetooth Earbuds,Electronics,45.0,90.0,2025-05
+1075,433,23,1,83,2025-05-10,completed,Ismail Hmoud,ismail.hmoud@email.com,Aqaba,2024-12-18,Jump Rope,Sports,12.0,12.0,2025-05
+1076,434,3,1,85,2025-05-11,completed,Qais Al-Fayez,qais.fayez@email.com,Irbid,2025-01-14,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2025-05
+1077,434,25,1,85,2025-05-11,completed,Qais Al-Fayez,qais.fayez@email.com,Irbid,2025-01-14,Sports Water Bottle,Sports,14.0,14.0,2025-05
+1081,436,7,1,89,2025-05-13,completed,Haitham Krishan,haitham.krishan@email.com,Zarqa,2025-02-14,Denim Jeans,Clothing,52.0,52.0,2025-05
+1082,436,30,1,89,2025-05-13,completed,Haitham Krishan,haitham.krishan@email.com,Zarqa,2025-02-14,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2025-05
+1083,437,4,1,91,2025-05-14,processing,Mutaz Al-Shawabkeh,mutaz.shawabkeh@email.com,Madaba,2025-02-28,Mechanical Keyboard,Electronics,89.0,89.0,2025-05
+1084,437,15,1,91,2025-05-14,processing,Mutaz Al-Shawabkeh,mutaz.shawabkeh@email.com,Madaba,2025-02-28,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2025-05
+1085,437,21,1,91,2025-05-14,processing,Mutaz Al-Shawabkeh,mutaz.shawabkeh@email.com,Madaba,2025-02-28,Yoga Mat,Sports,28.0,28.0,2025-05
+1086,438,2,1,93,2025-05-15,completed,Saif Majeed,saif.majeed@email.com,Amman,2025-03-10,USB-C Charging Cable,Electronics,8.5,8.5,2025-05
+1087,438,11,2,93,2025-05-15,completed,Saif Majeed,saif.majeed@email.com,Amman,2025-03-10,Ceramic Plant Pot,Home & Garden,15.0,30.0,2025-05
+1088,439,5,1,95,2025-05-16,completed,Nasser Al-Dhoon,nasser.dhoon@email.com,Amman,2025-03-14,Webcam HD 1080p,Electronics,55.0,55.0,2025-05
+1089,439,29,1,95,2025-05-16,completed,Nasser Al-Dhoon,nasser.dhoon@email.com,Amman,2025-03-14,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2025-05
+1090,439,24,1,95,2025-05-16,completed,Nasser Al-Dhoon,nasser.dhoon@email.com,Amman,2025-03-14,Dumbbell Pair 5kg,Sports,35.0,35.0,2025-05
+1091,440,8,1,97,2025-05-17,shipped,Samer Jaber,samer.jaber@email.com,Salt,2025-03-15,Running Shoes,Clothing,78.0,78.0,2025-05
+1092,440,18,1,97,2025-05-17,shipped,Samer Jaber,samer.jaber@email.com,Salt,2025-03-15,Designing Data-Intensive Apps,Books,62.0,62.0,2025-05
+1093,441,10,2,99,2025-05-18,completed,Farah Hamaydeh,farah.hamaydeh@email.com,Irbid,2025-03-10,Leather Belt,Clothing,30.0,60.0,2025-05
+1094,441,16,1,99,2025-05-18,completed,Farah Hamaydeh,farah.hamaydeh@email.com,Irbid,2025-03-10,Introduction to Algorithms,Books,85.0,85.0,2025-05
+1095,441,22,1,99,2025-05-18,completed,Farah Hamaydeh,farah.hamaydeh@email.com,Irbid,2025-03-10,Resistance Band Set,Sports,19.0,19.0,2025-05
+1096,442,6,1,2,2025-05-19,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,Cotton T-Shirt,Clothing,18.0,18.0,2025-05
+1097,442,27,1,2,2025-05-19,completed,Fatima Al-Husseini,fatima.husseini@email.com,Irbid,2023-01-22,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2025-05
+1101,444,3,1,6,2025-05-21,completed,Rania Al-Khatib,rania.khatib@email.com,Aqaba,2023-03-01,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2025-05
+1102,444,20,1,6,2025-05-21,completed,Rania Al-Khatib,rania.khatib@email.com,Aqaba,2023-03-01,Clean Code,Books,42.0,42.0,2025-05
+1103,445,9,1,9,2025-05-22,completed,Tariq Obeidat,tariq.obeidat@email.com,Amman,2023-04-02,Wool Scarf,Clothing,25.0,25.0,2025-05
+1104,445,14,2,9,2025-05-22,completed,Tariq Obeidat,tariq.obeidat@email.com,Amman,2023-04-02,Kitchen Knife Set,Home & Garden,65.0,130.0,2025-05
+1105,445,19,1,9,2025-05-22,completed,Tariq Obeidat,tariq.obeidat@email.com,Amman,2023-04-02,The Pragmatic Programmer,Books,48.0,48.0,2025-05
+1106,446,7,1,11,2025-05-23,processing,Sami Al-Rawashdeh,sami.rawashdeh@email.com,Zarqa,2023-04-18,Denim Jeans,Clothing,52.0,52.0,2025-05
+1107,446,28,1,11,2025-05-23,processing,Sami Al-Rawashdeh,sami.rawashdeh@email.com,Zarqa,2023-04-18,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2025-05
+1108,447,4,1,14,2025-05-24,completed,Rana Abu-Ghazaleh,rana.abughazaleh@email.com,Aqaba,2023-05-14,Mechanical Keyboard,Electronics,89.0,89.0,2025-05
+1109,447,23,1,14,2025-05-24,completed,Rana Abu-Ghazaleh,rana.abughazaleh@email.com,Aqaba,2023-05-14,Jump Rope,Sports,12.0,12.0,2025-05
+1110,447,25,1,14,2025-05-24,completed,Rana Abu-Ghazaleh,rana.abughazaleh@email.com,Aqaba,2023-05-14,Sports Water Bottle,Sports,14.0,14.0,2025-05
+1111,448,2,2,16,2025-06-01,completed,Mona Batayneh,mona.batayneh@email.com,Irbid,2023-06-01,USB-C Charging Cable,Electronics,8.5,17.0,2025-06
+1112,448,17,1,16,2025-06-01,completed,Mona Batayneh,mona.batayneh@email.com,Irbid,2023-06-01,Python Data Science Handbook,Books,55.0,55.0,2025-06
+1113,449,5,1,19,2025-06-02,shipped,Ibrahim Jaradat,ibrahim.jaradat@email.com,Madaba,2023-06-25,Webcam HD 1080p,Electronics,55.0,55.0,2025-06
+1114,449,30,1,19,2025-06-02,shipped,Ibrahim Jaradat,ibrahim.jaradat@email.com,Madaba,2023-06-25,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2025-06
+1115,449,12,1,19,2025-06-02,shipped,Ibrahim Jaradat,ibrahim.jaradat@email.com,Madaba,2023-06-25,LED Desk Lamp,Home & Garden,42.0,42.0,2025-06
+1116,450,8,1,21,2025-06-03,completed,Hassan Smadi,hassan.smadi@email.com,Zarqa,2023-07-12,Running Shoes,Clothing,78.0,78.0,2025-06
+1117,450,21,2,21,2025-06-03,completed,Hassan Smadi,hassan.smadi@email.com,Zarqa,2023-07-12,Yoga Mat,Sports,28.0,56.0,2025-06
+1118,451,10,1,24,2025-06-04,completed,Reem Gharaibeh,reem.gharaibeh@email.com,,2023-08-05,Leather Belt,Clothing,30.0,30.0,2025-06
+1119,451,15,1,24,2025-06-04,completed,Reem Gharaibeh,reem.gharaibeh@email.com,,2023-08-05,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2025-06
+1120,451,29,1,24,2025-06-04,completed,Reem Gharaibeh,reem.gharaibeh@email.com,,2023-08-05,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2025-06
+1123,453,1,1,29,2025-06-06,completed,Rashid Al-Ajlouni,rashid.ajlouni@email.com,Amman,2023-09-18,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2025-06
+1124,453,18,1,29,2025-06-06,completed,Rashid Al-Ajlouni,rashid.ajlouni@email.com,Amman,2023-09-18,Designing Data-Intensive Apps,Books,62.0,62.0,2025-06
+1125,453,22,2,29,2025-06-06,completed,Rashid Al-Ajlouni,rashid.ajlouni@email.com,Amman,2023-09-18,Resistance Band Set,Sports,19.0,38.0,2025-06
+1126,454,3,1,31,2025-06-07,processing,Ayman Daradkeh,ayman.daradkeh@email.com,,2023-10-03,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2025-06
+1127,454,11,1,31,2025-06-07,processing,Ayman Daradkeh,ayman.daradkeh@email.com,,2023-10-03,Ceramic Plant Pot,Home & Garden,15.0,15.0,2025-06
+1128,455,9,1,34,2025-06-08,completed,Suha Masarweh,suha.masarweh@email.com,Aqaba,2023-10-28,Wool Scarf,Clothing,25.0,25.0,2025-06
+1129,455,26,1,34,2025-06-08,completed,Suha Masarweh,suha.masarweh@email.com,Aqaba,2023-10-28,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2025-06
+1130,455,16,1,34,2025-06-08,completed,Suha Masarweh,suha.masarweh@email.com,Aqaba,2023-10-28,Introduction to Algorithms,Books,85.0,85.0,2025-06
+1131,456,7,1,36,2025-06-09,completed,Abeer Al-Tamimi,abeer.tamimi@email.com,Amman,2023-11-14,Denim Jeans,Clothing,52.0,52.0,2025-06
+1132,456,27,2,36,2025-06-09,completed,Abeer Al-Tamimi,abeer.tamimi@email.com,Amman,2023-11-14,Jordanian Olive Oil 1L,Food & Beverage,24.0,48.0,2025-06
+1133,457,4,1,39,2025-06-10,shipped,Tamer Zu'bi,tamer.zubi@email.com,Amman,2023-12-10,Mechanical Keyboard,Electronics,89.0,89.0,2025-06
+1134,457,20,1,39,2025-06-10,shipped,Tamer Zu'bi,tamer.zubi@email.com,Amman,2023-12-10,Clean Code,Books,42.0,42.0,2025-06
+1135,457,30,1,39,2025-06-10,shipped,Tamer Zu'bi,tamer.zubi@email.com,Amman,2023-12-10,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2025-06
+1136,458,2,1,41,2025-06-11,completed,Osama Louzi,osama.louzi@email.com,Zarqa,2024-01-05,USB-C Charging Cable,Electronics,8.5,8.5,2025-06
+1137,458,13,1,41,2025-06-11,completed,Osama Louzi,osama.louzi@email.com,Zarqa,2024-01-05,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2025-06
+1138,459,5,1,44,2025-06-12,completed,Maysoon Al-Qadi,maysoon.qadi@email.com,Aqaba,2024-02-01,Webcam HD 1080p,Electronics,55.0,55.0,2025-06
+1139,459,19,2,44,2025-06-12,completed,Maysoon Al-Qadi,maysoon.qadi@email.com,Aqaba,2024-02-01,The Pragmatic Programmer,Books,48.0,96.0,2025-06
+1140,459,23,1,44,2025-06-12,completed,Maysoon Al-Qadi,maysoon.qadi@email.com,Aqaba,2024-02-01,Jump Rope,Sports,12.0,12.0,2025-06
+1143,461,10,1,49,2025-06-14,completed,Firas Dmour,firas.dmour@email.com,,2024-03-18,Leather Belt,Clothing,30.0,30.0,2025-06
+1144,461,21,1,49,2025-06-14,completed,Firas Dmour,firas.dmour@email.com,,2024-03-18,Yoga Mat,Sports,28.0,28.0,2025-06
+1145,461,28,2,49,2025-06-14,completed,Firas Dmour,firas.dmour@email.com,,2024-03-18,Medjool Dates 1kg,Food & Beverage,32.0,64.0,2025-06
+1146,462,6,1,51,2025-06-15,completed,Suhail Qtaishat,suhail.qtaishat@email.com,Zarqa,2024-04-02,Cotton T-Shirt,Clothing,18.0,18.0,2025-06
+1147,462,25,1,51,2025-06-15,completed,Suhail Qtaishat,suhail.qtaishat@email.com,Zarqa,2024-04-02,Sports Water Bottle,Sports,14.0,14.0,2025-06
+1148,463,1,2,53,2025-06-16,processing,Hazem Maayta,hazem.maayta@email.com,Irbid,2024-04-18,Wireless Bluetooth Earbuds,Electronics,45.0,90.0,2025-06
+1149,463,12,1,53,2025-06-16,processing,Hazem Maayta,hazem.maayta@email.com,Irbid,2024-04-18,LED Desk Lamp,Home & Garden,42.0,42.0,2025-06
+1150,463,17,1,53,2025-06-16,processing,Hazem Maayta,hazem.maayta@email.com,Irbid,2024-04-18,Python Data Science Handbook,Books,55.0,55.0,2025-06
+1151,464,3,1,56,2025-06-17,completed,Siham Majdalawi,siham.majdalawi@email.com,,2024-05-12,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2025-06
+1152,464,29,1,56,2025-06-17,completed,Siham Majdalawi,siham.majdalawi@email.com,,2024-05-12,Za'atar Spice Mix 250g,Food & Beverage,9.5,9.5,2025-06
+1153,465,9,1,59,2025-06-18,shipped,Kamal Sarhan,kamal.sarhan@email.com,Amman,2024-06-05,Wool Scarf,Clothing,25.0,25.0,2025-06
+1154,465,22,1,59,2025-06-18,shipped,Kamal Sarhan,kamal.sarhan@email.com,Amman,2024-06-05,Resistance Band Set,Sports,19.0,19.0,2025-06
+1155,465,15,1,59,2025-06-18,shipped,Kamal Sarhan,kamal.sarhan@email.com,Amman,2024-06-05,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2025-06
+1156,466,7,1,61,2025-06-19,completed,Nasr Rabadi,nasr.rabadi@email.com,Irbid,2024-06-22,Denim Jeans,Clothing,52.0,52.0,2025-06
+1157,466,24,2,61,2025-06-19,completed,Nasr Rabadi,nasr.rabadi@email.com,Irbid,2024-06-22,Dumbbell Pair 5kg,Sports,35.0,70.0,2025-06
+1158,467,4,1,63,2025-06-20,completed,Jalal Theibat,jalal.theibat@email.com,,2024-07-10,Mechanical Keyboard,Electronics,89.0,89.0,2025-06
+1159,467,18,1,63,2025-06-20,completed,Jalal Theibat,jalal.theibat@email.com,,2024-07-10,Designing Data-Intensive Apps,Books,62.0,62.0,2025-06
+1160,467,26,1,63,2025-06-20,completed,Jalal Theibat,jalal.theibat@email.com,,2024-07-10,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2025-06
+1163,469,5,2,68,2025-06-22,completed,Fidaa Obaidat,fidaa.obaidat@email.com,Amman,2024-08-18,Webcam HD 1080p,Electronics,55.0,110.0,2025-06
+1164,469,11,1,68,2025-06-22,completed,Fidaa Obaidat,fidaa.obaidat@email.com,Amman,2024-08-18,Ceramic Plant Pot,Home & Garden,15.0,15.0,2025-06
+1165,469,16,1,68,2025-06-22,completed,Fidaa Obaidat,fidaa.obaidat@email.com,Amman,2024-08-18,Introduction to Algorithms,Books,85.0,85.0,2025-06
+1166,470,8,1,70,2025-06-23,completed,Haneen Khreisat,haneen.khreisat@email.com,Irbid,2024-09-02,Running Shoes,Clothing,78.0,78.0,2025-06
+1167,470,27,1,70,2025-06-23,completed,Haneen Khreisat,haneen.khreisat@email.com,Irbid,2024-09-02,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2025-06
+1168,471,10,1,72,2025-06-24,processing,Rawia Al-Fugaha,rawia.fugaha@email.com,Amman,2024-09-18,Leather Belt,Clothing,30.0,30.0,2025-06
+1169,471,13,1,72,2025-06-24,processing,Rawia Al-Fugaha,rawia.fugaha@email.com,Amman,2024-09-18,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2025-06
+1170,471,20,2,72,2025-06-24,processing,Rawia Al-Fugaha,rawia.fugaha@email.com,Amman,2024-09-18,Clean Code,Books,42.0,84.0,2025-06
+1171,472,6,1,74,2025-06-25,completed,Zeinab Shnikat,zeinab.shnikat@email.com,Amman,2024-10-03,Cotton T-Shirt,Clothing,18.0,18.0,2025-06
+1172,472,23,1,74,2025-06-25,completed,Zeinab Shnikat,zeinab.shnikat@email.com,Amman,2024-10-03,Jump Rope,Sports,12.0,12.0,2025-06
+1173,473,1,1,76,2025-06-26,completed,Buthayna Quraan,buthayna.quraan@email.com,Salt,2024-10-20,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2025-06
+1174,473,19,1,76,2025-06-26,completed,Buthayna Quraan,buthayna.quraan@email.com,Salt,2024-10-20,The Pragmatic Programmer,Books,48.0,48.0,2025-06
+1175,473,25,1,76,2025-06-26,completed,Buthayna Quraan,buthayna.quraan@email.com,Salt,2024-10-20,Sports Water Bottle,Sports,14.0,14.0,2025-06
+1176,474,3,2,78,2025-06-27,shipped,Mayada Tal,mayada.tal@email.com,Amman,2024-11-05,Portable Power Bank 10000mAh,Electronics,32.0,64.0,2025-06
+1177,474,14,1,78,2025-06-27,shipped,Mayada Tal,mayada.tal@email.com,Amman,2024-11-05,Kitchen Knife Set,Home & Garden,65.0,65.0,2025-06
+1178,475,9,1,80,2025-06-28,completed,Lamis Rababah,lamis.rababah@email.com,Zarqa,2024-11-22,Wool Scarf,Clothing,25.0,25.0,2025-06
+1179,475,28,1,80,2025-06-28,completed,Lamis Rababah,lamis.rababah@email.com,Zarqa,2024-11-22,Medjool Dates 1kg,Food & Beverage,32.0,32.0,2025-06
+1180,475,21,1,80,2025-06-28,completed,Lamis Rababah,lamis.rababah@email.com,Zarqa,2024-11-22,Yoga Mat,Sports,28.0,28.0,2025-06
+1181,476,7,1,82,2025-06-29,completed,Tamam Khreisha,tamam.khreisha@email.com,,2024-12-10,Denim Jeans,Clothing,52.0,52.0,2025-06
+1182,476,17,2,82,2025-06-29,completed,Tamam Khreisha,tamam.khreisha@email.com,,2024-12-10,Python Data Science Handbook,Books,55.0,110.0,2025-06
+1186,478,2,1,86,2025-06-30,completed,Mais Qawasmeh,mais.qawasmeh@email.com,Salt,2025-01-22,USB-C Charging Cable,Electronics,8.5,8.5,2025-06
+1187,478,22,1,86,2025-06-30,completed,Mais Qawasmeh,mais.qawasmeh@email.com,Salt,2025-01-22,Resistance Band Set,Sports,19.0,19.0,2025-06
+1188,479,5,1,88,2025-06-30,completed,Thuraya Al-Madi,thuraya.madi@email.com,,2025-02-05,Webcam HD 1080p,Electronics,55.0,55.0,2025-06
+1189,479,15,1,88,2025-06-30,completed,Thuraya Al-Madi,thuraya.madi@email.com,,2025-02-05,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2025-06
+1190,479,26,2,88,2025-06-30,completed,Thuraya Al-Madi,thuraya.madi@email.com,,2025-02-05,Arabic Coffee Blend 500g,Food & Beverage,18.0,36.0,2025-06
+1191,480,8,1,90,2025-06-30,shipped,Nawal Fayyad,nawal.fayyad@email.com,Amman,2025-02-20,Running Shoes,Clothing,78.0,78.0,2025-06
+1192,480,24,1,90,2025-06-30,shipped,Nawal Fayyad,nawal.fayyad@email.com,Amman,2025-02-20,Dumbbell Pair 5kg,Sports,35.0,35.0,2025-06
+1193,481,10,2,92,2025-06-30,completed,Rim Bani-Khaled,rim.banikhaled@email.com,Irbid,2025-03-05,Leather Belt,Clothing,30.0,60.0,2025-06
+1194,481,30,1,92,2025-06-30,completed,Rim Bani-Khaled,rim.banikhaled@email.com,Irbid,2025-03-05,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2025-06
+1195,481,18,1,92,2025-06-30,completed,Rim Bani-Khaled,rim.banikhaled@email.com,Irbid,2025-03-05,Designing Data-Intensive Apps,Books,62.0,62.0,2025-06
+1196,482,6,1,94,2025-06-30,processing,Arwa Hajjaj,arwa.hajjaj@email.com,Aqaba,2025-03-12,Cotton T-Shirt,Clothing,18.0,18.0,2025-06
+1197,482,11,1,94,2025-06-30,processing,Arwa Hajjaj,arwa.hajjaj@email.com,Aqaba,2025-03-12,Ceramic Plant Pot,Home & Garden,15.0,15.0,2025-06
+1198,483,1,1,96,2025-06-30,completed,Duha Atiyat,duha.atiyat@email.com,,2025-03-15,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2025-06
+1199,483,20,1,96,2025-06-30,completed,Duha Atiyat,duha.atiyat@email.com,,2025-03-15,Clean Code,Books,42.0,42.0,2025-06
+1200,483,16,2,96,2025-06-30,completed,Duha Atiyat,duha.atiyat@email.com,,2025-03-15,Introduction to Algorithms,Books,85.0,170.0,2025-06
+1201,484,3,1,98,2025-06-30,completed,Laith Al-Khalidi,laith.khalidi@email.com,Amman,2025-03-08,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2025-06
+1202,484,27,1,98,2025-06-30,completed,Laith Al-Khalidi,laith.khalidi@email.com,Amman,2025-03-08,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2025-06
+1203,485,9,1,100,2025-06-30,completed,Yazan Bani-Mustafa,yazan.banimustafa@email.com,Zarqa,2025-03-12,Wool Scarf,Clothing,25.0,25.0,2025-06
+1204,485,13,2,100,2025-06-30,completed,Yazan Bani-Mustafa,yazan.banimustafa@email.com,Zarqa,2025-03-12,Stainless Steel Water Bottle,Home & Garden,22.0,44.0,2025-06
+1205,485,23,1,100,2025-06-30,completed,Yazan Bani-Mustafa,yazan.banimustafa@email.com,Zarqa,2025-03-12,Jump Rope,Sports,12.0,12.0,2025-06
+1206,486,7,1,7,2025-06-30,shipped,Yousef Haddad,yousef.haddad@email.com,Salt,2023-03-12,Denim Jeans,Clothing,52.0,52.0,2025-06
+1207,486,25,1,7,2025-06-30,shipped,Yousef Haddad,yousef.haddad@email.com,Salt,2023-03-12,Sports Water Bottle,Sports,14.0,14.0,2025-06
+1208,487,4,1,13,2025-06-30,completed,Mazen Tawalbeh,mazen.tawalbeh@email.com,Amman,2023-05-05,Mechanical Keyboard,Electronics,89.0,89.0,2025-06
+1209,487,14,1,13,2025-06-30,completed,Mazen Tawalbeh,mazen.tawalbeh@email.com,Amman,2023-05-05,Kitchen Knife Set,Home & Garden,65.0,65.0,2025-06
+1210,487,19,1,13,2025-06-30,completed,Mazen Tawalbeh,mazen.tawalbeh@email.com,Amman,2023-05-05,The Pragmatic Programmer,Books,48.0,48.0,2025-06
+1214,489,21,1,23,2025-06-30,completed,Basil Malkawi,basil.malkawi@email.com,Irbid,2023-07-28,Yoga Mat,Sports,28.0,28.0,2025-06
+1215,490,8,1,27,2025-06-30,completed,Zaid Al-Momani,zaid.momani@email.com,Salt,2023-09-01,Running Shoes,Clothing,78.0,78.0,2025-06
+1216,490,17,1,27,2025-06-30,completed,Zaid Al-Momani,zaid.momani@email.com,Salt,2023-09-01,Python Data Science Handbook,Books,55.0,55.0,2025-06
+1217,491,10,1,32,2025-06-30,processing,Ghada Nsour,ghada.nsour@email.com,Irbid,2023-10-12,Leather Belt,Clothing,30.0,30.0,2025-06
+1218,491,22,1,32,2025-06-30,processing,Ghada Nsour,ghada.nsour@email.com,Irbid,2023-10-12,Resistance Band Set,Sports,19.0,19.0,2025-06
+1219,491,29,2,32,2025-06-30,processing,Ghada Nsour,ghada.nsour@email.com,Irbid,2023-10-12,Za'atar Spice Mix 250g,Food & Beverage,9.5,19.0,2025-06
+1220,492,6,1,37,2025-06-30,completed,Muhannad Awamleh,muhannad.awamleh@email.com,,2023-11-22,Cotton T-Shirt,Clothing,18.0,18.0,2025-06
+1221,492,12,1,37,2025-06-30,completed,Muhannad Awamleh,muhannad.awamleh@email.com,,2023-11-22,LED Desk Lamp,Home & Garden,42.0,42.0,2025-06
+1222,493,1,1,43,2025-06-30,completed,Bilal Faouri,bilal.faouri@email.com,,2024-01-22,Wireless Bluetooth Earbuds,Electronics,45.0,45.0,2025-06
+1223,493,24,2,43,2025-06-30,completed,Bilal Faouri,bilal.faouri@email.com,,2024-01-22,Dumbbell Pair 5kg,Sports,35.0,70.0,2025-06
+1224,493,15,1,43,2025-06-30,completed,Bilal Faouri,bilal.faouri@email.com,,2024-01-22,Cotton Bed Sheet Set,Home & Garden,48.0,48.0,2025-06
+1225,494,3,1,47,2025-06-30,shipped,Adnan Rousan,adnan.rousan@email.com,Irbid,2024-03-01,Portable Power Bank 10000mAh,Electronics,32.0,32.0,2025-06
+1226,494,30,1,47,2025-06-30,shipped,Adnan Rousan,adnan.rousan@email.com,Irbid,2024-03-01,Mansaf Spice Kit,Food & Beverage,15.0,15.0,2025-06
+1227,495,9,1,54,2025-06-30,completed,Najwa Al-Bdour,najwa.bdour@email.com,Aqaba,2024-04-25,Wool Scarf,Clothing,25.0,25.0,2025-06
+1228,495,18,1,54,2025-06-30,completed,Najwa Al-Bdour,najwa.bdour@email.com,Aqaba,2024-04-25,Designing Data-Intensive Apps,Books,62.0,62.0,2025-06
+1229,495,26,1,54,2025-06-30,completed,Najwa Al-Bdour,najwa.bdour@email.com,Aqaba,2024-04-25,Arabic Coffee Blend 500g,Food & Beverage,18.0,18.0,2025-06
+1230,496,7,2,57,2025-06-30,completed,Rafiq Ghawanmeh,rafiq.ghawanmeh@email.com,Salt,2024-05-20,Denim Jeans,Clothing,52.0,104.0,2025-06
+1231,496,16,1,57,2025-06-30,completed,Rafiq Ghawanmeh,rafiq.ghawanmeh@email.com,Salt,2024-05-20,Introduction to Algorithms,Books,85.0,85.0,2025-06
+1235,498,2,1,69,2025-06-30,completed,Munther Bsoul,munther.bsoul@email.com,,2024-08-25,USB-C Charging Cable,Electronics,8.5,8.5,2025-06
+1236,498,23,2,69,2025-06-30,completed,Munther Bsoul,munther.bsoul@email.com,,2024-08-25,Jump Rope,Sports,12.0,24.0,2025-06
+1237,499,5,1,75,2025-06-30,completed,Amer Saraireh,amer.saraireh@email.com,,2024-10-12,Webcam HD 1080p,Electronics,55.0,55.0,2025-06
+1238,499,27,1,75,2025-06-30,completed,Amer Saraireh,amer.saraireh@email.com,,2024-10-12,Jordanian Olive Oil 1L,Food & Beverage,24.0,24.0,2025-06
+1239,499,13,1,75,2025-06-30,completed,Amer Saraireh,amer.saraireh@email.com,,2024-10-12,Stainless Steel Water Bottle,Home & Garden,22.0,22.0,2025-06
+1240,500,8,1,81,2025-06-30,processing,Bashar Al-Adwan,bashar.adwan@email.com,Amman,2024-12-01,Running Shoes,Clothing,78.0,78.0,2025-06
+1241,500,25,1,81,2025-06-30,processing,Bashar Al-Adwan,bashar.adwan@email.com,Amman,2024-12-01,Sports Water Bottle,Sports,14.0,14.0,2025-06
+1242,500,14,1,81,2025-06-30,processing,Bashar Al-Adwan,bashar.adwan@email.com,Amman,2024-12-01,Kitchen Knife Set,Home & Garden,65.0,65.0,2025-06

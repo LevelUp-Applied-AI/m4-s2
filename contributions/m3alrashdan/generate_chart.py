@@ -1,39 +1,68 @@
+import pandas as pd
 import matplotlib.pyplot as plt
-import numpy as np
+import matplotlib.ticker as mticker
 
-# Data
-categories = ['Clothing', 'Electronics', 'Furniture']
-actual = [140000, 165000, 125000]
-target = [175000, 130000, 135000]
 
-x = np.arange(len(categories))
-width = 0.35
+DATA_DIR = '/home/mousa/Desktop/m4-s2/contributions/m3alrashdan/Data'
 
-# Plot
-plt.figure(figsize=(8,6))
+order_items = pd.read_csv(f'{DATA_DIR}/order_items.csv')
+orders = pd.read_csv(f'{DATA_DIR}/orders.csv')
+products = pd.read_csv(f'{DATA_DIR}/products.csv')
 
-plt.bar(x - width/2, actual, width, label='Actual Sales')
-plt.bar(x + width/2, target, width, label='Target')
+# Merge and filter completed orders only
+merged = order_items.merge(products[['product_id', 'category']], on='product_id')
+merged = merged.merge(orders[['order_id', 'order_date', 'order_status']], on='order_id')
+merged = merged[merged['order_status'] == 'completed']
+merged['order_date'] = pd.to_datetime(merged['order_date'])
+merged['month'] = merged['order_date'].dt.to_period('M')
 
-# Labels & title
-plt.xlabel('Category')
-plt.ylabel('Sales ($)')
-plt.title('Electronics Outperformed Targets While Clothing Lagged Behind')
+# Monthly revenue by category
+monthly = merged.groupby(['month', 'category'])['item_total'].sum().reset_index()
+monthly['month_dt'] = monthly['month'].dt.to_timestamp()
 
-plt.xticks(x, categories)
-plt.legend()
+# Focus on top 4 categories by total revenue
+top_cats = ['Electronics', 'Automotive', 'Home & Kitchen', 'Sports']
+monthly_top = monthly[monthly['category'].isin(top_cats)]
 
-# Annotations
-for i in range(len(categories)):
-    plt.text(x[i] - width/2, actual[i] + 2000, f"{actual[i]//1000}K", ha='center')
-    plt.text(x[i] + width/2, target[i] + 2000, f"{target[i]//1000}K", ha='center')
+# Colorblind-safe palette (Wong 2011)
+palette = {
+    'Electronics':    '#0072B2',
+    'Automotive':     '#E69F00',
+    'Home & Kitchen': '#009E73',
+    'Sports':         '#CC79A7',
+}
 
-# Highlight insight
-plt.annotate('Exceeded target',
-             xy=(1, 165000),
-             xytext=(1, 180000),
-             arrowprops=dict(arrowstyle='->'))
+fig, ax = plt.subplots(figsize=(11, 6))
 
-# Save
-plt.savefig('chart.png', dpi=150, bbox_inches='tight')
-plt.show()
+for cat in top_cats:
+    df_cat = monthly_top[monthly_top['category'] == cat].sort_values('month_dt')
+    ax.plot(df_cat['month_dt'], df_cat['item_total'],
+            label=cat, color=palette[cat], linewidth=2.2, marker='o', markersize=4)
+
+# Annotate Electronics peak
+elec = monthly_top[monthly_top['category'] == 'Electronics'].sort_values('month_dt')
+peak_row = elec.loc[elec['item_total'].idxmax()]
+ax.annotate(
+    f"Peak: ${peak_row['item_total']/1000:.0f}K",
+    xy=(peak_row['month_dt'], peak_row['item_total']),
+    xytext=(10, 12), textcoords='offset points',
+    fontsize=9, color=palette['Electronics'],
+    arrowprops=dict(arrowstyle='->', color=palette['Electronics'], lw=1.2)
+)
+
+# Formatting
+ax.set_title(
+    'Electronics Dominates Revenue, but Automotive Shows Sharper Volatility',
+    fontsize=13, fontweight='bold', pad=14
+)
+ax.set_xlabel('Month', fontsize=11)
+ax.set_ylabel('Monthly Revenue (USD)', fontsize=11)
+ax.yaxis.set_major_formatter(mticker.FuncFormatter(lambda x, _: f'${x/1000:.0f}K'))
+ax.legend(title='Category', fontsize=10, title_fontsize=10, framealpha=0.9)
+ax.spines['top'].set_visible(False)
+ax.spines['right'].set_visible(False)
+ax.grid(axis='y', linestyle='--', alpha=0.4)
+fig.autofmt_xdate(rotation=30)
+plt.tight_layout()
+fig.savefig('chart.png', dpi=150, bbox_inches='tight')
+print("chart.png saved.")

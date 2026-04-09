@@ -1,14 +1,27 @@
-## My KPI and Chart
-I chose sales vs target performance because it clearly shows how each category is performing compared to expectations. It helps identify which areas are doing well and which need improvement.
+# Comparative Analysis – m3alrashdan
 
-### My Partner’s KPI and Chart
-I decided that my partner would use Average Order Value for the purpose of assessing performance of the market. The choice of this KPI was based on its ability to demonstrate average customer spending per purchase, providing an interesting perspective different from the overall sales figure.
+## My KPI: Monthly Revenue per Category
+Monthly revenue per category is my KPI since it gives an indication about the
+real buying power. The trend analysis allows me to understand not only the
+leading category but also its stability over time, which cannot be achieved by
+a snapshot analysis alone. Therefore, it was more actionable in decision-making,
+especially concerning inventory and marketing.
 
-## Where We Agreed
-We agreed that there is no equality between various categories of goods in terms of performance. Certain categories perform much better than others, meaning that businesses should focus on their performance. Both our charts show the importance of basing decisions on available information.
+## My Partner’s KPI: Orders Fulfilled/Cancelled Month-by-Month
+My partner decided to evaluate the number of completed and cancelled orders on
+a monthly basis during the past 12 months. In other words, it emphasizes the
+reliability of orders and the behavior of customers instead of their revenue
+volume.
 
-## Where We Disagreed
-I and my partner had two different angles to look at the matter. While I focused on comparing sales numbers with the target and measuring the performance of various categories, my partner concentrated on demonstrating the average order value as a tool for evaluating customers' purchasing behavior. To prove our point, we chose different types of diagrams – I used the bar chart to emphasize difference between actual results and sales targets, while my partner focused on demonstrating purchase patterns by using a different type of chart. As a result, we approached this problem differently – I analyzed performance gaps, while my partner emphasized
+## Where you agreed
+The two analyses agree that there is no market crash within Amman Digital Market throughout the year 2025 in terms of revenue and orders. There is stability in the market according to the engagement level. According to both analyses, the middle of the year 2025, from June to August, is the busiest season in the market. In my analysis, the number of electronics increased; on the other hand, my partner's analysis showed maximum orders in the same month.
 
-## What I Learned
-After seeing my partner’s work, I realized that adding more context, such as trends over time, could improve my chart. I also learned that using more than one KPI can give a better overall understanding of performance.
+## Where you disagreed
+My partner focused mainly on order completion, whereas I concentrated on analyzing the product type that creates value in the market. My partner did not include the weightage of the categories in his order analysis. On the contrary, electronics are high-revenue products but with low-order average. Put simply, cancellation of an order with an electronic worth of $500 would cause a bigger impact on the market than cancellation of a grocery worth $10.
+
+## What you learned
+After evaluating the graph for my partner, I realized that there is no relationship
+between sales each month and cancellations. This means that whenever there
+are many sales for the category of Electronics in a month, there are also many
+cancellations. In the next evaluation, I will incorporate both indicators to assess
+the net profit.

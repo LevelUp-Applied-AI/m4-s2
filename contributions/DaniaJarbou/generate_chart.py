@@ -48,8 +48,10 @@ def plot_distributions(df):
 def main():
      
      # Define directory and ensure it exists
-     
-     file_path =  "student_performance.csv"
+     # Use dynamic path detection to avoid FileNotFoundError
+     base_dir = os.path.dirname(os.path.abspath(__file__))
+
+     file_path = os.path.join(base_dir, "student_performance.csv")
 
      os.makedirs("output", exist_ok=True)
     

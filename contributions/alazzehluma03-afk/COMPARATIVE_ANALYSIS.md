@@ -1,0 +1,13 @@
+Comparative Analysis - With my partner Malak Alradi
+My KPI and Chart
+I chose Total Revenue by product category because I wanted to see the big picture — which category is actually keeping the lights on and generating the most money for the business. For me, this is the ultimate success metric. I used a Horizontal Bar Chart as it clearly ranks the categories from highest to lowest revenue, making it very easy to read and compare.
+My Partner’s KPI and Chart
+My partner Malak picked Average Order Value (AOV). She wanted to understand the “quality” of customer spending — how much people are actually paying in a single order. She created a Box Plot to show the distribution and range of order values. According to her chart, Books have a very high AOV (over 70 JOD), which shows customers are willing to spend a lot when buying books.
+Where We Agreed
+Both of our charts confirm that Books are the strongest category in the Amman Digital Market. My chart shows Books generate the highest total revenue, while Malak’s chart shows they also have the highest average order value. We also agreed that Food and Sports are the weakest categories — they appear at the bottom in both total revenue and average order value. This tells us these categories are not only cheap per order but also not contributing much to overall income.
+Where We Disagreed
+We had different priorities in our analysis. I focused on Total Revenue because I believe overall financial impact and volume are most important for business decisions. Malak focused on Average Order Value because she cared more about the depth and quality of each transaction.
+Our chart choices were also different. I used a simple horizontal bar chart for clear ranking, while Malak used a box plot to examine the spread of values. After seeing her chart, I noticed that Electronics ranks second in total revenue even though its AOV is lower than Books. This means Electronics has high volume, something my chart alone didn’t emphasize as clearly.
+What We Learned
+Talking with Malak made me realize that my chart, although clear, misses part of the story about how hard each category is working in terms of volume. Her AOV chart helped me see that Electronics is moving a large number of orders to achieve strong revenue numbers.
+After this discussion, I would change my own analysis by adding the Number of Orders as labels or creating a combined view (AOV + Total Revenue side-by-side). This would give a much richer and more complete picture of the Amman Digital Market than using either metric alone.

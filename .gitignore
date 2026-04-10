@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 .venv/
 .DS_Store
+m4-lab/
+test.md
+steps.md
+test2.md

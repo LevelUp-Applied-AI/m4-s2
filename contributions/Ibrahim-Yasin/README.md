@@ -1,0 +1,4 @@
+## Ibrahim Yasin README
+This chart show monthly revenue from first month in 2024 to half year in 2025,highlight key trends over time .The data are clear Revenue peaks in march and june 2025 along with a drop in may 2025.
+This patterns indicate that revenue is influenced by periods rather than remaining consistent.
+Identifying such peaks in march 2025 with value 3440$ and in june 3750$ and high drop in may with value 1395$ its important to determine the peak and dropped revenue,it helps in planning marketing strategies,managing resources,and preparin for high and low demand periods to improve overall revenue outcome.

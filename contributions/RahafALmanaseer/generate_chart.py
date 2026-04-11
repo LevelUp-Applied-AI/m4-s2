@@ -26,21 +26,41 @@ monthly_full['total_price'] = monthly_full['total_price'].fillna(0)
 # ---------- Plot ----------
 plt.figure(figsize=(12,6))
 
-# Use a colorful gradient for points
-colors = sns.color_palette("coolwarm", len(monthly_full))
+
 plt.plot(monthly_full['order_month'], monthly_full['total_price'], 
-         color="#2E86AB", linewidth=2, marker='o', markersize=8)
+         color="#2E86AB", linewidth=2.5, marker='o', markersize=8, zorder=1)
 
-# Annotate each point with value + JOD
+
 for i, row in monthly_full.iterrows():
-    plt.text(row['order_month'], row['total_price'] + 100, f"{row['total_price']:.0f} JOD",
-             ha='center', va='bottom', fontsize=10, weight='bold')
+    
+    plt.text(row['order_month'], row['total_price'] + 150, f"{row['total_price']:.0f} JOD",
+             ha='center', va='bottom', fontsize=9, weight='bold', color='#333333')
 
-# Set X-axis labels to month abbreviations
+
+max_val = monthly_full['total_price'].max()
+min_val = monthly_full['total_price'].min()
+
+
+max_row = monthly_full[monthly_full['total_price'] == max_val].iloc[0]
+plt.scatter(max_row['order_month'], max_row['total_price'], color='green', s=150, edgecolors='white', zorder=2, label='Peak Revenue')
+
+min_row = monthly_full[monthly_full['total_price'] == min_val].iloc[0]
+plt.scatter(min_row['order_month'], min_row['total_price'], color='red', s=150, edgecolors='white', zorder=2, label='Lowest Point')
+
+
 plt.xticks(
     ticks=monthly_full['order_month'],
-    labels=monthly_full['order_month'].dt.strftime('%b')
+    labels=monthly_full['order_month'].dt.strftime('%b'),
+    rotation=45  
 )
+
+
+plt.title("Amman Digital Market — Monthly Revenue Analysis", fontsize=16, weight='bold', pad=20)
+plt.ylabel("Revenue (JOD)", fontsize=12)
+plt.grid(True, axis='y', linestyle='--', alpha=0.7)
+plt.legend() 
+
+plt.tight_layout()
 
 # Title and labels
 plt.title("Amman Digital Market — Monthly Revenue (Jan–Jun 2025)", fontsize=16, weight='bold')

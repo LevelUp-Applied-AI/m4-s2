@@ -6,7 +6,7 @@ plt.style.use('seaborn-v0_8-colorblind') # for chart design
 months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun"]
 avg_order_value = [22, 25, 23, 35, 42, 33] # Highest
 # creat chart 
-plt.figure(figsize=(10, 6))
+plt.figure(figsize=(10, 10))
 # line
 plt.plot(months, avg_order_value, marker='o', color='gray', linewidth=2)
 
@@ -14,9 +14,9 @@ max_value = max(avg_order_value)
 max_index = avg_order_value.index(max_value)
 #red point in chart
 plt.scatter(months[max_index], max_value, color='red', s=100, zorder=3)
-
+#(AOV) ==>avarge order value
 # Annotate peak value with insight
-plt.annotate("Highest : 42 JD",
+plt.annotate("Highest (AOV)  : 42 JD",
              (months[max_index], max_value),
              textcoords="offset points",
              xytext=(0, 10),

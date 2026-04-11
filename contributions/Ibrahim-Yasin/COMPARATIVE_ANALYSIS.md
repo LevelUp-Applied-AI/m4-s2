@@ -1,0 +1,17 @@
+## Your KPI and chart — which KPI you picked and why 
+KPI was selected based on last month's revenue over a varying time period and the rise in earnings growth. The chart then shows that some months, such as March and June, have high earnings index values, offsetting the lower earnings in April and May. This index should be used to focus on the lower-performing months to boost their earnings.
+## Your partner’s Hosam-Alkhwaldeh KPI and chart — which KPI they picked and why 
+Hosam chose a key performance indicator (KPI) based on each city and its revenues. This helps in providing a study of which areas have the highest revenues and which do not. The graph shows that Amman has the highest revenues at 15,719, while Aqaba has the lowest at 4,167. At first glance, you might think there's a marketing problem, but upon closer examination, this is a natural difference due to the significant differences in area and population between the regions.
+
+## Where you agreed 
+ We agreed that the performance indicators show good profit development, but they need some improvements in some cities far from the capital, and that there are some months that need a clear marketing plan that would raise profits.
+
+## Where you disagreed — different conclusions, different priorities, different chart design choices. Explain why you see it differently, not just what differs 
+His approach to thinking didn't differ. I chose performance based on monthly revenue and its fluctuations, while Hossam chose performance based on cities. From my perspective, determining the starting point for revenue—when the business starts—and profitability—is more important than identifying the highest-profit areas, as calculating profit and its fluctuations is crucial. Ultimately, we discussed whether it would be better to publish with multiple performance criteria, combining them to pinpoint when and where the highest and lowest profits occur.
+
+## What you learned — one thing you would change about your own integration analysis after this conversation
+Through this discussion, I realized that my analysis lacked a temporal dimension because limiting myself to studying the cities I worked on did not show how performance changes over time. To improve my work, I will combine the two ideas and try to analyze revenues by city over different months.
+
+## Comparative Analysis
+In the comparative analysis, a clear difference emerged between Hosam and me in how we understand the factors influencing profit and in our analytical priorities. Hosam focused on the geographical aspect, believing that differences between cities—such as population size and variations in product demand—are the most important factors in determining revenue. Therefore, he aimed to identify underperforming products in each city and improve their marketing. In contrast, I focused on the time dimension, as I believed that understanding how revenue changes over different periods is more valuable for identifying patterns and predicting future performance. This difference in priorities was reflected in our choice of charts, where Hosam used comparison charts to analyze differences between cities, while I preferred trend charts to illustrate changes over time. This variation stems from our different perspectives on the key drivers of performance: Hosam emphasizes where the problem occurs,whereas I focus on “when it occurs.” However, combining both dimensions—location and time—provides a more comprehensive and accurate analysis, ultimately supporting better decision-making and improved performance.
+

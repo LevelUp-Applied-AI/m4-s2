@@ -1,0 +1,3 @@
+This chart highlights a clear upward trend in sales over the first quarter, followed by a sharp increase in April. Sales grew steadily from January to February, then slightly declined in March before rising significantly to reach the highest value in April.
+
+This pattern suggests that an external factor, such as seasonality or a successful campaign, may have influenced April’s performance. Identifying this peak is important, as it helps businesses understand when growth is strongest, allowing them to plan strategies, allocate resources more effectively, and replicate successful conditions in future periods.

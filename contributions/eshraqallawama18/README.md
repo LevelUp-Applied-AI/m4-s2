@@ -1,0 +1,3 @@
+# Monthly Revenue Trend Analysis
+
+This visualization analyzes monthly revenue performance in the Amman Digital Market using order transaction data. The selected KPI is monthly revenue because tracking changes over time provides more insight than looking at total revenue alone. The chart shows how customer purchasing activity changed across the first quarter of 2023. The main finding is that revenue performance fluctuated between months, highlighting changes in market demand and customer behavior. Understanding revenue trends helps businesses identify growth opportunities, evaluate performance, and make better decisions about future marketing and sales strategies.
